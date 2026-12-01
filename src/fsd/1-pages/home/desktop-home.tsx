@@ -17,21 +17,16 @@ import { DailyRaidsSection } from './daily-raids-section';
 import { GoalsSection } from './goals-section';
 import { getCurrentHomeCalendarImage } from './home-calendar';
 import { LreSection } from './lre-section';
-import { dismissHomeQuestionnaire, homeQuestionnaireLink, isHomeQuestionnaireDismissed } from './questionnaire-banner';
+import { dismissHomeQuestionnaire, homeQuestionnaireLink, isHomeQuestionnaireVisible } from './questionnaire-banner';
 import { useBmcWidget } from './use-bmc-widget';
 import { V2BetaBanner } from './v2-beta-banner-card';
-
-// Toggle to re-enable the home questionnaire banner.
-const questionnaireBannerEnabled = false;
 
 export const DesktopHome = () => {
     useBmcWidget();
     const { userInfo } = useAuth();
     const { leProgress, characters } = useContext(StoreContext);
     const nextLeMenuItem = LegendaryEventService.getActiveEvent();
-    const [showQuestionnaireBanner, setShowQuestionnaireBanner] = useState(
-        () => questionnaireBannerEnabled && !isHomeQuestionnaireDismissed()
-    );
+    const [showQuestionnaireBanner, setShowQuestionnaireBanner] = useState(() => isHomeQuestionnaireVisible());
 
     const hideQuestionnaireBanner = () => {
         dismissHomeQuestionnaire();
@@ -68,30 +63,31 @@ export const DesktopHome = () => {
     return (
         <div className="px-4 py-4">
             <V2BetaBanner />
-            {announcements()}
             {showQuestionnaireBanner && (
                 <div className="mx-auto mb-4 flex max-w-[720px] flex-col items-center justify-between gap-3 rounded-xl border border-(--primary)/35 bg-(--card) px-4 py-3 text-center shadow-sm transition-shadow hover:shadow-md motion-safe:animate-[pulse_900ms_ease-out_1] sm:flex-row sm:text-left">
                     <div>
                         <p className="inline-flex items-center gap-2 font-semibold">
                             <span className="size-2 rounded-full bg-(--primary) motion-safe:animate-[ping_700ms_ease-out_1]" />
-                            Help improve Tacticus Planner
+                            Help shape V2
                         </p>
-                        <p className="text-sm text-(--soft-fg)">Share feedback in the first planner questionnaire.</p>
+                        <p className="text-sm text-(--soft-fg)">
+                            Tell us what keeps you on V1, what works in V2, and what we should fix first. Takes 5–10
+                            minutes.
+                        </p>
                     </div>
                     <div className="flex shrink-0 items-center gap-2">
                         <a
                             href={homeQuestionnaireLink}
                             target="_blank"
-                            rel="noreferrer"
-                            onClick={hideQuestionnaireBanner}
+                            rel="noopener noreferrer"
                             data-testid="home-questionnaire-link"
                             className="inline-flex items-center justify-center rounded-lg bg-(--primary) px-3 py-2 text-sm font-semibold text-(--primary-fg) transition-transform hover:scale-[1.03] active:scale-[0.98]">
-                            Open questionnaire
+                            Take the survey
                         </a>
                         <button
                             type="button"
                             onClick={hideQuestionnaireBanner}
-                            aria-label="Dismiss questionnaire"
+                            aria-label="Dismiss survey"
                             data-testid="home-questionnaire-dismiss"
                             className="inline-flex size-9 cursor-pointer items-center justify-center rounded-lg text-(--soft-fg) transition-colors hover:bg-(--primary)/10 hover:text-(--fg)">
                             <X className="size-4" />
@@ -99,6 +95,7 @@ export const DesktopHome = () => {
                     </div>
                 </div>
             )}
+            {announcements()}
             <TokenAvailability />
             <div className="mt-6 flex flex-wrap items-start justify-center gap-4">
                 <DailyRaidsSection />
