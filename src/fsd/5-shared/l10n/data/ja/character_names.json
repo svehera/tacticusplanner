@@ -707,6 +707,12 @@
         "name": "ヌバリ・シャルダー",
         "title": "エラディケイター・サージェント"
     },
+    "astarTerminator": {
+        "extraShortName": "オバエル",
+        "shortName": "オバエル",
+        "name": "オバエル",
+        "title": "デスウォッチ・ターミネイター"
+    },
     "lostaFearmonger": {
         "extraShortName": "ダラス",
         "shortName": "ダラス",

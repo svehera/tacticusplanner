@@ -719,7 +719,7 @@
                         "originalPriceMercadoId": "",
                         "visualId": "template_offer",
                         "segment": "specialOffer",
-                        "realMoneyProductId": "product_homescreen_event_rarity_training_rush_tier_low_bundle"
+                        "realMoneyProductId": "product_homescreen_event_rarity_training_rush_tier_low_bundle_v2"
                     },
                     "realMoneyProduct": {
                         "category": "HSE Offers",
@@ -729,9 +729,8 @@
                         "mercadoId": "offer_01999",
                         "rewards": [
                             "tieredRewardPoints_rarity_training_rush_tier_low:1000",
-                            "summoningToken:5",
-                            "specialSummoningToken:5",
-                            "gems:200",
+                            "summoningToken:10",
+                            "gems:500",
                             "xpLegendary:5",
                             "gold:5000"
                         ]

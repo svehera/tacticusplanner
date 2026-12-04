@@ -748,7 +748,7 @@
                     "banner": "Machine Resources!",
                     "free": false,
                     "priceCents": 1999,
-                    "rewards": ["ShardsMoW:160", "machinesOfWarTokens:100", "machinesOfWarAmmo:40"]
+                    "rewards": ["ShardsMoW:160", "draft_machinesOfWarTokens:100", "machinesOfWarAmmo:40"]
                 },
                 {
                     "variant": "S4_SHD",
@@ -764,7 +764,7 @@
                     "banner": "Machine Resources!",
                     "free": false,
                     "priceCents": 1499,
-                    "rewards": ["ShardsMoW:120", "machinesOfWarTokens:75", "machinesOfWarAmmo:30"]
+                    "rewards": ["ShardsMoW:120", "draft_machinesOfWarTokens:75", "machinesOfWarAmmo:30"]
                 },
                 {
                     "variant": "S4_HD",
@@ -780,7 +780,7 @@
                     "banner": "Machine Resources!",
                     "free": false,
                     "priceCents": 999,
-                    "rewards": ["ShardsMoW:80", "machinesOfWarTokens:50", "machinesOfWarAmmo:20"]
+                    "rewards": ["ShardsMoW:80", "draft_machinesOfWarTokens:50", "machinesOfWarAmmo:20"]
                 },
                 {
                     "variant": "S4_MD",
@@ -796,7 +796,7 @@
                     "banner": "Machine Resources!",
                     "free": false,
                     "priceCents": 499,
-                    "rewards": ["ShardsMoW:40", "machinesOfWarTokens:25", "machinesOfWarAmmo:10"]
+                    "rewards": ["ShardsMoW:40", "draft_machinesOfWarTokens:25", "machinesOfWarAmmo:10"]
                 },
                 {
                     "variant": "S4_LD",

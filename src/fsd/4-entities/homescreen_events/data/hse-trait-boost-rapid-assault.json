@@ -1,5 +1,6 @@
 {
     "eventName": "hse_trait_boost_rapid_assault",
+    "gameModeIcon": "ui_gamemodeicon_trait_boost_rapid_assault.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

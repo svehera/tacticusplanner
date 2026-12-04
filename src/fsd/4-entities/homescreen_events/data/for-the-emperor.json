@@ -1,5 +1,6 @@
 {
     "eventName": "for_the_emperor",
+    "gameModeIcon": "ui_gamemodeicon_fortheemperor.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

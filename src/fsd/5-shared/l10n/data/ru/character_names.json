@@ -707,6 +707,12 @@
         "name": "Нубари Шал'Дар",
         "title": "Сержант искоренителей"
     },
+    "astarTerminator": {
+        "extraShortName": "Обаэль",
+        "shortName": "Обаэль",
+        "name": "Обаэль",
+        "title": "Терминатор Караула Смерти"
+    },
     "lostaFearmonger": {
         "extraShortName": "Дарас",
         "shortName": "Дарас",

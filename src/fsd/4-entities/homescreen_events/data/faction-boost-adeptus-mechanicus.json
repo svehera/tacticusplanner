@@ -1,5 +1,6 @@
 {
     "eventName": "faction_boost_adeptus_mechanicus",
+    "gameModeIcon": "ui_gamemodeicon_faction_boost_adeptus_mechanicus.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

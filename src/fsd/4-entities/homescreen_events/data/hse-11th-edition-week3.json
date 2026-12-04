@@ -1,5 +1,6 @@
 {
     "eventName": "hse_11th_edition_week3",
+    "gameModeIcon": "ui_gamemodeicon_11th_edition.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

@@ -1,5 +1,6 @@
 {
     "eventName": "faction_focus",
+    "gameModeIcon": "ui_gamemodeicon_factionfocus.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

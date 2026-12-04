@@ -1,5 +1,6 @@
 {
     "eventName": "faction_boost_space_wolves",
+    "gameModeIcon": "ui_gamemodeicon_faction_boost_space_wolves.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

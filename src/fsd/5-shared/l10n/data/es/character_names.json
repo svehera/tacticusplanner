@@ -707,6 +707,12 @@
         "name": "Nubari Shal'Dar",
         "title": "Sargento Erradicador"
     },
+    "astarTerminator": {
+        "extraShortName": "Obael",
+        "shortName": "Obael",
+        "name": "Obael",
+        "title": "Exterminador de los Vigías de la Muerte"
+    },
     "lostaFearmonger": {
         "extraShortName": "Daras",
         "shortName": "Daras",

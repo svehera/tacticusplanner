@@ -707,6 +707,12 @@
         "name": "Nubari Shal'Dar",
         "title": "Sergente Sterminatore "
     },
+    "astarTerminator": {
+        "extraShortName": "Obael",
+        "shortName": "Obael",
+        "name": "Obael",
+        "title": "Terminator della Deathwatch"
+    },
     "lostaFearmonger": {
         "extraShortName": "Daras",
         "shortName": "Daras",

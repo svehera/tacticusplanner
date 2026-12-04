@@ -707,6 +707,12 @@
         "name": "Nubari Shal'Dar",
         "title": "İmhacı Çavuş"
     },
+    "astarTerminator": {
+        "extraShortName": "Obael",
+        "shortName": "Obael",
+        "name": "Obael",
+        "title": "Ölüm Gözcüleri Terminatörü"
+    },
     "lostaFearmonger": {
         "extraShortName": "Daras",
         "shortName": "Daras",

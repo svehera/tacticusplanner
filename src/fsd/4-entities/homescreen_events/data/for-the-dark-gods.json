@@ -1,5 +1,6 @@
 {
     "eventName": "for_the_dark_gods",
+    "gameModeIcon": "ui_gamemodeicon_forthedarkgods.png",
     "tiers": {
         "high": {
             "liveEventConfig": {
