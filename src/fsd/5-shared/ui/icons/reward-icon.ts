@@ -49,6 +49,7 @@ const SIMPLE_REWARD_TYPES: Record<string, SimpleRewardIcon> = {
         iconKey: 'playerProfileThemeDecember2026',
         label: 'Seasonal Event (December 2026) Profile Theme',
     },
+    playerProfileTheme_astartes2: { iconKey: 'playerProfileThemeAstartes2', label: 'Astartes Profile Theme' },
     machinesOfWarTokens: { iconKey: 'draftMachinesOfWarComponents', label: 'MoW Components' },
     draft_offerDKoK_mix_large: { iconKey: 'draftOfferDkokMixLarge', label: 'Mixed Resources (Pick One)' },
     playerProfileTheme_may_2026: {

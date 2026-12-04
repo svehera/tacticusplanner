@@ -95,6 +95,7 @@ import onslaughtToken from '@/assets/images/snowprint_assets/misc/ui_icon_resour
 import salvageRunToken from '@/assets/images/snowprint_assets/misc/ui_icon_resource_token_salvage_run.png';
 import survivalToken from '@/assets/images/snowprint_assets/misc/ui_icon_resource_token_survival.png';
 import survivalStatBoost from '@/assets/images/snowprint_assets/misc/ui_icon_survival_boost_stats.png';
+import playerProfileThemeAstartes2 from '@/assets/images/snowprint_assets/misc/ui_player_profile_theme_reward_Astartes2.png';
 import playerProfileThemeDecember2026 from '@/assets/images/snowprint_assets/misc/ui_player_profile_theme_reward_december_2026.png';
 import playerProfileThemeMay2026 from '@/assets/images/snowprint_assets/misc/ui_player_profile_theme_reward_may_2026.png';
 import playerProfileThemeNovember2026 from '@/assets/images/snowprint_assets/misc/ui_player_profile_theme_reward_november_2026.png';
@@ -233,6 +234,7 @@ import guildCredits from '@/assets/images/snowprint_assets/resources/ui_icon_res
 import warCredits from '@/assets/images/snowprint_assets/resources/ui_icon_resource_guild_war_currency_large.png';
 import mowAmmo from '@/assets/images/snowprint_assets/resources/ui_icon_resource_machines_of_war_ammo_large.png';
 import mythicSalvage from '@/assets/images/snowprint_assets/resources/ui_icon_resource_mythic_salvage.png';
+import adeptusAstartesReq from '@/assets/images/snowprint_assets/resources/ui_icon_resource_requisition_AdeptusAstartes.png';
 import salvage from '@/assets/images/snowprint_assets/resources/ui_icon_resource_salvage.png';
 import energy from '@/assets/images/snowprint_assets/resources/ui_icon_resource_stamina_large.png';
 import chaosComponent from '@/assets/images/snowprint_assets/resources/ui_machines_of_war_tokens_chaos.png';
@@ -671,6 +673,10 @@ export const snowprintIcons: Record<string, SnowprintIcon> = {
         file: survivalStatBoost,
         label: 'Survival Stat Boost',
     },
+    playerProfileThemeAstartes2: {
+        file: playerProfileThemeAstartes2,
+        label: 'Astartes Profile Theme',
+    },
     playerProfileThemeDecember2026: {
         file: playerProfileThemeDecember2026,
         label: 'Seasonal Event (December 2026) Profile Theme',
@@ -1066,6 +1072,10 @@ export const snowprintIcons: Record<string, SnowprintIcon> = {
     orksReq: {
         file: orksReq,
         label: 'Orks Requisition',
+    },
+    adeptusAstartesReq: {
+        file: adeptusAstartesReq,
+        label: 'Adeptus Astartes Requisition',
     },
     armageddonCurrency: {
         file: armageddonCurrency,

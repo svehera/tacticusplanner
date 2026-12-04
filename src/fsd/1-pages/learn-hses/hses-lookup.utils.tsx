@@ -9,10 +9,12 @@ import {
     OrbIcon,
     resolveSimpleRewardIcon,
     tacticusIcons,
+    UnitShardIcon,
     UnknownItemImage,
 } from '@/fsd/5-shared/ui/icons';
 import { TIERED_REWARD_ICON_SIZE } from '@/fsd/5-shared/ui/tiered-reward-grid';
 
+import { CharactersService } from '@/fsd/4-entities/character';
 import { EquipmentService } from '@/fsd/4-entities/equipment';
 import { EquipmentIcon } from '@/fsd/4-entities/equipment/ui';
 import { getShopCurrencyIconKey, getShopCurrencyLabel, parseReward, plTier } from '@/fsd/4-entities/shops';
@@ -37,6 +39,7 @@ const SHARD_ICON_BY_FACTION: Record<string, keyof typeof tacticusIcons> = {
 const SUMMONING_TOKEN_ICON_BY_FACTION: Record<string, keyof typeof tacticusIcons> = {
     BloodAngels: 'bloodAngelsReq',
     Orks: 'orksReq',
+    AdeptusAstartes: 'adeptusAstartesReq',
 };
 
 const OFFER_TITLE_BY_KIND: Record<string, string> = {
@@ -81,6 +84,26 @@ export function hseRewardInfo(chestRewardId: string): {
             qty,
             resolved: true,
         };
+    }
+
+    // ── character shards: shards_{unitId} ────────────────────────────────────
+    if (type.startsWith('shards_')) {
+        const unit = CharactersService.charactersBySnowprintId[type.replace('shards_', '')];
+        if (unit) {
+            return {
+                icon: (
+                    <UnitShardIcon
+                        icon={unit.roundIcon}
+                        name={unit.name}
+                        width={REWARD_ICON_SIZE}
+                        height={REWARD_ICON_SIZE}
+                    />
+                ),
+                label: `${unit.name} Shards`,
+                qty,
+                resolved: true,
+            };
+        }
     }
 
     // ── event/seasonal currencies (any registered cost.type) ────────────────
