@@ -10,6 +10,15 @@ export const v2MissingFeaturesLink = 'https://tacticusplanner.userjot.com/update
 // A dismissal hides the banner for 7 days, then it comes back so players see new V2 updates.
 const v2BetaBannerSnoozeMs = 7 * 24 * 60 * 60 * 1000;
 
+// V2's Home shows the ZAPSPLANNA promo code from 4 December through 13 December 2026, local time.
+const v2PromoStartsAt = new Date(2026, 11, 4).getTime();
+const v2PromoEndsAt = new Date(2026, 11, 14).getTime();
+
+/** Whether V2's Home currently offers a promo code, so the banner can point players to it. */
+export function isV2PromoActive(now: number = Date.now()): boolean {
+    return now >= v2PromoStartsAt && now < v2PromoEndsAt;
+}
+
 // Set only when storage refused the dismissal, so the banner still hides for this visit.
 let unsavedDismissedAt: number | undefined;
 
@@ -29,7 +38,10 @@ export function isV2BetaBannerVisible(now: number = Date.now()): boolean {
     if (unsavedDismissedAt !== undefined && isSnoozed(unsavedDismissedAt, now)) return false;
     try {
         // Older builds stored 'true' with no time; it parses as NaN, so those players see the banner again.
-        return !isSnoozed(Number(localStorage.getItem(v2BetaBannerDismissedStorageKey)), now);
+        const dismissedAt = Number(localStorage.getItem(v2BetaBannerDismissedStorageKey));
+        // A dismissal from before the promo started doesn't hide the promo hint.
+        if (isV2PromoActive(now) && dismissedAt < v2PromoStartsAt) return true;
+        return !isSnoozed(dismissedAt, now);
     } catch {
         return true;
     }

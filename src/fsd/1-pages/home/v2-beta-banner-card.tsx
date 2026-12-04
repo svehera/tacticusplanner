@@ -4,6 +4,7 @@ import {
     MeetV2Dialog,
     dismissV2BetaBanner,
     isV2BetaBannerVisible,
+    isV2PromoActive,
     subscribeToV2BetaBannerDismissal,
     v2BetaUpdatesLink,
 } from '@/fsd/3-features/meet-v2';
@@ -26,7 +27,9 @@ export const V2BetaBanner = () => {
                             Tacticus Planner V2 is in public beta
                         </p>
                         <p className="text-sm text-(--soft-fg)">
-                            The rebuilt planner from the same team. See how to move your data.{' '}
+                            {isV2PromoActive()
+                                ? 'The rebuilt planner from the same team. Claim a promo code on its home page, valid until 13 December.'
+                                : 'The rebuilt planner from the same team. See how to move your data.'}{' '}
                             <a
                                 href={v2BetaUpdatesLink}
                                 target="_blank"
