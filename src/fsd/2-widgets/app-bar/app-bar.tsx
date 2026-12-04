@@ -2,7 +2,7 @@ import CampaignIcon from '@mui/icons-material/Campaign';
 import MenuIcon from '@mui/icons-material/Menu';
 import { Divider, ListSubheader, Menu, MenuItem, ListItemIcon, ListItemText, useMediaQuery } from '@mui/material';
 import MuiButton from '@mui/material/Button';
-import { Info } from 'lucide-react';
+import { Info, Rocket } from 'lucide-react';
 import React, { useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 
@@ -33,6 +33,7 @@ import { LinkButton } from '@/fsd/5-shared/ui/link';
 import { usePageMeta } from '@/fsd/5-shared/ui/page-meta';
 import { SyncButton } from '@/fsd/5-shared/ui/sync-button';
 
+import { MeetV2Dialog } from '@/fsd/3-features/meet-v2';
 import { ThemeSwitch } from '@/fsd/3-features/theme-switch';
 import { WhatsNewDialog } from 'src/fsd/3-features/whats-new';
 
@@ -88,6 +89,7 @@ export const TopAppBar: React.FC<Props> = ({ headerTitle, seenAppVersion, onClos
     const navigationMenuControls = usePopUpControls();
 
     const [showWhatsNew, setShowWhatsNew] = useState(false);
+    const [showMeetV2, setShowMeetV2] = useState(false);
 
     const seenNewVersion = useMemo(() => {
         const currentAppVersion = localStorage.getItem('appVersion');
@@ -154,6 +156,12 @@ export const TopAppBar: React.FC<Props> = ({ headerTitle, seenAppVersion, onClos
                 },
                 ...miscMenuItems,
             ])}
+            <MenuItem onClick={() => setShowMeetV2(true)} data-testid="menu-meet-v2">
+                <ListItemIcon>
+                    <Rocket size={20} />
+                </ListItemIcon>
+                <ListItemText>Tacticus Planner V2</ListItemText>
+            </MenuItem>
         </Menu>
     );
 
@@ -197,6 +205,18 @@ export const TopAppBar: React.FC<Props> = ({ headerTitle, seenAppVersion, onClos
                     </nav>
                 )}
                 <div className="flex items-center">
+                    <LazyTooltip title="Tacticus Planner V2 is in public beta. See how to move over.">
+                        <Button
+                            size={isTabletOrMobile ? 'square-petite' : 'small'}
+                            appearance="plain"
+                            intent="secondary"
+                            aria-label="Try V2"
+                            data-testid="app-bar-try-v2"
+                            onPress={() => setShowMeetV2(true)}>
+                            <Rocket size={18} />
+                            {!isTabletOrMobile && <span>Try V2</span>}
+                        </Button>
+                    </LazyTooltip>
                     <LazyTooltip title="Frequently Asked Questions">
                         <Button
                             size="square-petite"
@@ -272,7 +292,13 @@ export const TopAppBar: React.FC<Props> = ({ headerTitle, seenAppVersion, onClos
                     onCloseWhatsNew();
                     setShowWhatsNew(false);
                 }}
+                onMeetV2={() => {
+                    onCloseWhatsNew();
+                    setShowWhatsNew(false);
+                    setShowMeetV2(true);
+                }}
             />
+            <MeetV2Dialog isOpen={showMeetV2} onClose={() => setShowMeetV2(false)} />
         </>
     );
 };

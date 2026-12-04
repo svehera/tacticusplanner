@@ -4,6 +4,9 @@ export const v2BetaLink = 'https://new.tacticusplanner.app';
 
 export const v2BetaUpdatesLink = 'https://tacticusplanner.userjot.com/updates';
 
+/** The one-month beta post, whose table lists what V2 has and what is still missing. */
+export const v2MissingFeaturesLink = 'https://tacticusplanner.userjot.com/updates/v2-public-beta-one-month';
+
 // A dismissal hides the banner for 7 days, then it comes back so players see new V2 updates.
 const v2BetaBannerSnoozeMs = 7 * 24 * 60 * 60 * 1000;
 
@@ -17,6 +20,7 @@ export function isV2BetaBannerVisible(now: number = Date.now()): boolean {
     }
 }
 
+/** Hides the Home banner for 7 days: after "Later", or once the player opened V2 from any entry point. */
 export function dismissV2BetaBanner(now: number = Date.now()): void {
     try {
         localStorage.setItem(v2BetaBannerDismissedStorageKey, String(now));
