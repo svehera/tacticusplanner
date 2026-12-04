@@ -1,8 +1,25 @@
 ﻿{
-    "currentVersion": "Current",
+    "currentVersion": "V2 beta",
     "releaseNotes": [
         {
-            "version": "Current",
+            "version": "V2 beta",
+            "date": "December 2026",
+            "type": "Update",
+            "new": [
+                {
+                    "text": "Tacticus Planner V2 is in public beta",
+                    "subPoints": [
+                        "The rebuilt planner from the same team. Learn how to sign up and bring your V1 data with you.",
+                        "Questions: https://discord.gg/8mcWKVAYZf"
+                    ],
+                    "action": "meetV2"
+                }
+            ],
+            "minor": [],
+            "bugFixes": []
+        },
+        {
+            "version": "Discord",
             "date": "January 27, 2026",
             "type": "Update",
             "new": [

@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import { dismissV2BetaBanner, isV2BetaBannerVisible } from './v2-beta-banner';
+import { dismissV2BetaBanner, isV2BetaBannerVisible } from './meet-v2';
 
 const day = 24 * 60 * 60 * 1000;
 const dismissedAt = new Date(2026, 11, 1).getTime();
