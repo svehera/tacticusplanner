@@ -1,5 +1,6 @@
 {
     "eventName": "global_hse_11th_edition_week2_blood_angels",
+    "gameModeIcon": "ui_gamemodeicon_global_hse_11th_edition_blood_angels.png",
     "tiers": {
         "default": {
             "liveEventConfig": {

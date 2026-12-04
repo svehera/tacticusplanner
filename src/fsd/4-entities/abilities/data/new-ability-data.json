@@ -654,9 +654,9 @@
     {
         "id": "MartialApotheosis",
         "text": {
-            "name": "Martial Apotheosis",
-            "currentLevelDescription": "At the start of its turn, Anuphet deals <style=\"Stat_Hits\">{[nrOfHits]}x</style> <style=\"DMG_Energy\">{[minDmg]}-{[maxDmg]} Energy Damage</style> to a random adjacent enemy.",
-            "nextLevelDescription": "Now deals <style=\"Stat_Hits\">{[nrOfHits]}x</style> <style=\"DMG_Energy\">{[minDmg]}-{[maxDmg]} Energy Damage</style>."
+            "name": "",
+            "currentLevelDescription": "",
+            "nextLevelDescription": ""
         },
         "attackRangeType": "melee",
         "variables": {
@@ -2971,9 +2971,9 @@
     {
         "id": "KustomForceField",
         "text": {
-            "name": "Kustom Force Field",
-            "currentLevelDescription": "All friendly adjacent units have an additional <style=\"Stat_Armor\">+{[extraArmor]} Armour</style>.",
-            "nextLevelDescription": "All friendly adjacent units have an additional <style=\"Stat_Armor\">+{[extraArmor]} Armour</style>."
+            "name": "",
+            "currentLevelDescription": "",
+            "nextLevelDescription": ""
         },
         "variables": {
             "extraArmor": [
@@ -6836,9 +6836,9 @@
     {
         "id": "LionHelm",
         "text": {
-            "name": "Lion Helm",
-            "currentLevelDescription": "Friendly units within {[range]} hexes block an additional <style=\"Stat_Damage\">{[blockDmg]} Damage</style> when they <style=\"Stat_Block\">Block</style> and deal <style=\"Stat_Damage\">+{[extraDmg]} Damage</style> with attacks triggered by <style=\"Overwatch\">Overwatch</style>. Other friendly <style=\"Faction_DarkAngels\">Dark Angels</style> within {[range]} hexes also have their <style=\"Stat_Block\">Block</style> <style=\"Stat_Chance\">chance</style> increased by <style=\"Stat\">+{[blockChance]}%</style>",
-            "nextLevelDescription": "Affected units now block an additional <style=\"Stat_Damage\">{[blockDmg]} Damage</style>, deal <style=\"Stat_Damage\">+{[extraDmg]} Damage</style> and have their <style=\"Stat_Block\">Block</style> <style=\"Stat_Chance\">chance</style> increased by <style=\"Stat\">+{[blockChance]}%</style>."
+            "name": "",
+            "currentLevelDescription": "",
+            "nextLevelDescription": ""
         },
         "variables": {
             "extraDmg": [
@@ -12433,7 +12433,7 @@
         "constants": {
             "nrOfHits": "1",
             "damageProfile": "Las",
-            "initialCooldownTurns": "0"
+            "initialCooldownTurns": "1"
         },
         "variablesAffectedByRarityBonus": ["minDmg", "maxDmg", "extraDmg"]
     },
@@ -12680,6 +12680,21 @@
         "variables": {},
         "constants": {
             "factionId": "WorldEaters",
+            "dmgPct": "20",
+            "healthPct": "20",
+            "armorPct": "20"
+        }
+    },
+    {
+        "id": "EnvStatBoost:FactionBoost_AdeptusAstartes",
+        "text": {
+            "name": "",
+            "currentLevelDescription": "",
+            "nextLevelDescription": ""
+        },
+        "variables": {},
+        "constants": {
+            "factionId": "AdeptusAstartes",
             "dmgPct": "20",
             "healthPct": "20",
             "armorPct": "20"
@@ -14988,6 +15003,54 @@
             ]
         },
         "variablesAffectedByRarityBonus": ["extraDmg", "extraDmg_2", "extraDmg_3"]
+    },
+    {
+        "id": "DeathwatchTactics",
+        "text": {
+            "name": "Deathwatch Tactics",
+            "currentLevelDescription": "Targets an enemy within range 2 to become <style=\"Faction_AdeptusAstartes\">Obael's</style> <i>Purgatus Quarry</i>. Until the end of the battle, each time Obael attacks an enemy that is <style=\"Aliance_Xenos\">Xenos</style> or has the same name as his <i>Purgatus Quarry</i>, he gains <style=\"Stat_Damage\">+{[extraDmg]} Damage</style>. When attacking a <style=\"Aliance_Xenos\">Xenos</style> that has the same name as his <i>Purgatus Quarry</i>, he additionally gains <style=\"Stat_Armor\">+{[extraArmor]} Armour</style>. Immediately after using this ability, Obael performs a <style=\"NormalAttack\">normal attack</style> against the target.",
+            "nextLevelDescription": "Now gains <style=\"Stat_Damage\">+{[extraDmg]} Damage</style> and <style=\"Stat_Armor\">+{[extraArmor]} Armour</style>."
+        },
+        "variables": {
+            "extraDmg": [
+                3, 4, 5, 5, 6, 6, 7, 8, 8, 9, 10, 11, 11, 12, 13, 13, 14, 15, 15, 16, 17, 18, 21, 23, 26, 29, 32, 34,
+                37, 40, 43, 45, 48, 51, 53, 56, 59, 62, 64, 68, 74, 79, 85, 92, 105, 117, 129, 142, 154, 166, 168, 170,
+                173, 176, 179, 182, 185, 188, 192, 196, 200, 205, 209, 214, 218
+            ],
+            "extraArmor": [
+                3, 4, 4, 5, 5, 6, 7, 7, 8, 9, 10, 10, 11, 12, 12, 13, 14, 14, 15, 16, 17, 18, 21, 23, 26, 29, 32, 34,
+                37, 40, 43, 45, 48, 51, 53, 56, 59, 62, 64, 68, 74, 79, 85, 92, 105, 117, 129, 142, 154, 166, 168, 170,
+                173, 176, 179, 182, 185, 188, 192, 196, 200, 205, 209, 214, 218
+            ]
+        },
+        "constants": {
+            "range": "2"
+        },
+        "variablesAffectedByRarityBonus": ["extraDmg", "extraArmor"]
+    },
+    {
+        "id": "FeastOfTheUltimateWarrior",
+        "text": {
+            "name": "Feast of the Ultimate Warrior",
+            "currentLevelDescription": "<style=\"Faction_AdeptusAstartes\">Obael's</style> <style=\"NormalAttack\">normal attacks</style> ignore <style=\"Stat_Armor\">{[armorIgnored]} Armour</style> and leftover <style=\"Stat_Hits\">hits</style> are allocated to another enemy adjacent to the previous target and in range {[range]} of Obael. Obael's <style=\"NormalAttack\">normal melee attacks</style> and his attacks triggered by <style=\"FinalJustice\">Final Vengeance</style> ignore <style=\"Stat_Armor\">{[armorIgnored_2]} Armour</style> instead.",
+            "nextLevelDescription": "Attacks now ignore <style=\"Stat_Armor\">{[armorIgnored]} Armour</style> and melee and <style=\"FinalJustice\">Final Vengeance</style> attacks now ignore <style=\"Stat_Armor\">{[armorIgnored_2]} Armour</style>."
+        },
+        "variables": {
+            "armorIgnored": [
+                4, 5, 6, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 15, 16, 17, 18, 19, 20, 21, 22, 24, 28, 31, 35, 39, 42, 46,
+                49, 53, 57, 60, 64, 68, 71, 75, 79, 82, 86, 91, 98, 106, 114, 123, 139, 156, 172, 189, 205, 222, 224,
+                227, 230, 234, 238, 242, 246, 251, 256, 261, 267, 273, 279, 285, 291
+            ],
+            "armorIgnored_2": [
+                8, 10, 11, 13, 14, 16, 18, 20, 22, 24, 25, 27, 29, 31, 33, 35, 36, 38, 40, 42, 44, 48, 55, 62, 70, 77,
+                84, 92, 99, 106, 113, 121, 128, 135, 143, 150, 157, 164, 172, 182, 196, 211, 228, 246, 279, 312, 344,
+                377, 410, 443, 448, 454, 460, 468, 476, 484, 492, 502, 512, 522, 534, 546, 558, 570, 582
+            ]
+        },
+        "constants": {
+            "range": "2"
+        },
+        "variablesAffectedByRarityBonus": ["armorIgnored", "armorIgnored_2"]
     },
     {
         "id": "PrimeTestSubject",

@@ -1,5 +1,6 @@
 {
     "eventName": "global_hse_operation_imperator",
+    "gameModeIcon": "ui_gamemodeicon_global_hse_operation_imperator.png",
     "tiers": {
         "default": {
             "liveEventConfig": {

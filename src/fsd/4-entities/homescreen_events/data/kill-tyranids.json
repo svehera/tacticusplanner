@@ -1,5 +1,6 @@
 {
     "eventName": "kill_tyranids",
+    "gameModeIcon": "ui_gamemodeicon_killtyranids.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

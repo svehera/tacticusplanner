@@ -6744,6 +6744,37 @@
         "name": "Pursue Ancient Knowledge"
     },
     {
+        "id": "imp_duty_c_01_04_tut",
+        "type": "imp_duty",
+        "alliance": "Imperial",
+        "rarity": "Common",
+        "conditionBoardMinLevel": 1,
+        "conditionBoardMaxLevel": 1,
+        "weight": 100,
+        "participantsMin": 2,
+        "participantsMax": 2,
+        "objectivesMin": 3,
+        "objectivesMax": 3,
+        "objectives": [
+            {
+                "objectiveType": "Faction",
+                "objectiveTarget": "Ultramarines"
+            },
+            {
+                "objectiveType": "Faction",
+                "objectiveTarget": "Ultramarines"
+            },
+            {
+                "objectiveType": "HasNoRangedAttack"
+            }
+        ],
+        "xpPercentage": 40,
+        "baseRewards": ["xp_crusadePoints:1", "xp_expeditionPoints:10"],
+        "bonusRewards": ["crusadeNpc:1", "xp_crusadePoints:1"],
+        "icon": "icon_quest_expeditions, ui_icons_quest_expedition_frame_imperial, ui_icons_quest_expedition_type_imp_duty",
+        "name": "Stand Against All Odds"
+    },
+    {
         "id": "imp_duty_c_01_04",
         "type": "imp_duty",
         "alliance": "Imperial",
@@ -19186,6 +19217,36 @@
         "name": "Establish Psychic Dominion"
     },
     {
+        "id": "chaos_slaanesh_c_01_04_tut",
+        "type": "chaos_slaanesh",
+        "alliance": "Chaos",
+        "rarity": "Common",
+        "conditionBoardMinLevel": 1,
+        "conditionBoardMaxLevel": 1,
+        "weight": 100,
+        "participantsMin": 2,
+        "participantsMax": 2,
+        "objectivesMin": 3,
+        "objectivesMax": 3,
+        "objectives": [
+            {
+                "objectiveType": "HasNoRangedAttack"
+            },
+            {
+                "objectiveType": "HasNoRangedAttack"
+            },
+            {
+                "objectiveType": "DamageType",
+                "objectiveTarget": "Piercing"
+            }
+        ],
+        "xpPercentage": 40,
+        "baseRewards": ["xp_crusadePoints:1", "xp_expeditionPoints:10"],
+        "bonusRewards": ["intel:7", "xp_crusadePoints:1"],
+        "icon": "icon_quest_expeditions, ui_icons_quest_expedition_frame_chaos, ui_icons_quest_expedition_type_chaos_slaanesh",
+        "name": "Seek New Sensations"
+    },
+    {
         "id": "chaos_slaanesh_c_01_04",
         "type": "chaos_slaanesh",
         "alliance": "Chaos",
@@ -20264,6 +20325,38 @@
         "bonusRewards": ["intel:105", "xp_crusadePoints:32"],
         "icon": "icon_quest_expeditions, ui_icons_quest_expedition_frame_chaos, ui_icons_quest_expedition_type_chaos_slaanesh",
         "name": "Seek New Sensations"
+    },
+    {
+        "id": "xenos_ancient_c_01_04_tut",
+        "type": "xenos_ancient",
+        "alliance": "Xenos",
+        "rarity": "Common",
+        "conditionBoardMinLevel": 1,
+        "conditionBoardMaxLevel": 1,
+        "weight": 100,
+        "participantsMin": 2,
+        "participantsMax": 2,
+        "objectivesMin": 3,
+        "objectivesMax": 3,
+        "objectives": [
+            {
+                "objectiveType": "Trait",
+                "objectiveTarget": "LivingMetal"
+            },
+            {
+                "objectiveType": "Trait",
+                "objectiveTarget": "LivingMetal"
+            },
+            {
+                "objectiveType": "DamageType",
+                "objectiveTarget": "Gauss"
+            }
+        ],
+        "xpPercentage": 40,
+        "baseRewards": ["xp_crusadePoints:1", "xp_expeditionPoints:10"],
+        "bonusRewards": ["crusadeNpc:1", "xp_crusadePoints:1"],
+        "icon": "icon_quest_expeditions, ui_icons_quest_expedition_frame_xenos, ui_icons_quest_expedition_type_xenos_ancient",
+        "name": "Awaken Ancient Powers"
     },
     {
         "id": "xenos_ancient_c_01_04",

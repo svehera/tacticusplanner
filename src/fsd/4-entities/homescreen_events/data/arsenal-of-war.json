@@ -1,5 +1,6 @@
 {
     "eventName": "arsenal_of_war",
+    "gameModeIcon": "ui_gamemodeicon_arsenalofwar.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

@@ -1,0 +1,9 @@
+{
+    "id": "sp_spec_banner_Astartes2",
+    "title": "Astartes Requisition",
+    "tagline": "250 <style=\"FactionIcon_AdeptusAstartes\">Obael</style> shards guaranteed every 30 Requisitions!",
+    "featuredUnits": ["astarTerminator", "astarCyrus", "astarEradicator"],
+    "unlockRequirement": {
+        "PowerLevel": 8
+    }
+}

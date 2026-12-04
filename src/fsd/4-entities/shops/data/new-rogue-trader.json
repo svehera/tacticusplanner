@@ -604,6 +604,19 @@
             },
             {
                 "slot": 3,
+                "weight": 10,
+                "conditions": {
+                    "lockId": "lock_hero_not_maxed_out_astarTerminator"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_astarTerminator:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "slot": 3,
                 "weight": 30,
                 "conditions": {
                     "lockId": "lock_max_legendary_ultraTigurius"
@@ -1045,6 +1058,19 @@
                 }
             },
             {
+                "slot": 3,
+                "weight": 30,
+                "conditions": {
+                    "lockId": "lock_max_legendary_astarTerminator"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "mythicShards_astarTerminator:3",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 60
+                }
+            },
+            {
                 "weight": 1,
                 "conditions": {
                     "lockId": "lock_below_max_legendary_ultraTigurius"
@@ -1123,6 +1149,342 @@
                 },
                 "cronSchedule": "0 0 0 ? * * *",
                 "reward": "shards_ultraDreadnought:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_templSwordBrother"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_templSwordBrother:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_templAggressor"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_templAggressor:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_templAncient"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_templAncient:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_templChampion"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_templChampion:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_templHelbrecht"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_templHelbrecht:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_spaceWulfen"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_spaceWulfen:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_spaceHound"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_spaceHound:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_spaceRockfist"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_spaceRockfist:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_spaceStormcaller"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_spaceStormcaller:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_spaceBlackmane"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_spaceBlackmane:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_spaceWolfPriest"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_spaceWolfPriest:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_darkaHellblaster"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_darkaHellblaster:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_darkaTerminator"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_darkaTerminator:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_darkaCompanion"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_darkaCompanion:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_darkaAsmodai"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_darkaAsmodai:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_darkaAzrael"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_darkaAzrael:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_darkaSternguard"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_darkaSternguard:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_darkaStormSpeeder"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_darkaStormSpeeder:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_bloodIntercessor"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_bloodIntercessor:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_bloodDeathCompany"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_bloodDeathCompany:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_bloodSanguinary"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_bloodSanguinary:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_bloodMephiston"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_bloodMephiston:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_bloodDante"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_bloodDante:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_bloodTerminator"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_bloodTerminator:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_astarCyrus"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_astarCyrus:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_astarLysander"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_astarLysander:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_astarEradicator"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_astarEradicator:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_astarTerminator"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_astarTerminator:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -2667,343 +3029,6 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_templSwordBrother"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_templSwordBrother:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_templAggressor"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_templAggressor:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_templAncient"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_templAncient:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_templChampion"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_templChampion:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_templHelbrecht"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_templHelbrecht:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_spaceWulfen"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_spaceWulfen:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_spaceHound"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_spaceHound:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_spaceRockfist"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_spaceRockfist:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_spaceStormcaller"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_spaceStormcaller:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_spaceBlackmane"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_spaceBlackmane:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_spaceWolfPriest"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_spaceWolfPriest:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_darkaHellblaster"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_darkaHellblaster:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_darkaTerminator"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_darkaTerminator:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_darkaCompanion"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_darkaCompanion:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_darkaAsmodai"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_darkaAsmodai:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_darkaAzrael"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_darkaAzrael:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_darkaSternguard"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_darkaSternguard:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_darkaStormSpeeder"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_darkaStormSpeeder:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_bloodIntercessor"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_bloodIntercessor:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_bloodDeathCompany"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_bloodDeathCompany:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_bloodSanguinary"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_bloodSanguinary:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_bloodMephiston"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_bloodMephiston:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_bloodDante"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_bloodDante:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_bloodTerminator"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_bloodTerminator:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_astarCyrus"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_astarCyrus:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_astarLysander"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_astarLysander:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_astarEradicator"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_astarEradicator:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            }
-        ],
-        [
-            {
-                "slot": 7,
-                "weight": 1,
-                "conditions": {},
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "draft_abilityTokensMythic",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 30
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
                     "lockId": "lock_below_max_legendary_admecDominus"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
@@ -3131,6 +3156,19 @@
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
+                }
+            }
+        ],
+        [
+            {
+                "slot": 7,
+                "weight": 1,
+                "conditions": {},
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "draft_abilityTokensMythic",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 30
                 }
             }
         ],
@@ -3342,306 +3380,6 @@
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 145
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_deathTyphus"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_deathTyphus:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_deathBlightlord"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_deathBlightlord:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_deathRotbone"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_deathRotbone:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_deathPutrifier"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_deathPutrifier:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_deathBlightbringer"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_deathBlightbringer:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_deathCrawler"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_deathCrawler:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_thousTzaangor"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_thousTzaangor:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_thousTerminator"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_thousTerminator:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_thousInfernalMaster"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_thousInfernalMaster:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_thousSorcerer"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_thousSorcerer:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_thousAhriman"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_thousAhriman:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_thousSekhetar"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_thousSekhetar:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_thousDaemonPrince"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_thousDaemonPrince:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_worldTerminator"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_worldTerminator:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_worldJakhal"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_worldJakhal:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_worldEightbound"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_worldEightbound:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_worldExecutions"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_worldExecutions:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_worldKharn"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_worldKharn:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_emperNoiseMarine"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_emperNoiseMarine:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_emperFlawlessBlade"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_emperFlawlessBlade:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_emperKakophonist"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_emperKakophonist:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_emperExultant"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_emperExultant:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_emperLucius"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_emperLucius:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_lostaFearmonger"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_lostaFearmonger:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_lostaBile"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_lostaBile:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
                 }
             }
         ],
@@ -4427,7 +4165,6 @@
                 }
             },
             {
-                "slot": 9,
                 "weight": 30,
                 "conditions": {
                     "lockId": "lock_max_legendary_lostaFearmonger"
@@ -4440,7 +4177,6 @@
                 }
             },
             {
-                "slot": 9,
                 "weight": 30,
                 "conditions": {
                     "lockId": "lock_max_legendary_lostaBile"
@@ -4527,10 +4263,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_orksRuntherd"
+                    "lockId": "lock_below_max_legendary_deathTyphus"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_orksRuntherd:5",
+                "reward": "shards_deathTyphus:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4539,10 +4275,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_orksBigMek"
+                    "lockId": "lock_below_max_legendary_deathBlightlord"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_orksBigMek:5",
+                "reward": "shards_deathBlightlord:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4551,10 +4287,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_orksKillaKan"
+                    "lockId": "lock_below_max_legendary_deathRotbone"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_orksKillaKan:5",
+                "reward": "shards_deathRotbone:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4563,10 +4299,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_orksNob"
+                    "lockId": "lock_below_max_legendary_deathPutrifier"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_orksNob:5",
+                "reward": "shards_deathPutrifier:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4575,10 +4311,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_orksWarboss"
+                    "lockId": "lock_below_max_legendary_deathBlightbringer"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_orksWarboss:5",
+                "reward": "shards_deathBlightbringer:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4587,10 +4323,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_orksWeirdboy"
+                    "lockId": "lock_below_max_legendary_deathCrawler"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_orksWeirdboy:5",
+                "reward": "shards_deathCrawler:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4599,10 +4335,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_orksRukkatrukk"
+                    "lockId": "lock_below_max_legendary_thousTzaangor"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_orksRukkatrukk:5",
+                "reward": "shards_thousTzaangor:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4611,10 +4347,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_eldarRanger"
+                    "lockId": "lock_below_max_legendary_thousTerminator"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_eldarRanger:5",
+                "reward": "shards_thousTerminator:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4623,10 +4359,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_eldarAutarch"
+                    "lockId": "lock_below_max_legendary_thousInfernalMaster"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_eldarAutarch:5",
+                "reward": "shards_thousInfernalMaster:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4635,10 +4371,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_eldarFarseer"
+                    "lockId": "lock_below_max_legendary_thousSorcerer"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_eldarFarseer:5",
+                "reward": "shards_thousSorcerer:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4647,10 +4383,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_eldarMauganRa"
+                    "lockId": "lock_below_max_legendary_thousAhriman"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_eldarMauganRa:5",
+                "reward": "shards_thousAhriman:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4659,10 +4395,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_eldarJainZar"
+                    "lockId": "lock_below_max_legendary_thousSekhetar"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_eldarJainZar:5",
+                "reward": "shards_thousSekhetar:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4671,10 +4407,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_eldarLhykhis"
+                    "lockId": "lock_below_max_legendary_thousDaemonPrince"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_eldarLhykhis:5",
+                "reward": "shards_thousDaemonPrince:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4683,10 +4419,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tauMarksman"
+                    "lockId": "lock_below_max_legendary_worldTerminator"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tauMarksman:5",
+                "reward": "shards_worldTerminator:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4695,10 +4431,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tauCrisis"
+                    "lockId": "lock_below_max_legendary_worldJakhal"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tauCrisis:5",
+                "reward": "shards_worldJakhal:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4707,10 +4443,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tauDarkstrider"
+                    "lockId": "lock_below_max_legendary_worldEightbound"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tauDarkstrider:5",
+                "reward": "shards_worldEightbound:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4719,10 +4455,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tauAunShi"
+                    "lockId": "lock_below_max_legendary_worldExecutions"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tauAunShi:5",
+                "reward": "shards_worldExecutions:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4731,10 +4467,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tauShadowsun"
+                    "lockId": "lock_below_max_legendary_worldKharn"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tauShadowsun:5",
+                "reward": "shards_worldKharn:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4743,10 +4479,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tauFarsight"
+                    "lockId": "lock_below_max_legendary_emperNoiseMarine"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tauFarsight:5",
+                "reward": "shards_emperNoiseMarine:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4755,10 +4491,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tauBroadside"
+                    "lockId": "lock_below_max_legendary_emperFlawlessBlade"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tauBroadside:5",
+                "reward": "shards_emperFlawlessBlade:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4767,10 +4503,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tyranNeurothrope"
+                    "lockId": "lock_below_max_legendary_emperKakophonist"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tyranNeurothrope:5",
+                "reward": "shards_emperKakophonist:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4779,10 +4515,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tyranTyrantGuard"
+                    "lockId": "lock_below_max_legendary_emperExultant"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tyranTyrantGuard:5",
+                "reward": "shards_emperExultant:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4791,10 +4527,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tyranWingedPrime"
+                    "lockId": "lock_below_max_legendary_emperLucius"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tyranWingedPrime:5",
+                "reward": "shards_emperLucius:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4803,10 +4539,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tyranDeathleaper"
+                    "lockId": "lock_below_max_legendary_lostaFearmonger"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tyranDeathleaper:5",
+                "reward": "shards_lostaFearmonger:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -4815,142 +4551,10 @@
             {
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_below_max_legendary_tyranParasite"
+                    "lockId": "lock_below_max_legendary_lostaBile"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tyranParasite:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_tyranBiovore"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_tyranBiovore:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_genesBiophagus"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_genesBiophagus:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_genesMagus"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_genesMagus:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_genesPrimus"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_genesPrimus:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_genesKelermorph"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_genesKelermorph:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_genesPatriarch"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_genesPatriarch:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_votanBeserk"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_votanBeserk:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_votanIronmaster"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_votanIronmaster:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_votanMemnyr"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_votanMemnyr:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_votanChampion"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_votanChampion:5",
-                "cost": {
-                    "type": "elderShopCurrency",
-                    "amount": 20
-                }
-            },
-            {
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_below_max_legendary_votanUthar"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_votanUthar:5",
+                "reward": "shards_lostaBile:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -6249,6 +5853,438 @@
                 },
                 "cronSchedule": "0 0 0 ? * * *",
                 "reward": "shards_necroReanimator:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_orksRuntherd"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_orksRuntherd:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_orksBigMek"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_orksBigMek:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_orksKillaKan"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_orksKillaKan:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_orksNob"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_orksNob:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_orksWarboss"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_orksWarboss:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_orksWeirdboy"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_orksWeirdboy:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_orksRukkatrukk"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_orksRukkatrukk:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_eldarRanger"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_eldarRanger:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_eldarAutarch"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_eldarAutarch:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_eldarFarseer"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_eldarFarseer:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_eldarMauganRa"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_eldarMauganRa:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_eldarJainZar"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_eldarJainZar:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_eldarLhykhis"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_eldarLhykhis:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tauMarksman"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tauMarksman:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tauCrisis"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tauCrisis:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tauDarkstrider"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tauDarkstrider:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tauAunShi"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tauAunShi:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tauShadowsun"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tauShadowsun:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tauFarsight"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tauFarsight:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tauBroadside"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tauBroadside:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tyranNeurothrope"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tyranNeurothrope:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tyranTyrantGuard"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tyranTyrantGuard:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tyranWingedPrime"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tyranWingedPrime:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tyranDeathleaper"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tyranDeathleaper:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tyranParasite"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tyranParasite:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_tyranBiovore"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_tyranBiovore:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_genesBiophagus"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_genesBiophagus:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_genesMagus"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_genesMagus:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_genesPrimus"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_genesPrimus:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_genesKelermorph"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_genesKelermorph:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_genesPatriarch"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_genesPatriarch:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_votanBeserk"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_votanBeserk:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_votanIronmaster"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_votanIronmaster:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_votanMemnyr"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_votanMemnyr:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_votanChampion"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_votanChampion:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_votanUthar"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_votanUthar:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20

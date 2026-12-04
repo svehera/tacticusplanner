@@ -1,5 +1,6 @@
 {
     "eventName": "conflict_operations",
+    "gameModeIcon": "ui_gamemodeicon_conflictoperations.png",
     "tiers": {
         "default": {
             "liveEventConfig": {

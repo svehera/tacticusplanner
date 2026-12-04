@@ -1,5 +1,6 @@
 {
     "eventName": "trait_boost_flying",
+    "gameModeIcon": "ui_gamemodeicon_trait_boost_flying.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

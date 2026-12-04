@@ -1,0 +1,140 @@
+{
+    "eventName": "hse_deathwatch_vigil",
+    "gameModeIcon": "ui_gamemodeicon_deathwatch_vigil.png",
+    "tiers": {
+        "default": {
+            "liveEventConfig": {
+                "eventType": "homeScreenEvent",
+                "eventName": "hse_deathwatch_vigil",
+                "subtitleLocaKey": "",
+                "titleLocaKey": "",
+                "previewTitleLocaKey": "HomeScreenEvents/HomeScreenEvent_deathwatch_vigil_Interstitial_Header",
+                "visualId": "homescreenevent_deathwatch_vigil",
+                "offerId": "",
+                "shortDescriptionLocaKey": "",
+                "longDescriptionLocaKey": "",
+                "removalDelayAfterPurchase": "",
+                "previewSubtitleLocaKey": "HomeScreenEvents/HomeScreenEvent_deathwatch_vigil_Interstitial_Description",
+                "eventId": "hse_deathwatch_vigil",
+                "rewardProgressId": "hse_deathwatch_vigil",
+                "theme": "deathwatch_vigil",
+                "tradeInResourceCurrency": "gold",
+                "tradeInResourceAmountPerPoint": 100,
+                "endRewardTitle": "Inbox/SeasonalEvent_UnclaimedRewards_Title",
+                "endRewardBody": "Inbox/SeasonalEvent_UnclaimedRewards_Body",
+                "endRewardSender": "Inbox/Sender_Tacticus",
+                "endRewardValidFor": {
+                    "seconds": 0,
+                    "minutes": 0,
+                    "hours": 0,
+                    "days": 1
+                },
+                "trackers": [
+                    {
+                        "type": "killUnits",
+                        "scope": "personal",
+                        "points": 1,
+                        "locaKey": "HomeScreenEvents/Tracker_killunits_deathwatch_vigil_Description",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP"]
+                        },
+                        "traitRestrictions": {
+                            "allowed": ["Hero"]
+                        }
+                    }
+                ],
+                "unlockRequirements": {
+                    "PowerLevel": 7
+                }
+            },
+            "tieredProgressRewards": [
+                {
+                    "requiredProgress": 30,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 60,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 90,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 120,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 150,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 180,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 210,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 240,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 270,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 300,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 330,
+                    "chestRewardId": "shards_astarTerminator:5"
+                },
+                {
+                    "requiredProgress": 360,
+                    "chestRewardId": "shards_astarTerminator:10"
+                },
+                {
+                    "requiredProgress": 390,
+                    "chestRewardId": "shards_astarTerminator:10"
+                },
+                {
+                    "requiredProgress": 420,
+                    "chestRewardId": "shards_astarTerminator:10"
+                },
+                {
+                    "requiredProgress": 510,
+                    "chestRewardId": "eventSummoningToken_AdeptusAstartes"
+                },
+                {
+                    "requiredProgress": 540,
+                    "chestRewardId": "shards_astarTerminator:10"
+                },
+                {
+                    "requiredProgress": 570,
+                    "chestRewardId": "shards_astarTerminator:15"
+                },
+                {
+                    "requiredProgress": 600,
+                    "chestRewardId": "shards_astarTerminator:20"
+                },
+                {
+                    "requiredProgress": 690,
+                    "chestRewardId": "eventSummoningToken_AdeptusAstartes"
+                },
+                {
+                    "requiredProgress": 10,
+                    "chestRewardId": "shards_astarTerminator:5",
+                    "endless": true
+                }
+            ],
+            "descriptions": [
+                "<i>Deathwatch Vigil</i> is here",
+                "Play Arena battles and unlock <style=\"FactionIcon_AdeptusAstartes\">Obael</style>!",
+                "Earn <style=\"HSE_Points_DeathwatchVigil\">{[POINTS]} Deathwatch Vigil point</style> for each enemy <style=\"Character\">character</style> you defeat in Arena.\nCollect all shard rewards from this event to guarantee an <style=\"FactionIcon_AdeptusAstartes\">Obael</style> unlock!"
+            ]
+        }
+    }
+}

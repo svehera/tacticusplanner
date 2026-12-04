@@ -1,5 +1,6 @@
 {
     "eventName": "hse_trait_boost_terminator_armour",
+    "gameModeIcon": "ui_gamemodeicon_trait_boost_terminator_armour.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

@@ -707,6 +707,12 @@
         "name": "누바리 샬다르",
         "title": "이레디케이터 서전트"
     },
+    "astarTerminator": {
+        "extraShortName": "오바엘",
+        "shortName": "오바엘",
+        "name": "오바엘",
+        "title": "데스워치 터미네이터"
+    },
     "lostaFearmonger": {
         "extraShortName": "다라스",
         "shortName": "다라스",

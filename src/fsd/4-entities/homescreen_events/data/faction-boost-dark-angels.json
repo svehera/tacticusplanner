@@ -1,5 +1,6 @@
 {
     "eventName": "faction_boost_dark_angels",
+    "gameModeIcon": "ui_gamemodeicon_faction_boost_dark_angels.png",
     "tiers": {
         "high": {
             "liveEventConfig": {
