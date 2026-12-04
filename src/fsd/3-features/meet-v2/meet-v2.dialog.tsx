@@ -49,9 +49,7 @@ export const MeetV2Dialog: React.FC<Props> = ({ isOpen, onClose }) => {
                     <Section title="What it is">
                         <p className="m-0">
                             The rebuilt planner from the same team, in public beta. It covers about 70% of V1&apos;s
-                            features today, plus things V1 never had: a daily plan across raids, events and upgrades,
-                            projects that show which goals will be ready for a Legendary Event, Incursion planning and
-                            Legendary Event clear estimates.
+                            features today, and new releases ship every week.
                         </p>
                     </Section>
                     <Section title="Your account">
