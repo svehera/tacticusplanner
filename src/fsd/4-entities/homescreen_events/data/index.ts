@@ -19,10 +19,12 @@ export { default as globalHseOperationImperator } from './global-hse-operation-i
 export { default as hse11thEditionWeek1 } from './hse-11th-edition-week1.json';
 export { default as hse11thEditionWeek2 } from './hse-11th-edition-week2.json';
 export { default as hse11thEditionWeek3 } from './hse-11th-edition-week3.json';
+export { default as hseDeathwatchVigil } from './hse-deathwatch-vigil.json';
 export { default as hseFactionFocusOctober2026 } from './hse-faction-focus-october-2026.json';
 export { default as hseFactionBoostWorldEaters } from './hse-faction-boost-world-eaters.json';
 export { default as hseTraitBoostRapidAssault } from './hse-trait-boost-rapid-assault.json';
 export { default as hseTraitBoostTerminatorArmour } from './hse-trait-boost-terminator-armour.json';
+export { default as hseXenosHunt } from './hse-xenos-hunt.json';
 export { default as killTyranids } from './kill-tyranids.json';
 export { default as machineHunt } from './machine-hunt.json';
 export { default as rarityTrainingRush } from './rarity-training-rush.json';

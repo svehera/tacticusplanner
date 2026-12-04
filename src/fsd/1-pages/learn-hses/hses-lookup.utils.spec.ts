@@ -43,6 +43,16 @@ describe('hseRewardInfo', () => {
     });
 });
 
+describe('hseRewardInfo character shards', () => {
+    it('labels shards_{unitId} rewards with the character name', () => {
+        expect(hseRewardInfo('shards_astarTerminator:5')).toMatchObject({
+            label: 'Obael Shards',
+            qty: 5,
+            resolved: true,
+        });
+    });
+});
+
 describe('hseOfferRewardInfo', () => {
     it('resolves every reward offered by every HSE offer', () => {
         const missing = collectUnresolved(hseOfferRewardInfo, tier =>
