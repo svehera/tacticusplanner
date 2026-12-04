@@ -71,8 +71,8 @@ export const MeetV2Dialog: React.FC<Props> = ({ isOpen, onClose }) => {
                             <li>Onslaught and campaign event progress, and roster snapshots</li>
                         </ul>
                         <p className="m-0">
-                            Not yet: War Defense and War Offense plans, and Legendary Event progress. Your roster itself
-                            syncs from the game with your API key.
+                            Your roster and Legendary Event progress sync from the game with your API key. Not imported
+                            yet: War Defense and War Offense plans.
                         </p>
                     </Section>
                     <Section title="V1 stays">
