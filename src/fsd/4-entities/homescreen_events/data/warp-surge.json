@@ -1,5 +1,6 @@
 {
     "eventName": "warp_surge",
+    "gameModeIcon": "ui_gamemodeicon_warpsurge.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

@@ -9641,6 +9641,88 @@
                 [200, 249, 53, 67, 40, 50]
             ]
         },
+        "astarTerminator": {
+            "name": "Obael",
+            "FactionId": "AdeptusAstartes",
+            "Subfaction": "Deathwatch",
+            "GrandAllianceId": "Imperial",
+            "BaseRarity": "Rare",
+            "powerMultiplier": 82,
+            "Movement": 2,
+            "weapons": [
+                {
+                    "hits": 3,
+                    "DamageProfile": "Power"
+                },
+                {
+                    "hits": 4,
+                    "DamageProfile": "Bolter",
+                    "Range": 2
+                }
+            ],
+            "stats": {
+                "Health": 105,
+                "Damage": 24,
+                "FixedArmor": 26,
+                "ProgressionIndex": 6
+            },
+            "traits": ["Hero", "TerminatorArmour", "TeleportStrike", "CrushingStrike", "FinalJustice"],
+            "activeAbilities": ["DeathwatchTactics"],
+            "passiveAbilities": ["FeastOfTheUltimateWarrior"],
+            "itemSlots": ["I_Crit", "I_Block", "I_Booster_Crit"],
+            "itemSlotsRelic": [2],
+            "eligibilityRequirements": {
+                "canDropIfHeroUnlocked": true,
+                "canDropIfHeroNotUnlocked": false,
+                "timestampIfHeroUnlocked": 1798243200000
+            },
+            "releaseStatus": "1796860800000",
+            "unlockQuestIds": ["hero_astarTerminator_01"],
+            "upgrades": [
+                ["upgHpC002", "upgHpC004", "upgDmgC009", "upgDmgC011", "upgArmC002", "upgArmC013"],
+                ["upgHpC014", "upgHpC015", "upgDmgU012", "upgDmgU015C", "upgArmC013", "upgArmC001"],
+                ["upgHpU014", "upgHpU018C", "upgDmgC001", "upgDmgC010", "upgArmU005", "upgArmU009"],
+                ["upgHpU004C", "upgHpU017", "upgDmgU012", "upgDmgU010", "upgArmU009", "upgArmU010C"],
+                ["upgHpU014", "upgHpR017C", "upgDmgU001C", "upgDmgU011", "upgArmR005", "upgArmU001"],
+                ["upgHpR012C", "upgHpU006", "upgDmgR021", "upgDmgR010C", "upgArmU010C", "upgArmR015"],
+                ["upgHpR043", "upgHpR005", "upgDmgR001C", "upgDmgR005", "upgArmR003C", "upgArmR012C"],
+                ["upgHpE020C", "upgHpR013C", "upgDmgR006", "upgDmgE006C", "upgArmR005", "upgArmR001C"],
+                ["upgHpR002", "upgHpE007C", "upgDmgE021C", "upgDmgR015C", "upgArmE020C", "upgArmE013"],
+                ["upgHpE020C", "upgHpE003", "upgDmgE021C", "upgDmgE001", "upgArmE020C", "upgArmE004C"],
+                ["upgHpL101", "upgHpE002C", "upgDmgL021C", "upgDmgE006C", "upgArmE020C", "upgArmE006C"],
+                ["upgHpE020C", "upgHpL017C", "upgDmgE021C", "upgDmgL015C", "upgArmL001", "upgArmL004C"],
+                ["upgHpL020C", "upgHpL009C", "upgDmgL001", "upgDmgL005C", "upgArmL020C", "upgArmL006C"],
+                ["upgHpL131C", "upgHpL002C", "upgDmgL021C", "upgDmgL015C", "upgArmL020C", "upgArmL010C"],
+                ["upgHpL020C", "upgHpL001C", "upgDmgL121C", "upgDmgL007C", "upgArmL120C", "upgArmL006C"],
+                ["upgHpL120C", "upgHpL013C", "upgDmgL121C", "upgDmgL006C", "upgArmL120C", "upgArmL004C"],
+                ["upgHpL120C", "upgHpL213C", "upgDmgL121C", "upgDmgL213C", "upgArmL120C", "upgArmL213C"],
+                ["upgHpL120C", "upgHpL213C", "upgDmgM213C", "upgDmgL213C", "upgArmM211C", "upgArmL213C"],
+                ["upgHpM143C", "upgHpL213C", "upgDmgM213C", "upgDmgL213C", "upgArmM214C", "upgArmL213C"],
+                ["upgHpECS", "upgHpCS", "upgDmgECS", "upgDmgCS", "upgArmECS", "upgArmCS"]
+            ],
+            "upgradesStatIncrease": [
+                [13, 13, 3, 3, 4, 4],
+                [17, 17, 3, 5, 4, 4],
+                [16, 25, 5, 5, 5, 5],
+                [31, 21, 6, 6, 5, 7],
+                [22, 43, 8, 6, 10, 6],
+                [54, 27, 8, 10, 10, 10],
+                [51, 51, 14, 10, 13, 13],
+                [71, 57, 11, 18, 13, 18],
+                [60, 100, 20, 16, 22, 18],
+                [111, 89, 26, 20, 25, 25],
+                [125, 125, 31, 26, 31, 31],
+                [143, 171, 33, 39, 35, 42],
+                [196, 196, 41, 49, 49, 49],
+                [246, 246, 56, 56, 61, 61],
+                [308, 308, 71, 71, 76, 76],
+                [385, 385, 88, 88, 95, 95],
+                [482, 482, 110, 110, 119, 119],
+                [262, 262, 64, 55, 70, 60],
+                [283, 242, 65, 55, 70, 60],
+                [233, 292, 53, 67, 58, 72]
+            ]
+        },
         "lostaFearmonger": {
             "name": "Daras",
             "FactionId": "TheLostAndTheDamned",
@@ -9783,26 +9865,26 @@
                 ["upgHpECS", "upgHpCS", "upgDmgECS", "upgDmgCS", "upgArmECS", "upgArmCS"]
             ],
             "upgradesStatIncrease": [
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1],
-                [1, 1, 1, 1, 1, 1]
+                [12, 12, 4, 4, 3, 3],
+                [14, 14, 4, 7, 3, 3],
+                [14, 21, 7, 7, 3, 3],
+                [26, 18, 8, 8, 4, 6],
+                [19, 37, 12, 8, 7, 4],
+                [47, 23, 11, 14, 8, 8],
+                [44, 44, 18, 14, 9, 9],
+                [60, 48, 15, 25, 10, 13],
+                [51, 86, 28, 22, 16, 13],
+                [96, 76, 35, 28, 18, 18],
+                [107, 107, 43, 36, 23, 23],
+                [122, 147, 45, 54, 25, 31],
+                [168, 168, 56, 67, 36, 36],
+                [211, 211, 77, 77, 44, 44],
+                [264, 264, 97, 97, 56, 56],
+                [330, 330, 121, 121, 70, 70],
+                [413, 413, 152, 152, 87, 87],
+                [225, 225, 88, 76, 51, 43],
+                [242, 208, 89, 76, 51, 44],
+                [200, 249, 73, 92, 42, 53]
             ]
         }
     },
@@ -15451,6 +15533,9 @@
         "EnvStatBoost:FactionBoost_WorldEaters": {
             "baseMultiplier": 100
         },
+        "EnvStatBoost:FactionBoost_AdeptusAstartes": {
+            "baseMultiplier": 100
+        },
         "EnvStatBoost:TraitBoost_Flying": {
             "baseMultiplier": 100
         },
@@ -15773,6 +15858,12 @@
             "baseMultiplier": 100
         },
         "CrucibleOfBattle": {
+            "baseMultiplier": 100
+        },
+        "DeathwatchTactics": {
+            "baseMultiplier": 100
+        },
+        "FeastOfTheUltimateWarrior": {
             "baseMultiplier": 100
         },
         "PrimeTestSubject": {

@@ -1,5 +1,6 @@
 {
     "eventName": "trait_boost_psyker",
+    "gameModeIcon": "ui_gamemodeicon_trait_boost_psyker.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

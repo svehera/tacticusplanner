@@ -1,5 +1,6 @@
 {
     "eventName": "machine_hunt",
+    "gameModeIcon": "ui_gamemodeicon_machinehunt.png",
     "tiers": {
         "high": {
             "liveEventConfig": {

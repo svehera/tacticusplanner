@@ -1,5 +1,6 @@
 {
     "eventName": "global_hse_11th_edition_week3_orks",
+    "gameModeIcon": "ui_gamemodeicon_global_hse_11th_edition_orks.png",
     "tiers": {
         "default": {
             "liveEventConfig": {

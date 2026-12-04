@@ -1,5 +1,6 @@
 {
     "eventName": "hse_faction_focus_october_2026",
+    "gameModeIcon": "ui_gamemodeicon_factionfocus.png",
     "tiers": {
         "default": {
             "liveEventConfig": {

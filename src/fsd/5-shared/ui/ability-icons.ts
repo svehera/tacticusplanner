@@ -86,6 +86,7 @@ import DawnBladeIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ab
 import DeathFromAboveIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_DeathFromAbove.png';
 import DeathOnTheWindIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_DeathOnTheWind.png';
 import DeathScreamIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_DeathScream.png';
+import DeathwatchTacticsIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_DeathwatchTactics.png';
 import DeathwingIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_Deathwing.png';
 import DeathwingKnightIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_Deathwing.png';
 import DecoysAndMisdirectionIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_DecoysAndMisdirection.png';
@@ -128,6 +129,7 @@ import FabricatorClawArrayIcon from '@/assets/images/snowprint_assets/abilities/
 import FealtyIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_Fealty.png';
 import FearedInterrogatorIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_FearedInterrogator.png';
 import FearOfTheUnseenIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_FearOfTheUnseen.png';
+import FeastOfTheUltimateWarriorIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_FeastOfTheUltimateWarrior.png';
 import FeederTendrilsIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_FeederTendrils.png';
 import FidelityIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_Fidelity.png';
 import FieldsOfFireIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_FieldsOfFire.png';
@@ -581,6 +583,7 @@ export const abilityIcons: Record<string, IconData> = {
     DeathFromAbove: { file: DeathFromAboveIcon, name: 'Death From Above' },
     DeathOnTheWind: { file: DeathOnTheWindIcon, name: 'Death on the Wind' },
     DeathScream: { file: DeathScreamIcon, name: 'Death Scream' },
+    DeathwatchTactics: { file: DeathwatchTacticsIcon, name: 'Deathwatch Tactics' },
     Deathwing: { file: DeathwingIcon, name: 'Deathwing' },
     DeathwingKnight: { file: DeathwingKnightIcon, name: 'Deathwing' },
     DecoysAndMisdirection: { file: DecoysAndMisdirectionIcon, name: 'Decoys and Misdirection' },
@@ -623,6 +626,7 @@ export const abilityIcons: Record<string, IconData> = {
     Fealty: { file: FealtyIcon, name: 'Fealty' },
     FearOfTheUnseen: { file: FearOfTheUnseenIcon, name: 'Fear of the Unseen' },
     FearedInterrogator: { file: FearedInterrogatorIcon, name: 'Feared Interrogator' },
+    FeastOfTheUltimateWarrior: { file: FeastOfTheUltimateWarriorIcon, name: 'Feast of the Ultimate Warrior' },
     FeederTendrils: { file: FeederTendrilsIcon, name: 'Feeder Tendrils' },
     Fidelity: { file: FidelityIcon, name: 'Fidelity' },
     FieldsOfFire: { file: FieldsOfFireIcon, name: 'Fields of Fire' },

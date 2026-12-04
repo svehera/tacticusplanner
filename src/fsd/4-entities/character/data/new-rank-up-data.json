@@ -2595,6 +2595,28 @@
         "Adamantine I": ["upgHpM143C", "upgHpL213C", "upgDmgM214C", "upgDmgL213C", "upgArmM214C", "upgArmL213C"],
         "Adamantine II": ["upgHpECS", "upgHpCS", "upgDmgECS", "upgDmgCS", "upgArmECS", "upgArmCS"]
     },
+    "astarTerminator": {
+        "Stone I": ["upgHpC002", "upgHpC004", "upgDmgC009", "upgDmgC011", "upgArmC002", "upgArmC013"],
+        "Stone II": ["upgHpC014", "upgHpC015", "upgDmgU012", "upgDmgU015C", "upgArmC013", "upgArmC001"],
+        "Stone III": ["upgHpU014", "upgHpU018C", "upgDmgC001", "upgDmgC010", "upgArmU005", "upgArmU009"],
+        "Iron I": ["upgHpU004C", "upgHpU017", "upgDmgU012", "upgDmgU010", "upgArmU009", "upgArmU010C"],
+        "Iron II": ["upgHpU014", "upgHpR017C", "upgDmgU001C", "upgDmgU011", "upgArmR005", "upgArmU001"],
+        "Iron III": ["upgHpR012C", "upgHpU006", "upgDmgR021", "upgDmgR010C", "upgArmU010C", "upgArmR015"],
+        "Bronze I": ["upgHpR043", "upgHpR005", "upgDmgR001C", "upgDmgR005", "upgArmR003C", "upgArmR012C"],
+        "Bronze II": ["upgHpE020C", "upgHpR013C", "upgDmgR006", "upgDmgE006C", "upgArmR005", "upgArmR001C"],
+        "Bronze III": ["upgHpR002", "upgHpE007C", "upgDmgE021C", "upgDmgR015C", "upgArmE020C", "upgArmE013"],
+        "Silver I": ["upgHpE020C", "upgHpE003", "upgDmgE021C", "upgDmgE001", "upgArmE020C", "upgArmE004C"],
+        "Silver II": ["upgHpL101", "upgHpE002C", "upgDmgL021C", "upgDmgE006C", "upgArmE020C", "upgArmE006C"],
+        "Silver III": ["upgHpE020C", "upgHpL017C", "upgDmgE021C", "upgDmgL015C", "upgArmL001", "upgArmL004C"],
+        "Gold I": ["upgHpL020C", "upgHpL009C", "upgDmgL001", "upgDmgL005C", "upgArmL020C", "upgArmL006C"],
+        "Gold II": ["upgHpL131C", "upgHpL002C", "upgDmgL021C", "upgDmgL015C", "upgArmL020C", "upgArmL010C"],
+        "Gold III": ["upgHpL020C", "upgHpL001C", "upgDmgL121C", "upgDmgL007C", "upgArmL120C", "upgArmL006C"],
+        "Diamond I": ["upgHpL120C", "upgHpL013C", "upgDmgL121C", "upgDmgL006C", "upgArmL120C", "upgArmL004C"],
+        "Diamond II": ["upgHpL120C", "upgHpL213C", "upgDmgL121C", "upgDmgL213C", "upgArmL120C", "upgArmL213C"],
+        "Diamond III": ["upgHpL120C", "upgHpL213C", "upgDmgM213C", "upgDmgL213C", "upgArmM211C", "upgArmL213C"],
+        "Adamantine I": ["upgHpM143C", "upgHpL213C", "upgDmgM213C", "upgDmgL213C", "upgArmM214C", "upgArmL213C"],
+        "Adamantine II": ["upgHpECS", "upgHpCS", "upgDmgECS", "upgDmgCS", "upgArmECS", "upgArmCS"]
+    },
     "lostaFearmonger": {
         "Stone I": ["upgHpC015", "upgHpC010", "upgDmgC010", "upgDmgC014", "upgArmC003", "upgArmC013"],
         "Stone II": ["upgHpC013", "upgHpC002", "upgDmgU010", "upgDmgU016C", "upgArmC013", "upgArmC007"],

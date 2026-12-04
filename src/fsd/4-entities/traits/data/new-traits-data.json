@@ -84,12 +84,6 @@
         "description": "For attacks with <style=\"Stat_Range\">range 3</style> or more, has <style=\"Stat_Hits\">+{[extraHit]} hits</style> if the target is at <style=\"Stat_Range\">range 2</style>."
     },
     {
-        "id": "DeathToTheFalseEmperor",
-        "name": "Let the Galaxy Burn",
-        "styledName": "<style=\"Death_To_The_False_Emperor\">Let the Galaxy Burn</style>",
-        "description": "Whenever attacking an enemy, there’s a <style=\"Stat_Chance\">50% chance</style> that one additional <style=\"Stat_Hits\">hit</style> is scored against that unit, or a unit adjacent to it, if that unit is not <style=\"Aliance_Chaos\">Chaos</style>. This applies regardless of which side the unit is on."
-    },
-    {
         "id": "Diminutive",
         "name": "Diminutive",
         "styledName": "<style=\"Diminutive\">Diminutive</style>",
