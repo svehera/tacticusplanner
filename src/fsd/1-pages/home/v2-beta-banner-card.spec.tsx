@@ -1,5 +1,7 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
+
+import { dismissV2BetaBanner } from '@/fsd/3-features/meet-v2';
 
 import { V2BetaBanner } from './v2-beta-banner-card';
 
@@ -50,5 +52,26 @@ describe('V2BetaBanner', () => {
         fireEvent.click(screen.getByTestId('meet-v2-open'));
 
         expect(localStorage.setItem).toHaveBeenCalledWith('home-v2-beta-banner-dismissed', expect.any(String));
+    });
+
+    it('hides at once when V2 is opened from another entry point', () => {
+        render(<V2BetaBanner />);
+        expect(screen.getByTestId('v2-beta-banner')).toBeInTheDocument();
+
+        vi.mocked(localStorage.getItem).mockReturnValue(String(Date.now()));
+        act(() => dismissV2BetaBanner());
+
+        expect(screen.queryByTestId('v2-beta-banner')).not.toBeInTheDocument();
+    });
+
+    it('stays hidden for the visit when storage refuses the dismissal', () => {
+        vi.mocked(localStorage.setItem).mockImplementation(() => {
+            throw new Error('blocked');
+        });
+        render(<V2BetaBanner />);
+
+        fireEvent.click(screen.getByTestId('v2-beta-banner-later'));
+
+        expect(screen.queryByTestId('v2-beta-banner')).not.toBeInTheDocument();
     });
 });

@@ -1,15 +1,17 @@
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 
-import { MeetV2Dialog, dismissV2BetaBanner, isV2BetaBannerVisible, v2BetaUpdatesLink } from '@/fsd/3-features/meet-v2';
+import {
+    MeetV2Dialog,
+    dismissV2BetaBanner,
+    isV2BetaBannerVisible,
+    subscribeToV2BetaBannerDismissal,
+    v2BetaUpdatesLink,
+} from '@/fsd/3-features/meet-v2';
 
 export const V2BetaBanner = () => {
-    const [isVisible, setIsVisible] = useState(() => isV2BetaBannerVisible());
+    // Any entry point that opens V2 (this card, the top bar, the menu) snoozes the card, so it hides at once.
+    const isVisible = useSyncExternalStore(subscribeToV2BetaBannerDismissal, () => isV2BetaBannerVisible());
     const [isDialogOpen, setIsDialogOpen] = useState(false);
-
-    const hide = () => {
-        dismissV2BetaBanner();
-        setIsVisible(false);
-    };
 
     return (
         <>
@@ -45,7 +47,7 @@ export const V2BetaBanner = () => {
                         </button>
                         <button
                             type="button"
-                            onClick={hide}
+                            onClick={() => dismissV2BetaBanner()}
                             data-testid="v2-beta-banner-later"
                             className="inline-flex cursor-pointer items-center justify-center rounded-lg px-3 py-2 text-sm font-semibold text-(--soft-fg) transition-colors hover:bg-(--primary)/10 hover:text-(--fg)">
                             Later
@@ -53,14 +55,7 @@ export const V2BetaBanner = () => {
                     </div>
                 </section>
             )}
-            <MeetV2Dialog
-                isOpen={isDialogOpen}
-                onClose={() => {
-                    setIsDialogOpen(false);
-                    // Opening V2 from the dialog snoozes the banner; re-read so it hides right away.
-                    setIsVisible(isV2BetaBannerVisible());
-                }}
-            />
+            <MeetV2Dialog isOpen={isDialogOpen} onClose={() => setIsDialogOpen(false)} />
         </>
     );
 };
