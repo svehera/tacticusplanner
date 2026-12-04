@@ -49,14 +49,15 @@ export const MeetV2Dialog: React.FC<Props> = ({ isOpen, onClose }) => {
                     <Section title="What it is">
                         <p className="m-0">
                             The rebuilt planner from the same team, in public beta. It covers about 70% of V1&apos;s
-                            features today and adds Projects, a Home dashboard and a guided tour.
+                            features today, plus things V1 never had: a daily plan across raids, events and upgrades,
+                            projects that show which goals will be ready for a Legendary Event, Incursion planning and
+                            Legendary Event clear estimates.
                         </p>
                     </Section>
                     <Section title="Your account">
                         <p className="m-0">
-                            V2 is a separate app, so it needs its own sign-in: Google, or an email and a password. The
-                            sign-in page is run by Microsoft, but you don&apos;t need a Microsoft account. The planner
-                            doesn&apos;t store your email.
+                            V2 is a separate app, so it needs its own sign-in: Google, or an email and a password. No
+                            Microsoft account needed, and the planner doesn&apos;t store your email.
                         </p>
                     </Section>
                     <Section title="Your data">
