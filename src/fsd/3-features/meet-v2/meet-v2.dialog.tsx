@@ -67,12 +67,13 @@ export const MeetV2Dialog: React.FC<Props> = ({ isOpen, onClose }) => {
                         </p>
                         <ul className="m-0 list-disc pl-5">
                             <li>your Tacticus API key, user ID and guild key</li>
-                            <li>goals, teams and Legendary Event teams</li>
+                            <li>goals, and your teams for every mode, Guild War included</li>
+                            <li>Legendary Event teams, notes and run plans</li>
                             <li>Onslaught and campaign event progress, and roster snapshots</li>
                         </ul>
                         <p className="m-0">
-                            Your roster and Legendary Event progress sync from the game with your API key. Not imported
-                            yet: War Defense and War Offense plans.
+                            Your roster and Legendary Event battle progress sync from the game with your API key. Not
+                            imported yet: War Offense deployed units and War Defense slot picks.
                         </p>
                     </Section>
                     <Section title="V1 stays">
