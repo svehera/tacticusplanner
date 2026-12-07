@@ -16,9 +16,11 @@ import { IReleaseNote, IVersionReleaseNotes } from './whats-new.model';
 interface Props {
     isOpen: boolean;
     onClose: () => void;
+    /** Opens the "Meet V2" dialog from a release note with `action: 'meetV2'`; without it the button is hidden. */
+    onMeetV2?: () => void;
 }
 
-export const WhatsNewDialog: React.FC<Props> = ({ isOpen, onClose }) => {
+export const WhatsNewDialog: React.FC<Props> = ({ isOpen, onClose, onMeetV2 }) => {
     const { t } = useTranslation();
     return (
         <Dialog open={isOpen} fullWidth>
@@ -37,7 +39,7 @@ export const WhatsNewDialog: React.FC<Props> = ({ isOpen, onClose }) => {
             <DialogContent>
                 <Box className="m-5">
                     {releaseNotes.map(x => (
-                        <VersionReleaseNotes key={x.version} releaseNotes={x} />
+                        <VersionReleaseNotes key={x.version} releaseNotes={x} onMeetV2={onMeetV2} />
                     ))}
                 </Box>
             </DialogContent>
@@ -50,7 +52,13 @@ export const WhatsNewDialog: React.FC<Props> = ({ isOpen, onClose }) => {
     );
 };
 
-const VersionReleaseNotes = ({ releaseNotes }: { releaseNotes: IVersionReleaseNotes }) => {
+const VersionReleaseNotes = ({
+    releaseNotes,
+    onMeetV2,
+}: {
+    releaseNotes: IVersionReleaseNotes;
+    onMeetV2?: () => void;
+}) => {
     const { t } = useTranslation();
     return (
         <div>
@@ -66,6 +74,7 @@ const VersionReleaseNotes = ({ releaseNotes }: { releaseNotes: IVersionReleaseNo
                     subtitle={t('whatsNew.sections.new')}
                     version={releaseNotes.version}
                     releaseNotes={releaseNotes.new}
+                    onMeetV2={onMeetV2}
                 />
             )}
 
@@ -92,10 +101,12 @@ const ReleaseNotes = ({
     subtitle,
     releaseNotes,
     version,
+    onMeetV2,
 }: {
     subtitle: string;
     version: string;
     releaseNotes: IReleaseNote[];
+    onMeetV2?: () => void;
 }) => {
     const { t } = useTranslation();
     return (
@@ -124,6 +135,13 @@ const ReleaseNotes = ({
                                     </li>
                                 ))}
                             </ul>
+                        ) : undefined}
+                        {releaseNote.action === 'meetV2' && onMeetV2 ? (
+                            <div className="pt-2">
+                                <Button onClick={onMeetV2} variant="contained" data-testid="whats-new-meet-v2">
+                                    Learn about V2
+                                </Button>
+                            </div>
                         ) : undefined}
                         {releaseNote.images?.length
                             ? releaseNote.images.map((image, imageIndex) => (
