@@ -1,9 +1,10 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import { dismissV2BetaBanner, isV2BetaBannerVisible } from './meet-v2';
+import { dismissV2BetaBanner, isV2BetaBannerVisible, isV2PromoActive } from './meet-v2';
 
 const day = 24 * 60 * 60 * 1000;
-const dismissedAt = new Date(2026, 11, 1).getTime();
+// Before the December promo, which changes visibility on its own.
+const dismissedAt = new Date(2026, 10, 20).getTime();
 
 describe('V2 beta banner', () => {
     afterEach(() => {
@@ -30,5 +31,23 @@ describe('V2 beta banner', () => {
     it('shows again for players who dismissed it before dismissals expired', () => {
         vi.mocked(localStorage.getItem).mockReturnValue('true');
         expect(isV2BetaBannerVisible(dismissedAt)).toBe(true);
+    });
+
+    it('mentions the V2 promo code from 4 through 13 December', () => {
+        expect(isV2PromoActive(new Date(2026, 11, 3, 23, 59).getTime())).toBe(false);
+        expect(isV2PromoActive(new Date(2026, 11, 4).getTime())).toBe(true);
+        expect(isV2PromoActive(new Date(2026, 11, 13, 23, 59).getTime())).toBe(true);
+        expect(isV2PromoActive(new Date(2026, 11, 14).getTime())).toBe(false);
+    });
+
+    it('shows the promo hint to players who dismissed the banner before the promo started', () => {
+        vi.mocked(localStorage.getItem).mockReturnValue(String(new Date(2026, 11, 1).getTime()));
+        expect(isV2BetaBannerVisible(new Date(2026, 11, 5).getTime())).toBe(true);
+    });
+
+    it('respects a dismissal made during the promo', () => {
+        const duringPromo = new Date(2026, 11, 5).getTime();
+        vi.mocked(localStorage.getItem).mockReturnValue(String(duringPromo));
+        expect(isV2BetaBannerVisible(duringPromo + day)).toBe(false);
     });
 });
