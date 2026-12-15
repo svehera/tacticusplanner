@@ -263,6 +263,12 @@
         "name": "至高元帥赫爾布萊特",
         "title": "黑色聖殿至高元帥"
     },
+    "templGrimaldus": {
+        "extraShortName": "格里馬爾杜斯",
+        "shortName": "格里馬爾杜斯牧師",
+        "name": "梅雷克・格里馬爾杜斯牧師",
+        "title": "黑色聖殿高階牧師"
+    },
     "eldarRanger": {
         "extraShortName": "卡蘭達斯",
         "shortName": "卡蘭達斯",
@@ -712,6 +718,12 @@
         "shortName": "奧貝爾",
         "name": "歐貝爾",
         "title": "死亡守望終結者"
+    },
+    "astarLibrarian": {
+        "extraShortName": "雷茲贊",
+        "shortName": "雷茲贊",
+        "name": "雷茲贊・莫拉杜斯",
+        "title": "穿著恐懼護甲的智庫館長"
     },
     "lostaFearmonger": {
         "extraShortName": "達拉斯",

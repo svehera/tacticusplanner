@@ -996,7 +996,7 @@
                 {
                     "variant": "S4_M_SHD",
                     "title": "Kill. Maim. Burn.",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 1999,
                     "rewards": [
@@ -1012,7 +1012,7 @@
                 {
                     "variant": "S4_CUREL_SHD",
                     "title": "Kill. Maim. Burn.",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 1999,
                     "rewards": [
@@ -1039,7 +1039,7 @@
                 {
                     "variant": "S4_M_HD",
                     "title": "Kill. Maim. Burn.",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 1499,
                     "rewards": [
@@ -1054,7 +1054,7 @@
                 {
                     "variant": "S4_CUREL_HD",
                     "title": "Kill. Maim. Burn.",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 1499,
                     "rewards": [
@@ -1081,7 +1081,7 @@
                 {
                     "variant": "S4_M_MD",
                     "title": "Kill. Maim. Burn.",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 999,
                     "rewards": [
@@ -1094,7 +1094,7 @@
                 {
                     "variant": "S4_CUREL_MD",
                     "title": "Kill. Maim. Burn.",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 999,
                     "rewards": [
@@ -1117,7 +1117,7 @@
                 {
                     "variant": "S4_M_LD",
                     "title": "Kill. Maim. Burn.",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 499,
                     "rewards": [
@@ -1130,7 +1130,7 @@
                 {
                     "variant": "S4_CUREL_LD",
                     "title": "Kill. Maim. Burn.",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 499,
                     "rewards": [

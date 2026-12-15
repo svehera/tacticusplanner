@@ -199,6 +199,7 @@
     "R_Crit_HeadwoppasKillchoppa": "Koupsek de Headwoppa",
     "R_Crit_Helspear": "Lance Infernale",
     "R_Crit_Fidelity": "Fidélité",
+    "R_Crit_BladeOfTheLaer": "Lame des Laer",
     "R_Booster_Crit_KardiocoreGalvanus": "Kardiopile Galvanus",
     "R_Booster_Crit_AmuletOfTheVoidwyrm": "Amulette du Wyrm du Néant",
     "R_Booster_Crit_BookOfFate": "Livre du Destin",
@@ -209,11 +210,13 @@
     "R_Booster_Crit_WyrdmakersHelm": "Heaume du Wyrd",
     "R_Booster_Crit_ChaliceOfBaal": "Calice de Baal",
     "R_Booster_Crit_PhasalSubjugator": "Subjugateur de Phase",
+    "R_Booster_Crit_TempleRelics": "Reliques du Temple",
     "R_Defensive_RelicOfLostCadia": "Relique de la Défunte Cadia",
     "R_Defensive_SupaCyborkBody": "Corps de Supa-Cybork",
     "R_Defensive_Thrydderghyre": "Thrydderghyre",
     "R_Block_DaemonfleshPlate": "Plate de Chair Démoniaque",
     "R_Booster_Block_PhoenixGem": "Gemme phénix",
     "R_Booster_Block_NornCrown": "Couronne des Nornes",
-    "R_Booster_Block_LionHelmRelic": "Heaume du Lion"
+    "R_Booster_Block_LionHelmRelic": "Heaume du Lion",
+    "R_Booster_Block_TheUnwillingOrb": "L'Orbe de Subjugation"
 }

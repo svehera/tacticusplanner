@@ -199,6 +199,7 @@
     "R_Crit_HeadwoppasKillchoppa": "헤드워파의 킬초파",
     "R_Crit_Helspear": "헬스피어",
     "R_Crit_Fidelity": "충의",
+    "R_Crit_BladeOfTheLaer": "라에르의 검",
     "R_Booster_Crit_KardiocoreGalvanus": "심핵 갈바누스",
     "R_Booster_Crit_AmuletOfTheVoidwyrm": "보이드웜의 애뮬릿",
     "R_Booster_Crit_BookOfFate": "운명의 서",
@@ -209,11 +210,13 @@
     "R_Booster_Crit_WyrdmakersHelm": "운명 설계자의 투구",
     "R_Booster_Crit_ChaliceOfBaal": "바알의 성배",
     "R_Booster_Crit_PhasalSubjugator": "위상 예속자",
+    "R_Booster_Crit_TempleRelics": "사원의 유물",
     "R_Defensive_RelicOfLostCadia": "잃어버린 카디아의 유물",
     "R_Defensive_SupaCyborkBody": "수파 사이보크 바디",
     "R_Defensive_Thrydderghyre": "스리더가이어",
     "R_Block_DaemonfleshPlate": "데몬플레시 플레이트",
     "R_Booster_Block_PhoenixGem": "불사조 보석",
     "R_Booster_Block_NornCrown": "노른의 왕관",
-    "R_Booster_Block_LionHelmRelic": "사자 투구"
+    "R_Booster_Block_LionHelmRelic": "사자 투구",
+    "R_Booster_Block_TheUnwillingOrb": "불복의 오브"
 }

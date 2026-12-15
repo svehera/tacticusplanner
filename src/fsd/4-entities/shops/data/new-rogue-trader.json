@@ -15,7 +15,7 @@
                     "lockId": "lock_elder_shop_leg_featured_currently"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_custoTrajann:10",
+                "reward": "shards_emperLucius:10",
                 "bannerTextKey": "Offers/SpecialOffer_Banner_Featured_Character",
                 "cost": {
                     "type": "elderShopCurrency",
@@ -29,7 +29,7 @@
                     "lockId": "lock_elder_shop_leg_featured_currently_mythic"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "mythicShards_custoTrajann:5",
+                "reward": "mythicShards_emperLucius:5",
                 "bannerTextKey": "Offers/SpecialOffer_Banner_Featured_Character",
                 "cost": {
                     "type": "elderShopCurrency",
@@ -43,7 +43,7 @@
                     "lockId": "lock_elder_shop_leg_featured_next"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_emperLucius:10",
+                "reward": "shards_tauFarsight:10",
                 "bannerTextKey": "Offers/SpecialOffer_Banner_Featured_Character",
                 "cost": {
                     "type": "elderShopCurrency",
@@ -57,7 +57,7 @@
                     "lockId": "lock_elder_shop_leg_featured_next_mythic"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "mythicShards_emperLucius:5",
+                "reward": "mythicShards_tauFarsight:5",
                 "bannerTextKey": "Offers/SpecialOffer_Banner_Featured_Character",
                 "cost": {
                     "type": "elderShopCurrency",
@@ -87,7 +87,7 @@
                     "lockId": "lock_elder_shop_relic_featured_slot_2"
                 },
                 "cronSchedule": "0 0 0 ? * TUE,SAT *",
-                "reward": "R_Crit_TalonOfHorus",
+                "reward": "R_Crit_Helspear",
                 "bannerTextKey": "Offers/SpecialOffer_Banner_One_Time",
                 "cost": {
                     "type": "elderShopCurrency",
@@ -311,6 +311,19 @@
                 },
                 "cronSchedule": "0 0 0 ? * * *",
                 "reward": "shards_templHelbrecht:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "slot": 3,
+                "weight": 10,
+                "conditions": {
+                    "lockId": "lock_hero_not_maxed_out_templGrimaldus"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_templGrimaldus:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -617,6 +630,19 @@
             },
             {
                 "slot": 3,
+                "weight": 10,
+                "conditions": {
+                    "lockId": "lock_hero_not_maxed_out_astarLibrarian"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_astarLibrarian:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "slot": 3,
                 "weight": 30,
                 "conditions": {
                     "lockId": "lock_max_legendary_ultraTigurius"
@@ -766,6 +792,19 @@
                 },
                 "cronSchedule": "0 0 0 ? * * *",
                 "reward": "mythicShards_templHelbrecht:3",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 60
+                }
+            },
+            {
+                "slot": 3,
+                "weight": 30,
+                "conditions": {
+                    "lockId": "lock_max_legendary_templGrimaldus"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "mythicShards_templGrimaldus:3",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 60
@@ -1032,7 +1071,6 @@
                 }
             },
             {
-                "slot": 3,
                 "weight": 30,
                 "conditions": {
                     "lockId": "lock_max_legendary_astarLysander"
@@ -1045,7 +1083,6 @@
                 }
             },
             {
-                "slot": 3,
                 "weight": 30,
                 "conditions": {
                     "lockId": "lock_max_legendary_astarEradicator"
@@ -1058,13 +1095,24 @@
                 }
             },
             {
-                "slot": 3,
                 "weight": 30,
                 "conditions": {
                     "lockId": "lock_max_legendary_astarTerminator"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
                 "reward": "mythicShards_astarTerminator:3",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 60
+                }
+            },
+            {
+                "weight": 30,
+                "conditions": {
+                    "lockId": "lock_max_legendary_astarLibrarian"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "mythicShards_astarLibrarian:3",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 60
@@ -1209,6 +1257,18 @@
                 },
                 "cronSchedule": "0 0 0 ? * * *",
                 "reward": "shards_templHelbrecht:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_templGrimaldus"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_templGrimaldus:5",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 20
@@ -1489,6 +1549,18 @@
                     "type": "elderShopCurrency",
                     "amount": 20
                 }
+            },
+            {
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_below_max_legendary_astarLibrarian"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "shards_astarLibrarian:5",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 20
+                }
             }
         ],
         [
@@ -1627,7 +1699,7 @@
                     "lockId": "lock_elder_shop_relic_rotation_random_5"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "R_Crit_Lakrimae",
+                "reward": "R_Crit_TalonOfHorus",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 430
@@ -1653,7 +1725,7 @@
                     "lockId": "lock_elder_shop_relic_rotation_random_6"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "R_Crit_DawnBlade",
+                "reward": "R_Booster_Crit_PhasalSubjugator",
                 "cost": {
                     "type": "elderShopCurrency",
                     "amount": 430
@@ -2236,6 +2308,58 @@
                 "weight": 60,
                 "conditions": {
                     "lockId": "lock_elder_shop_relic_MonsterSlayerOfCaliban"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "mythicDust:125",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 115
+                }
+            },
+            {
+                "slot": 5,
+                "weight": 10,
+                "conditions": {
+                    "lockId": "lock_elder_shop_relic_Lakrimae"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "R_Crit_Lakrimae",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 430
+                }
+            },
+            {
+                "slot": 5,
+                "weight": 60,
+                "conditions": {
+                    "lockId": "lock_elder_shop_relic_Lakrimae"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "mythicDust:125",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 115
+                }
+            },
+            {
+                "slot": 5,
+                "weight": 10,
+                "conditions": {
+                    "lockId": "lock_elder_shop_relic_DawnBlade"
+                },
+                "cronSchedule": "0 0 0 ? * * *",
+                "reward": "R_Crit_DawnBlade",
+                "cost": {
+                    "type": "elderShopCurrency",
+                    "amount": 430
+                }
+            },
+            {
+                "slot": 5,
+                "weight": 60,
+                "conditions": {
+                    "lockId": "lock_elder_shop_relic_DawnBlade"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
                 "reward": "mythicDust:125",

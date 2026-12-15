@@ -75,19 +75,20 @@ function unresolvedVariableNames(
     return collectVariableNames(parseAbilityText(text)).filter(name => !(name in constants) && !(name in variables));
 }
 
-/** Groups items sharing the same `locaKey`, preserving first-occurrence order (both across and within groups). */
+/**
+ * Groups items sharing the same `locaKey`, preserving first-occurrence order (both across and within groups).
+ * Items without a `locaKey` have no description line of their own (e.g. da_red_gobbo's extra Grot-type
+ * trackers, covered by the "any Grot" line), so they're skipped.
+ */
 function groupByLocaKey<T extends { locaKey?: string }>(items: T[]): T[][] {
-    const order: string[] = [];
     const groups = new Map<string, T[]>();
-    for (const [index, item] of items.entries()) {
-        const key = item.locaKey ?? `__no_locakey_${index}`;
-        if (!groups.has(key)) {
-            order.push(key);
-            groups.set(key, []);
-        }
-        groups.get(key)!.push(item);
+    for (const item of items) {
+        if (!item.locaKey) continue;
+        const group = groups.get(item.locaKey);
+        if (group) group.push(item);
+        else groups.set(item.locaKey, [item]);
     }
-    return order.map(key => groups.get(key)!);
+    return [...groups.values()];
 }
 
 /** Builds the {constants, variables} context AbilityText needs to render a single modifier/tracker's text. */

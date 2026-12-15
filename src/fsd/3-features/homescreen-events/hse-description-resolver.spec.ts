@@ -9,7 +9,7 @@ import { parseAbilityText } from '@/fsd/3-features/character-details/ability-tex
 import { collectVariableNames, resolveHseDescriptionLines } from './hse-description-resolver';
 
 function dedupedLocaKeyCount(locaKeyItems: { locaKey?: string }[]): number {
-    return new Set(locaKeyItems.map((item, index) => item.locaKey ?? `__no_locakey_${index}`)).size;
+    return new Set(locaKeyItems.flatMap(item => (item.locaKey ? [item.locaKey] : []))).size;
 }
 
 function dedupedGroupCount(tier: {

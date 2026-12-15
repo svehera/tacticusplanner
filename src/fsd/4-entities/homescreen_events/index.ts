@@ -11,12 +11,11 @@ export {
     resolveHseTier,
     tallyHseRewards,
 } from './homescreen-event.utils';
-export { allHseSchedules } from './hse-runs';
+export { allHseSchedules, getHseSchedule } from './hse-runs';
 export { HseIcon, getHseGameModeIconUrl } from './ui';
 export {
     getHseDurationDays,
     getHseRemainingDays,
-    getHseSchedule,
     getHseScheduleStatus,
     hseModeOverrides,
     hseRaidPointsOverrides,

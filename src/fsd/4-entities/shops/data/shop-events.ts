@@ -45,6 +45,16 @@ export const EVENT_META: Record<string, ShopEventMeta> = {
             { kind: 'bonusShipment', label: 'Bonus shipment', amount: 'ca. +1,100' },
         ],
     },
+    Holidays2026: {
+        id: 'holidays2026',
+        displayName: 'Spoils of Grotmas',
+        currencyType: 'seasonalEventCurrencyHolidays2026',
+        startUtc: Date.UTC(2026, 11, 25),
+        earningsInfographic: [
+            { kind: 'f2p', label: 'F2P per week', amount: 'ca. 750' },
+            { kind: 'bonusShipment', label: 'Bonus shipment', amount: 'ca. +1,090 per week' },
+        ],
+    },
 };
 
 // Every shop-event data file is named `YYYY-MM(-kebab-title).json` (e.g. `2026-06-armageddon.json`),

@@ -263,6 +263,12 @@
         "name": "至高元帅赫尔布雷彻",
         "title": "黑色圣堂至高元帅"
     },
+    "templGrimaldus": {
+        "extraShortName": "格里玛度斯",
+        "shortName": "格里玛度斯教士",
+        "name": "梅雷克・格里玛度斯牧师",
+        "title": "黑色圣堂高阶教士"
+    },
     "eldarRanger": {
         "extraShortName": "卡兰迪斯",
         "shortName": "卡兰迪斯",
@@ -712,6 +718,12 @@
         "shortName": "奥贝尔",
         "name": "奥贝尔",
         "title": "死亡守望终结者"
+    },
+    "astarLibrarian": {
+        "extraShortName": "雷兹赞",
+        "shortName": "雷兹赞",
+        "name": "雷兹赞・莫拉杜斯",
+        "title": "福波斯装甲智库馆员"
     },
     "lostaFearmonger": {
         "extraShortName": "达拉斯",

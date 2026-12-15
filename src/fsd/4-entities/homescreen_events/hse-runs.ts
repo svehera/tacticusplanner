@@ -19,3 +19,15 @@ export const allHseSchedules: HseSchedule[] = (() => {
     }
     return result;
 })();
+
+/** The active or next run of an event, falling back to its most recent past run. */
+export function getHseSchedule(
+    eventName: string,
+    now: Date = new Date(),
+    runs: HseSchedule[] = allHseSchedules
+): HseSchedule | undefined {
+    const eventRuns = runs
+        .filter(run => run.eventName === eventName)
+        .toSorted((a, b) => Date.parse(a.startUtc) - Date.parse(b.startUtc));
+    return eventRuns.find(run => Date.parse(run.endUtc) > now.getTime()) ?? eventRuns.at(-1);
+}

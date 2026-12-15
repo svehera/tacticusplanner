@@ -199,6 +199,7 @@
     "R_Crit_HeadwoppasKillchoppa": "Zpakkammazza di Headwoppa",
     "R_Crit_Helspear": "Lancia Infernale",
     "R_Crit_Fidelity": "Fedeltà",
+    "R_Crit_BladeOfTheLaer": "Lama dei Laer",
     "R_Booster_Crit_KardiocoreGalvanus": "Cardionucleo Galvanus",
     "R_Booster_Crit_AmuletOfTheVoidwyrm": "Amuleto del Wyrm del Vuoto",
     "R_Booster_Crit_BookOfFate": "Libro del Fato",
@@ -209,11 +210,13 @@
     "R_Booster_Crit_WyrdmakersHelm": "Elmo del Forgiadestino",
     "R_Booster_Crit_ChaliceOfBaal": "Calice di Baal",
     "R_Booster_Crit_PhasalSubjugator": "Soggiogatore Fasico",
+    "R_Booster_Crit_TempleRelics": "Reliquie del tempio",
     "R_Defensive_RelicOfLostCadia": "Reliquia di Cadia Perduto",
     "R_Defensive_SupaCyborkBody": "Corpo Supa-Cybork",
     "R_Defensive_Thrydderghyre": "Thrydderghyre",
     "R_Block_DaemonfleshPlate": "Corazza di Pelle Demoniaca",
     "R_Booster_Block_PhoenixGem": "Gemma di fenice",
     "R_Booster_Block_NornCrown": "Corona della Norna",
-    "R_Booster_Block_LionHelmRelic": "Elmo del Leone"
+    "R_Booster_Block_LionHelmRelic": "Elmo del Leone",
+    "R_Booster_Block_TheUnwillingOrb": "Globo Recalcitrante"
 }

@@ -170,7 +170,7 @@
         "tier": 0,
         "battleNr": 0,
         "boardId": "survival_13",
-        "power": 58875322734,
+        "power": 58874936229,
         "waves": [
             {
                 "round": 1,
@@ -439,7 +439,7 @@
             },
             {
                 "round": 34,
-                "power": 5993456,
+                "power": 5606951,
                 "army": [
                     "templNpc1Initiate:36",
                     "templNpc1Initiate:36",

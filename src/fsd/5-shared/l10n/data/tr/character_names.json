@@ -263,6 +263,12 @@
         "name": "Yüksek Mareşal Helbrecht",
         "title": "Kara Tapınak Şövalyelerinin Yüksek Mareşali"
     },
+    "templGrimaldus": {
+        "extraShortName": "Grimaldus",
+        "shortName": "Vaiz Grimaldus",
+        "name": "Vaiz Merek Grimaldus",
+        "title": "Kara Tapınak Şövalyeleri Baş Vaizi"
+    },
     "eldarRanger": {
         "extraShortName": "Calandis",
         "shortName": "Calandis",
@@ -712,6 +718,12 @@
         "shortName": "Obael",
         "name": "Obael",
         "title": "Ölüm Gözcüleri Terminatörü"
+    },
+    "astarLibrarian": {
+        "extraShortName": "Reszan",
+        "shortName": "Reszan",
+        "name": "Reszan Moradus",
+        "title": "Phobos Zırhlı Kütüphaneci"
     },
     "lostaFearmonger": {
         "extraShortName": "Daras",

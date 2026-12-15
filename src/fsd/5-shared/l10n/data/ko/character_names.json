@@ -263,6 +263,12 @@
         "name": "하이 마샬 헬브렉트",
         "title": "블랙 템플러의 하이 마샬"
     },
+    "templGrimaldus": {
+        "extraShortName": "그리말두스",
+        "shortName": "채플린 그리말두스",
+        "name": "채플린 메렉 그리말두스",
+        "title": "블랙 템플러의 수석 채플린"
+    },
     "eldarRanger": {
         "extraShortName": "캘란디스",
         "shortName": "캘란디스",
@@ -712,6 +718,12 @@
         "shortName": "오바엘",
         "name": "오바엘",
         "title": "데스워치 터미네이터"
+    },
+    "astarLibrarian": {
+        "extraShortName": "레잔",
+        "shortName": "레잔",
+        "name": "레잔 모라두스",
+        "title": "포보스 아머를 착용한 라이브러리언"
     },
     "lostaFearmonger": {
         "extraShortName": "다라스",

@@ -263,6 +263,12 @@
         "name": "High Marshal Helbrecht",
         "title": "High Marshal of the Black Templars"
     },
+    "templGrimaldus": {
+        "extraShortName": "Grimaldus",
+        "shortName": "Chaplain Grimaldus",
+        "name": "Chaplain Merek Grimaldus",
+        "title": "High Chaplain of the Black Templars"
+    },
     "eldarRanger": {
         "extraShortName": "Calandis",
         "shortName": "Calandis",
@@ -712,6 +718,12 @@
         "shortName": "Obael",
         "name": "Obael",
         "title": "Deathwatch Terminator"
+    },
+    "astarLibrarian": {
+        "extraShortName": "Reszan",
+        "shortName": "Reszan",
+        "name": "Reszan Moradus",
+        "title": "Librarian in Phobos Armour"
     },
     "lostaFearmonger": {
         "extraShortName": "Daras",

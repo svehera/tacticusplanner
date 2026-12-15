@@ -2623,13 +2623,46 @@
                         },
                         "enemies": [
                             {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc3Voxcaster",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc3Voxcaster",
+                                "progressionIndex": 13
+                            },
+                            {
                                 "name": "astraNpc1Guardsman",
-                                "progressionIndex": 1
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 13
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "Infiltrate",
                                 "Score": 100
                             }
                         ]
@@ -2638,7 +2671,7 @@
                         "battleNr": "11",
                         "boardId": "LE2_15",
                         "spawnPointsSet": 2,
-                        "lightningVictory": 3,
+                        "lightningVictory": 4,
                         "loot": {
                             "reward": {
                                 "upgradeId": "upgArmR015",
@@ -2650,11 +2683,52 @@
                             {
                                 "name": "astraBossYarrickLHE",
                                 "progressionIndex": 1
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc3Voxcaster",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 13
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Piercing",
                                 "Score": 100
                             }
                         ]
@@ -2668,7 +2742,7 @@
                         "battleNr": "12",
                         "boardId": "C2_66",
                         "spawnPointsSet": 9,
-                        "lightningVictory": 3,
+                        "lightningVictory": 2,
                         "loot": {
                             "reward": {
                                 "upgradeId": "upgDmgE004",
@@ -2678,13 +2752,50 @@
                         },
                         "enemies": [
                             {
+                                "name": "astraNpc5DeathRider",
+                                "progressionIndex": 20
+                            },
+                            {
+                                "name": "astraNpc5DeathRider",
+                                "progressionIndex": 20
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 20
+                            },
+                            {
                                 "name": "astraNpc1Guardsman",
-                                "progressionIndex": 1
+                                "progressionIndex": 20
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 20
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 20
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 20
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 20
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 20
+                            },
+                            {
+                                "name": "powupHealing",
+                                "progressionIndex": null
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "ObjectiveType": "NotFaction",
+                                "ObjectiveTarget": "BlackLegion",
                                 "Score": 100
                             }
                         ]
@@ -2703,13 +2814,50 @@
                         },
                         "enemies": [
                             {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc3Voxcaster",
+                                "progressionIndex": 22
+                            },
+                            {
                                 "name": "astraNpc1Guardsman",
-                                "progressionIndex": 1
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "Debris_OilDrum",
+                                "progressionIndex": 21
+                            },
+                            {
+                                "name": "powupHealing",
+                                "progressionIndex": null
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "ObjectiveType": "NotFaction",
+                                "ObjectiveTarget": "DeathGuard",
                                 "Score": 100
                             }
                         ]
@@ -2730,11 +2878,52 @@
                             {
                                 "name": "astraBossOrdnanceLHE",
                                 "progressionIndex": 1
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 21
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 21
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 22
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 22
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "ObjectiveType": "NotFaction",
+                                "ObjectiveTarget": "WorldEaters",
                                 "Score": 100
                             }
                         ]
@@ -2758,13 +2947,50 @@
                         },
                         "enemies": [
                             {
+                                "name": "ultraNpc4HeavyIntercessor",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "ultraNpc4HeavyIntercessor",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "ultraNpc1Inceptor",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 24
+                            },
+                            {
                                 "name": "astraNpc1Guardsman",
-                                "progressionIndex": 1
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 24
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "ObjectiveType": "NotFaction",
+                                "ObjectiveTarget": "ThousandSons",
                                 "Score": 100
                             }
                         ]
@@ -2785,11 +3011,56 @@
                             {
                                 "name": "astraBossCreedLHE",
                                 "progressionIndex": 1
+                            },
+                            {
+                                "name": "ultraNpc4HeavyIntercessor",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "ultraNpc4HeavyIntercessor",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 30
+                            },
+                            {
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 30
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "SuppressiveFire",
                                 "Score": 100
                             }
                         ]
@@ -2803,7 +3074,7 @@
                         "battleNr": "17",
                         "boardId": "C2_59",
                         "spawnPointsSet": 13,
-                        "lightningVictory": 3,
+                        "lightningVictory": 4,
                         "loot": {
                             "reward": {
                                 "upgradeId": "upgHpM002",
@@ -2813,694 +3084,52 @@
                         },
                         "enemies": [
                             {
+                                "name": "astraBossYarrickLHE",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "astraBossBullgrynLHE",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "astraBossDreirLHE",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "ultraNpc4HeavyIntercessor",
+                                "progressionIndex": 34
+                            },
+                            {
+                                "name": "astraNpc5DeathRider",
+                                "progressionIndex": 34
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 34
+                            },
+                            {
+                                "name": "astraNpc2Lascannon",
+                                "progressionIndex": 34
+                            },
+                            {
                                 "name": "astraNpc1Guardsman",
-                                "progressionIndex": 1
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
-                                "Score": 100
-                            }
-                        ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "unitId": "astarEradicator",
-        "allowedFactions": ["AdeptusAstartes", "Ultramarines", "Sisterhood", "BloodAngels"],
-        "enemyFactions": ["BlackLegion"],
-        "tiers": [
-            {
-                "index": 0,
-                "battles": [
-                    {
-                        "battleNr": "1",
-                        "boardId": "EC2_04",
-                        "spawnPointsSet": 3,
-                        "lightningVictory": 2,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmC002",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossHaarkenLHE",
-                                "progressionIndex": 1
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 3
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
-                                "Score": 100
-                            },
-                            {
-                                "ObjectiveType": "UseNoSummons",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "2",
-                        "boardId": "EC2_02",
-                        "spawnPointsSet": 9,
-                        "lightningVictory": 2,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgDmgC003",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossHaarkenLHE",
-                                "progressionIndex": 1
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 4
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 4
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 4
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 4
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 4
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 4
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 4
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "3",
-                        "boardId": "LE2_07",
-                        "spawnPointsSet": 1,
-                        "lightningVictory": 2,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmC001",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossHaarkenLHE",
-                                "progressionIndex": 2
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 5
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NoDamageTakenByAnyHero",
-                                "Score": 100
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "index": 1,
-                "battles": [
-                    {
-                        "battleNr": "4",
-                        "boardId": "MC2_01",
-                        "spawnPointsSet": 8,
-                        "lightningVictory": 2,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmU002",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 7
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 7
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 7
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 7
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 7
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 7
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "RapidAssault",
-                                "Score": 100
-                            },
-                            {
-                                "ObjectiveType": "NotDamageType",
-                                "ObjectiveTarget": "Blast",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "5",
-                        "boardId": "SyncPvp_Temperate_04",
-                        "spawnPointsSet": 2,
-                        "lightningVictory": 2,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmU001",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "FinalJustice",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "6",
-                        "boardId": "SyncPvp_Temperate_01",
-                        "spawnPointsSet": 5,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgDmgU003",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossPossessionLHE",
-                                "progressionIndex": 2
-                            },
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 9
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 8
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotDamageType",
-                                "ObjectiveTarget": "Flame",
-                                "Score": 100
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "index": 2,
-                "battles": [
-                    {
-                        "battleNr": "7",
-                        "boardId": "EMC2_05",
-                        "spawnPointsSet": 6,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgDmgR007",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "MaxHits",
-                                "ObjectiveTarget": 3,
-                                "Score": 100
-                            },
-                            {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "TerminatorArmour",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "8",
-                        "boardId": "EC2_06",
-                        "spawnPointsSet": 8,
-                        "lightningVictory": 2,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmR005",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 11
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "Healer",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "9",
-                        "boardId": "MC2_45",
-                        "spawnPointsSet": 10,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgHpR021",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossObliteratorLHE",
-                                "progressionIndex": 1
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "powupArmor",
-                                "progressionIndex": null
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotDamageType",
-                                "ObjectiveTarget": "Chain",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "10",
-                        "boardId": "survival_12",
-                        "spawnPointsSet": 2,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmR006",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossObliteratorLHE",
-                                "progressionIndex": 1
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 13
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "Terrifying",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "11",
-                        "boardId": "survival_07",
-                        "spawnPointsSet": 5,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmR015",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossObliteratorLHE",
-                                "progressionIndex": 2
-                            },
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 13
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 12
+                                "progressionIndex": 34
                             },
                             {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 12
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 34
                             },
                             {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 12
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 34
                             },
                             {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 12
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 34
                             },
                             {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 12
+                                "name": "astraNpc1Guardsman",
+                                "progressionIndex": 34
                             }
                         ],
                         "objectives": [
@@ -3512,480 +3141,53 @@
                         ]
                     }
                 ]
-            },
-            {
-                "index": 3,
-                "battles": [
-                    {
-                        "battleNr": "12",
-                        "boardId": "LE2_04",
-                        "spawnPointsSet": 1,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgHpE003",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 15
-                            },
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 16
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotDamageType",
-                                "ObjectiveTarget": "Power",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "13",
-                        "boardId": "SyncPvp_Temperate_07",
-                        "spawnPointsSet": 4,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmE013",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 17
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 17
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotFaction",
-                                "ObjectiveTarget": "Ultramarines",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "14",
-                        "boardId": "C2_02",
-                        "spawnPointsSet": 12,
-                        "lightningVictory": 2,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgDmgE011",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossTerminatorLHE",
-                                "progressionIndex": 4
-                            },
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 20
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "MaxHits",
-                                "ObjectiveTarget": 4,
-                                "Score": 100
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "index": 4,
-                "battles": [
-                    {
-                        "battleNr": "15",
-                        "boardId": "survival_01",
-                        "spawnPointsSet": 2,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgHpL100",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 26
-                            },
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 26
-                            },
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 25
-                            },
-                            {
-                                "name": "blackNpc2Terminator",
-                                "progressionIndex": 25
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 25
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 25
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 25
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 25
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 25
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 25
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 25
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 25
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotDamageType",
-                                "ObjectiveTarget": "Piercing",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "16",
-                        "boardId": "C2_15",
-                        "spawnPointsSet": 12,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmL001",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossAbaddonLHE",
-                                "progressionIndex": 1
-                            },
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc1Bloodletter",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 31
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 31
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotDamageType",
-                                "ObjectiveTarget": "Physical",
-                                "Score": 100
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "index": 5,
-                "battles": [
-                    {
-                        "battleNr": "17",
-                        "boardId": "C2_47",
-                        "spawnPointsSet": 13,
-                        "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgHpM004",
-                                "num": 1,
-                                "denom": 6
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "blackBossAbaddonLHE",
-                                "progressionIndex": 2
-                            },
-                            {
-                                "name": "blackBossTerminatorLHE",
-                                "progressionIndex": 6
-                            },
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 34
-                            },
-                            {
-                                "name": "blackNpc4Havoc",
-                                "progressionIndex": 34
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 34
-                            },
-                            {
-                                "name": "thousNpc1PinkHorror",
-                                "progressionIndex": 34
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 34
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 34
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 34
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 34
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 34
-                            },
-                            {
-                                "name": "blackNpc3TraitorGuardsman",
-                                "progressionIndex": 34
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "Flying",
-                                "Score": 100
-                            }
-                        ]
-                    }
-                ]
             }
         ]
     },
     {
-        "unitId": "votanChampion",
-        "allowedFactions": ["LeaguesOfVotann", "Ultramarines", "Tau"],
-        "enemyFactions": ["Orks"],
+        "unitId": "necroOverlord",
+        "allowedFactions": ["Necrons"],
+        "enemyFactions": ["AdeptusMechanicus"],
         "tiers": [
             {
                 "index": 0,
                 "battles": [
                     {
                         "battleNr": "1",
-                        "boardId": "SR_09",
-                        "spawnPointsSet": 5,
+                        "boardId": "C5_07",
+                        "spawnPointsSet": 6,
                         "lightningVictory": 2,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgDmgC007",
+                                "upgradeId": "upgDmgC009",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 2
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 1
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 2
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 1
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 2
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 1
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 2
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 1
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 2
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 1
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 2
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 2
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 2
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 1
                             }
                         ],
                         "objectives": [
@@ -3995,71 +3197,47 @@
                             },
                             {
                                 "ObjectiveType": "NotDamageType",
-                                "ObjectiveTarget": "Pulse",
+                                "ObjectiveTarget": "Plasma",
                                 "Score": 100
                             }
                         ]
                     },
                     {
                         "battleNr": "2",
-                        "boardId": "SR_04",
-                        "spawnPointsSet": 5,
-                        "lightningVictory": 2,
+                        "boardId": "C5_01",
+                        "spawnPointsSet": 9,
+                        "lightningVictory": 3,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgArmC012",
+                                "upgradeId": "upgArmC011",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 6
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 6
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 3
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             }
                         ],
                         "objectives": [
@@ -4071,56 +3249,40 @@
                     },
                     {
                         "battleNr": "3",
-                        "boardId": "SR_15",
-                        "spawnPointsSet": 5,
+                        "boardId": "C5_06",
+                        "spawnPointsSet": 8,
                         "lightningVictory": 3,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgDmgC015",
+                                "upgradeId": "upgDmgC008",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksBossRuntherdLHE",
+                                "name": "admecBossMarshallLHE",
                                 "progressionIndex": 1
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 4
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 4
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 4
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 5
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 5
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 5
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 2
                             }
                         ],
                         "objectives": [
@@ -4137,178 +3299,151 @@
                 "battles": [
                     {
                         "battleNr": "4",
-                        "boardId": "C1_06",
-                        "spawnPointsSet": 6,
-                        "lightningVictory": 3,
+                        "boardId": "C5_03",
+                        "spawnPointsSet": 11,
+                        "lightningVictory": 2,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgArmU002",
+                                "upgradeId": "upgArmU006",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksNpc7Squig",
+                                "name": "admecNpc2Techpriest",
                                 "progressionIndex": 8
                             },
                             {
-                                "name": "orksNpc7Squig",
-                                "progressionIndex": 8
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 7
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 7
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 7
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 7
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 7
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 7
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "MaxHits",
-                                "ObjectiveTarget": 2,
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "Overwatch",
                                 "Score": 100
                             },
                             {
-                                "ObjectiveType": "UseNoSummons",
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "SuppressiveFire",
                                 "Score": 100
                             }
                         ]
                     },
                     {
                         "battleNr": "5",
-                        "boardId": "LE1_24",
-                        "spawnPointsSet": 1,
+                        "boardId": "C5_08",
+                        "spawnPointsSet": 8,
                         "lightningVictory": 3,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgArmU009",
+                                "upgradeId": "upgDmgU010",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksNpc7Squig",
-                                "progressionIndex": 9
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 8
                             },
                             {
-                                "name": "orksNpc7Squig",
-                                "progressionIndex": 9
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 8
                             },
                             {
-                                "name": "orksNpc7Squig",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 9
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 6
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "Flying",
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Physical",
                                 "Score": 100
                             }
                         ]
                     },
                     {
                         "battleNr": "6",
-                        "boardId": "LE1_21",
-                        "spawnPointsSet": 1,
+                        "boardId": "C5_26",
+                        "spawnPointsSet": 11,
                         "lightningVictory": 3,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgDmgU004",
+                                "upgradeId": "upgHpU014",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksBossNobLHE",
+                                "name": "admecBossRuststalkerLHE",
                                 "progressionIndex": 1
                             },
                             {
-                                "name": "orksNpc7Squig",
-                                "progressionIndex": 9
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 8
                             },
                             {
-                                "name": "orksNpc7Squig",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 7
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 7
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 7
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 7
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 9
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 9
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 9
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 9
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 9
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 7
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NotDamageType",
-                                "ObjectiveTarget": "Power",
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "SuppressiveFire",
                                 "Score": 100
                             }
                         ]
@@ -4320,192 +3455,72 @@
                 "battles": [
                     {
                         "battleNr": "7",
-                        "boardId": "LE1_10",
-                        "spawnPointsSet": 1,
-                        "lightningVictory": 2,
+                        "boardId": "C5_05",
+                        "spawnPointsSet": 13,
+                        "lightningVictory": 4,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgHpR040",
+                                "upgradeId": "upgHpR011",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 15
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 15
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 15
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 15
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 15
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 15
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 15
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 15
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "powupArmor",
-                                "progressionIndex": null
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
                             }
                         ],
                         "objectives": [
                             {
                                 "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "FinalJustice",
+                                "ObjectiveTarget": "Explodes",
                                 "Score": 100
                             },
                             {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "Mechanical",
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Plasma",
                                 "Score": 100
                             }
                         ]
                     },
                     {
                         "battleNr": "8",
-                        "boardId": "LE1_14",
-                        "spawnPointsSet": 1,
-                        "lightningVictory": 2,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgDmgR040",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 14
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotFaction",
-                                "ObjectiveTarget": "Ultramarines",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "9",
-                        "boardId": "EMC1_06",
-                        "spawnPointsSet": 8,
+                        "boardId": "C5_09",
+                        "spawnPointsSet": 11,
                         "lightningVictory": 3,
-                        "loot": {
-                            "reward": {
-                                "upgradeId": "upgArmR040",
-                                "num": 3,
-                                "denom": 4
-                            }
-                        },
-                        "enemies": [
-                            {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 15
-                            },
-                            {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 15
-                            },
-                            {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 15
-                            },
-                            {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 14
-                            },
-                            {
-                                "name": "powupHealing",
-                                "progressionIndex": null
-                            }
-                        ],
-                        "objectives": [
-                            {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "Infiltrate",
-                                "Score": 100
-                            }
-                        ]
-                    },
-                    {
-                        "battleNr": "10",
-                        "boardId": "LE1_15",
-                        "spawnPointsSet": 1,
-                        "lightningVictory": 2,
                         "loot": {
                             "reward": {
                                 "upgradeId": "upgHpR014",
@@ -4515,62 +3530,54 @@
                         },
                         "enemies": [
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 17
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 12
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 17
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 17
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 17
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 17
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 17
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 16
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 16
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 16
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 16
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NotFaction",
-                                "ObjectiveTarget": "Ultramarines",
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Gauss",
                                 "Score": 100
                             }
                         ]
                     },
                     {
-                        "battleNr": "11",
-                        "boardId": "LE1_04",
-                        "spawnPointsSet": 1,
+                        "battleNr": "9",
+                        "boardId": "C5_12",
+                        "spawnPointsSet": 10,
                         "lightningVictory": 3,
                         "loot": {
                             "reward": {
@@ -4581,44 +3588,811 @@
                         },
                         "enemies": [
                             {
-                                "name": "orksBossBigMekLHE",
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "Flying",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "10",
+                        "boardId": "C5_13",
+                        "spawnPointsSet": 8,
+                        "lightningVictory": 3,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgDmgR005",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "MinHits",
+                                "ObjectiveTarget": 3,
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "11",
+                        "boardId": "C5_17",
+                        "spawnPointsSet": 8,
+                        "lightningVictory": 3,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgDmgR006",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "admecBossManipulusLHE",
+                                "progressionIndex": 1
+                            },
+                            {
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 11
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "SuppressiveFire",
+                                "Score": 100
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "index": 3,
+                "battles": [
+                    {
+                        "battleNr": "12",
+                        "boardId": "C5_16",
+                        "spawnPointsSet": 7,
+                        "lightningVictory": 2,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgArmE008",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 18
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "MaxHits",
+                                "ObjectiveTarget": 3,
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "13",
+                        "boardId": "C5_23",
+                        "spawnPointsSet": 11,
+                        "lightningVictory": 3,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgArmE010",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 19
+                            },
+                            {
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 19
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Plasma",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "14",
+                        "boardId": "LE5_04",
+                        "spawnPointsSet": 3,
+                        "lightningVictory": 4,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgHpE012",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "admecBossDestroyerLHE",
+                                "progressionIndex": 1
+                            },
+                            {
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 18
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Gauss",
+                                "Score": 100
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "index": 4,
+                "battles": [
+                    {
+                        "battleNr": "15",
+                        "boardId": "C5_18",
+                        "spawnPointsSet": 12,
+                        "lightningVictory": 3,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgHpL010",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "admecBossDominusLHE",
+                                "progressionIndex": 1
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 24
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 24
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Particle",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "16",
+                        "boardId": "C5_15",
+                        "spawnPointsSet": 7,
+                        "lightningVictory": 3,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgDmgL204",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "admecBossDominusLHE",
                                 "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 17
+                                "name": "admecNpc2Techpriest",
+                                "progressionIndex": 30
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 17
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 29
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 17
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 29
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 17
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 17
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 17
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 17
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 17
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 28
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "Overwatch",
+                                "Score": 100
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "index": 5,
+                "battles": [
+                    {
+                        "battleNr": "17",
+                        "boardId": "PVP_redsands_02",
+                        "spawnPointsSet": 6,
+                        "lightningVictory": 4,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgHpM004",
+                                "num": 1,
+                                "denom": 6
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "admecBossDominusLHE",
+                                "progressionIndex": 3
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 17
+                                "name": "admecBossRuststalkerLHE",
+                                "progressionIndex": 2
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 32
+                            },
+                            {
+                                "name": "admecNpc3Electropriest",
+                                "progressionIndex": 32
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 31
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 31
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 31
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 31
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 31
+                            },
+                            {
+                                "name": "admecNpc1Vanguard",
+                                "progressionIndex": 31
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Plasma",
+                                "Score": 100
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "unitId": "astarLibrarian",
+        "allowedFactions": ["AdeptusAstartes", "Ultramarines", "AstraMilitarum", "Custodes"],
+        "enemyFactions": ["Tau"],
+        "tiers": [
+            {
+                "index": 0,
+                "battles": [
+                    {
+                        "battleNr": "1",
+                        "boardId": "C1_t_01",
+                        "spawnPointsSet": 1,
+                        "lightningVictory": 2,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgArmC006",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 1
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 1
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "Score": 100
+                            },
+                            {
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "Resilient",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "2",
+                        "boardId": "C1_49",
+                        "spawnPointsSet": 11,
+                        "lightningVictory": 2,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgArmC002",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 3
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "3",
+                        "boardId": "CE2_06",
+                        "spawnPointsSet": 4,
+                        "lightningVictory": 3,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgArmC001",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauBossDarkstrider",
+                                "progressionIndex": 2
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 4
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 4
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 4
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 4
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 4
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NoDamageTakenByAnyHero",
+                                "Score": 100
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "index": 1,
+                "battles": [
+                    {
+                        "battleNr": "4",
+                        "boardId": "C1_21",
+                        "spawnPointsSet": 7,
+                        "lightningVictory": 2,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgArmU013",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 7
+                            },
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 7
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 7
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 7
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 7
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "FinalJustice",
+                                "Score": 100
+                            },
+                            {
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Piercing",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "5",
+                        "boardId": "C1_12",
+                        "spawnPointsSet": 9,
+                        "lightningVictory": 2,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgArmU001",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 8
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "Parry",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "6",
+                        "boardId": "LE1_02",
+                        "spawnPointsSet": 1,
+                        "lightningVictory": 3,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgDmgU003",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauBossCrisisLHE",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 8
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 8
                             }
                         ],
                         "objectives": [
@@ -4632,213 +4406,449 @@
                 ]
             },
             {
-                "index": 3,
+                "index": 2,
                 "battles": [
                     {
-                        "battleNr": "12",
-                        "boardId": "C1_07",
-                        "spawnPointsSet": 5,
+                        "battleNr": "7",
+                        "boardId": "C1_06",
+                        "spawnPointsSet": 7,
                         "lightningVictory": 2,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgArmE010",
+                                "upgradeId": "upgArmR005",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 20
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
                             },
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 20
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
                             },
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 20
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
                             },
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 20
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 12
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 20
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 20
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 12
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NotFaction",
-                                "ObjectiveTarget": "Ultramarines",
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Power",
+                                "Score": 100
+                            },
+                            {
+                                "ObjectiveType": "UseNoSummons",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "8",
+                        "boardId": "C1_69",
+                        "spawnPointsSet": 7,
+                        "lightningVictory": 2,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgHpR043",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 12
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Bolter",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "9",
+                        "boardId": "C1_25",
+                        "spawnPointsSet": 7,
+                        "lightningVictory": 2,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgDmgR007",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 12
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 12
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "MkXGravis",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "10",
+                        "boardId": "LHE_Desert_05",
+                        "spawnPointsSet": 2,
+                        "lightningVictory": 3,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgArmR015",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 13
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "Unstoppable",
+                                "Score": 100
+                            }
+                        ]
+                    },
+                    {
+                        "battleNr": "11",
+                        "boardId": "LHE_Desert_03",
+                        "spawnPointsSet": 5,
+                        "lightningVictory": 3,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgHpR005",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauBossFarsightLHE",
+                                "progressionIndex": 3
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 13
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 13
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Piercing",
+                                "Score": 100
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "index": 3,
+                "battles": [
+                    {
+                        "battleNr": "12",
+                        "boardId": "C1_62",
+                        "spawnPointsSet": 6,
+                        "lightningVictory": 2,
+                        "loot": {
+                            "reward": {
+                                "upgradeId": "upgHpE003",
+                                "num": 3,
+                                "denom": 4
+                            }
+                        },
+                        "enemies": [
+                            {
+                                "name": "tauNpc2DroneSniper",
+                                "progressionIndex": 19
+                            },
+                            {
+                                "name": "tauNpc2DroneSniper",
+                                "progressionIndex": 19
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 17
+                            },
+                            {
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 17
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 17
+                            },
+                            {
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 17
+                            }
+                        ],
+                        "objectives": [
+                            {
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "SuppressiveFire",
                                 "Score": 100
                             }
                         ]
                     },
                     {
                         "battleNr": "13",
-                        "boardId": "EC1_09",
-                        "spawnPointsSet": 8,
-                        "lightningVictory": 2,
+                        "boardId": "PVP_desert_08",
+                        "spawnPointsSet": 6,
+                        "lightningVictory": 3,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgDmgE001",
+                                "upgradeId": "upgArmE013",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 24
+                                "name": "tauNpc2DroneSniper",
+                                "progressionIndex": 19
                             },
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 24
+                                "name": "tauNpc2DroneSniper",
+                                "progressionIndex": 19
                             },
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 24
+                                "name": "tauNpc2DroneSniper",
+                                "progressionIndex": 19
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 24
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 18
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 24
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 18
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 24
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 18
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 24
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 18
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 24
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 18
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 24
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 18
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 24
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 24
-                            },
-                            {
-                                "name": "powupHealing",
-                                "progressionIndex": null
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 18
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "BeastSlayer",
+                                "ObjectiveType": "NotDamageType",
+                                "ObjectiveTarget": "Piercing",
                                 "Score": 100
                             }
                         ]
                     },
                     {
                         "battleNr": "14",
-                        "boardId": "LE1_28",
-                        "spawnPointsSet": 1,
+                        "boardId": "C1_70",
+                        "spawnPointsSet": 9,
                         "lightningVictory": 3,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgHpE012",
+                                "upgradeId": "upgDmgE011",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksBossKillaKanLHE",
-                                "progressionIndex": 2
+                                "name": "tauBossMarksmanLHE",
+                                "progressionIndex": 7
                             },
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 27
+                                "name": "tauNpc2DroneSniper",
+                                "progressionIndex": 20
                             },
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 27
+                                "name": "tauNpc2DroneSniper",
+                                "progressionIndex": 20
                             },
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 27
+                                "name": "tauNpc2DroneSniper",
+                                "progressionIndex": 20
                             },
                             {
-                                "name": "orksNpc6Stormboy",
-                                "progressionIndex": 27
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 20
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 27
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 20
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 27
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 20
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 27
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 20
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 27
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 20
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 27
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 20
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 27
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 27
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 20
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "UseNoSummons",
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "HeavyWeapon",
                                 "Score": 100
                             }
                         ]
@@ -4850,140 +4860,128 @@
                 "battles": [
                     {
                         "battleNr": "15",
-                        "boardId": "MC1_15",
-                        "spawnPointsSet": 4,
-                        "lightningVictory": 2,
+                        "boardId": "SyncPvp_Desert_03",
+                        "spawnPointsSet": 7,
+                        "lightningVictory": 3,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgHpL099",
+                                "upgradeId": "upgHpL100",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 38
+                                "name": "tauNpc5StealthSuit",
+                                "progressionIndex": 24
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 38
+                                "name": "tauNpc5StealthSuit",
+                                "progressionIndex": 24
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 38
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 24
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 38
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 24
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 38
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 24
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 38
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 24
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 38
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 24
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 38
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 24
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 38
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 24
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 38
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 38
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 38
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 24
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NotFaction",
-                                "ObjectiveTarget": "Ultramarines",
+                                "ObjectiveType": "MaxHits",
+                                "ObjectiveTarget": 2,
                                 "Score": 100
                             }
                         ]
                     },
                     {
                         "battleNr": "16",
-                        "boardId": "LE1_30",
-                        "spawnPointsSet": 1,
-                        "lightningVictory": 4,
+                        "boardId": "PVP_desert_06",
+                        "spawnPointsSet": 7,
+                        "lightningVictory": 3,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgDmgL204",
+                                "upgradeId": "upgArmL001",
                                 "num": 3,
                                 "denom": 4
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksBossWarbossLHE",
-                                "progressionIndex": 2
+                                "name": "tauBossShadowsunLHE",
+                                "progressionIndex": 1
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 42
+                                "name": "tauNpc5StealthSuit",
+                                "progressionIndex": 30
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 42
+                                "name": "tauNpc5StealthSuit",
+                                "progressionIndex": 30
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 42
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 42
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 42
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 42
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 42
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 42
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 42
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 28
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 42
-                            },
-                            {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 42
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 28
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NotTrait",
-                                "ObjectiveTarget": "MkXGravis",
+                                "ObjectiveType": "MinHits",
+                                "ObjectiveTarget": 2,
                                 "Score": 100
                             }
                         ]
@@ -4995,70 +4993,70 @@
                 "battles": [
                     {
                         "battleNr": "17",
-                        "boardId": "EMC1_08",
-                        "spawnPointsSet": 6,
-                        "lightningVictory": 3,
+                        "boardId": "EMC1_06",
+                        "spawnPointsSet": 9,
+                        "lightningVictory": 4,
                         "loot": {
                             "reward": {
-                                "upgradeId": "upgHpM001",
+                                "upgradeId": "upgHpM003",
                                 "num": 1,
                                 "denom": 6
                             }
                         },
                         "enemies": [
                             {
-                                "name": "orksBossWarbossLHE",
-                                "progressionIndex": 4
+                                "name": "tauBossAunShiLHE",
+                                "progressionIndex": 5
                             },
                             {
-                                "name": "orksBossKillaKanLHE",
-                                "progressionIndex": 4
+                                "name": "tauBossCrisisLHE",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 47
+                                "name": "tauBossFarsightLHE",
+                                "progressionIndex": 2
                             },
                             {
-                                "name": "orksNpc3GrotTank",
-                                "progressionIndex": 47
+                                "name": "tauNpc5StealthSuit",
+                                "progressionIndex": 33
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 47
+                                "name": "tauNpc2DroneSniper",
+                                "progressionIndex": 33
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 47
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 33
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 47
+                                "name": "tauNpc3DroneShield",
+                                "progressionIndex": 33
                             },
                             {
-                                "name": "orksNpc2OrkBoy",
-                                "progressionIndex": 47
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 33
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 47
+                                "name": "tauNpc1FireWarrior",
+                                "progressionIndex": 33
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 47
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 33
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 47
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 33
                             },
                             {
-                                "name": "orksNpc1Grot",
-                                "progressionIndex": 47
+                                "name": "tauNpc6Carnivore",
+                                "progressionIndex": 33
                             }
                         ],
                         "objectives": [
                             {
-                                "ObjectiveType": "NotFaction",
-                                "ObjectiveTarget": "Ultramarines",
+                                "ObjectiveType": "NotTrait",
+                                "ObjectiveTarget": "Unstoppable",
                                 "Score": 100
                             }
                         ]

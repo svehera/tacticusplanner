@@ -13,16 +13,8 @@ export interface ILreEventDates {
  */
 export const lreEventDates: Record<number, ILreEventDates> = {
     [LegendaryEventEnum.Dante]: { finished: true },
-    [LegendaryEventEnum.Trajann]: {
-        finished: true,
-        nextEventDate: 'May 17, 2026',
-        nextEventDateUtc: 'Sun, 17 May 2026 00:00:00 GMT',
-    },
-    [LegendaryEventEnum.Lucius]: {
-        finished: true,
-        nextEventDate: 'July 26, 2026',
-        nextEventDateUtc: 'Sun, 26 July 2026 00:00:00 GMT',
-    },
+    [LegendaryEventEnum.Trajann]: { finished: true },
+    [LegendaryEventEnum.Lucius]: { finished: true },
     [LegendaryEventEnum.Farsight]: {
         finished: false,
         nextEventDate: 'January 17, 2027',
