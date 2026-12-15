@@ -124,6 +124,11 @@ const TRAIT_STYLE_TO_ICON: Record<string, string> = {
     Vehicle: 'traitVehicle',
 };
 
+// Event point style name → snowprintIcons key (events without art render as colored text only)
+const HSE_POINTS_STYLE_TO_ICON: Record<string, string> = {
+    HSE_Points_DaRedGobbo: 'daRedGobboPoints',
+};
+
 // Stat style name → tacticusIcons / snowprintIcons key
 const STAT_STYLE_TO_ICON: Record<string, string> = {
     Stat_Armor: 'armour',
@@ -160,7 +165,9 @@ export function getStyleSpec(styleName: string): StyleSpec | undefined {
 
     // ── Home-screen event point currencies ───────────────────────────────────
     if (styleName.startsWith('HSE_Points_')) {
-        return { color: ABILITY_COLORS.stat };
+        const iconKey = HSE_POINTS_STYLE_TO_ICON[styleName];
+        const icon = iconKey ? snowprintIcons[iconKey] : undefined;
+        return { color: ABILITY_COLORS.stat, icon: icon?.file, iconAlt: icon?.label };
     }
 
     // ── Alliance ──────────────────────────────────────────────────────────────

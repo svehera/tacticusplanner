@@ -34,12 +34,19 @@ const FACTION_LABEL_BY_SHARD_TYPE: Record<string, string> = {
 /** Faction shard types that have their own art (the shard wreath with the faction logo inside). */
 const SHARD_ICON_BY_FACTION: Record<string, keyof typeof tacticusIcons> = {
     WorldEaters: 'shardsWorldEaters',
+    Imperial: 'shardsImperial',
+    Chaos: 'shardsChaos',
 };
 
 const SUMMONING_TOKEN_ICON_BY_FACTION: Record<string, keyof typeof tacticusIcons> = {
     BloodAngels: 'bloodAngelsReq',
     Orks: 'orksReq',
     AdeptusAstartes: 'adeptusAstartesReq',
+};
+
+/** Events whose own point art we have; others show offer points as text only. */
+const EVENT_POINTS_ICON_BY_EVENT: Record<string, keyof typeof tacticusIcons> = {
+    da_red_gobbo: 'daRedGobboPoints',
 };
 
 const OFFER_TITLE_BY_KIND: Record<string, string> = {
@@ -249,7 +256,13 @@ export function hseOfferRewardInfo(rewardString: string): {
 } {
     const { type, qty } = parseReward(rewardString);
     if (type.startsWith('tieredRewardPoints_') || type.startsWith('draft_HSE_')) {
-        return { label: 'Event Points', qty, resolved: true };
+        const iconKey = Object.entries(EVENT_POINTS_ICON_BY_EVENT).find(([event]) => type.includes(event))?.[1];
+        return {
+            icon: iconKey ? <MiscIcon icon={iconKey} width={REWARD_ICON_SIZE} height={REWARD_ICON_SIZE} /> : undefined,
+            label: 'Event Points',
+            qty,
+            resolved: true,
+        };
     }
     return hseRewardInfo(rewardString);
 }

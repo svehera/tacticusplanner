@@ -23,6 +23,8 @@ import { CharacterStatGrowthChart } from '@/fsd/3-features/character-details/cha
 import { UnitStatRadarChart } from '@/fsd/3-features/character-details/unit-stat-radar-chart';
 
 import { MythicQuestsSection } from './mythic-quests-section';
+import { getRelicGrantedAbilities, omitGrantedVariables } from './relic-granted-abilities';
+import { RelicGrantedAbility } from './relic-granted-ability';
 import {
     abilityById,
     charDataById,
@@ -244,6 +246,7 @@ export const UnitDetailsPage = ({ unit, prevUnit, nextUnit, onNavigate, onClose 
         }
     }
     const relicCombinedVariables = { ...relicAbility?.variables, ...relicStatVariables };
+    const grantedAbilities = relicAbility ? getRelicGrantedAbilities(relicAbility, abilityById) : [];
 
     const damage = charEntry ? calculateStat(charEntry.initialStats.damage, rank, stars) : 0;
     const health = charEntry ? calculateStat(charEntry.initialStats.health, rank, stars) : 0;
@@ -502,13 +505,23 @@ export const UnitDetailsPage = ({ unit, prevUnit, nextUnit, onNavigate, onClose 
                             </div>
                             <div className="min-w-0 flex-1">
                                 <AbilityVariablesChart
-                                    variables={relicCombinedVariables}
+                                    variables={omitGrantedVariables(relicCombinedVariables, grantedAbilities)}
                                     scaledVariableNames={[]}
                                     rarity={rarity}
                                     currentLevel={relicLevel}
                                 />
                             </div>
                         </div>
+                        {grantedAbilities.map(ability => (
+                            <RelicGrantedAbility
+                                key={ability.id}
+                                ability={ability}
+                                level={relicLevel}
+                                rarity={rarity}
+                                unitName={unit.name}
+                                factionId={unit.faction}
+                            />
+                        ))}
                     </div>
                 </div>
             )}

@@ -263,6 +263,12 @@
         "name": "Hochmarschall Helbrecht",
         "title": "Hochmarschall der Black Templars"
     },
+    "templGrimaldus": {
+        "extraShortName": "Grimaldus",
+        "shortName": "Ordenspriester Grimaldus",
+        "name": "Ordenspriester Merek Grimaldus",
+        "title": "Hoher Ordenspriester der Black Templars"
+    },
     "eldarRanger": {
         "extraShortName": "Calandis",
         "shortName": "Calandis",
@@ -712,6 +718,12 @@
         "shortName": "Obael",
         "name": "Obael",
         "title": "Deathwatch-Terminator"
+    },
+    "astarLibrarian": {
+        "extraShortName": "Reszan",
+        "shortName": "Reszan",
+        "name": "Reszan Moradus",
+        "title": "Scriptor in Phobos-Rüstung"
     },
     "lostaFearmonger": {
         "extraShortName": "Daras",

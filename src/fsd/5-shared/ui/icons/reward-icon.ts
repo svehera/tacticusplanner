@@ -25,6 +25,8 @@ const SIMPLE_REWARD_TYPES: Record<string, SimpleRewardIcon> = {
     xp_crusadePoints: { iconKey: 'crusadePoints', label: 'Crusade Points' },
     survivalBoost_stats: { iconKey: 'survivalStatBoost', label: '' },
     ShardsAll: { iconKey: 'shard', label: 'Shards' },
+    ShardsImperial: { iconKey: 'shardsImperial', label: 'Imperial Shards' },
+    ShardsChaos: { iconKey: 'shardsChaos', label: 'Chaos Shards' },
     ShardsWorldEaters: { iconKey: 'shardsWorldEaters', label: 'World Eaters Shards' },
     gems: { iconKey: 'blackstone', label: 'Blackstone' },
     raidTicket: { iconKey: 'raidTicket', label: 'Raid Ticket' },
@@ -50,6 +52,10 @@ const SIMPLE_REWARD_TYPES: Record<string, SimpleRewardIcon> = {
         label: 'Seasonal Event (December 2026) Profile Theme',
     },
     playerProfileTheme_astartes2: { iconKey: 'playerProfileThemeAstartes2', label: 'Astartes Profile Theme' },
+    playerProfileTheme_holidays_2026: {
+        iconKey: 'playerProfileThemeHolidays2026',
+        label: 'Seasonal Event (Holidays 2026) Profile Theme',
+    },
     machinesOfWarTokens: { iconKey: 'draftMachinesOfWarComponents', label: 'MoW Components' },
     draft_offerDKoK_mix_large: { iconKey: 'draftOfferDkokMixLarge', label: 'Mixed Resources (Pick One)' },
     playerProfileTheme_may_2026: {

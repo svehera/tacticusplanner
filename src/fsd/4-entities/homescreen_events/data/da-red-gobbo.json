@@ -1,0 +1,385 @@
+{
+    "eventName": "da_red_gobbo",
+    "gameModeIcon": "ui_gamemodeicon_da_red_gobbo.png",
+    "tiers": {
+        "default": {
+            "liveEventConfig": {
+                "eventType": "homeScreenEvent",
+                "eventName": "da_red_gobbo",
+                "subtitleLocaKey": "",
+                "titleLocaKey": "",
+                "previewTitleLocaKey": "HomeScreenEvents/HomeScreenEvent_da_red_gobbo_Interstitial_Header",
+                "visualId": "homescreenevent_da_red_gobbo",
+                "offerId": "",
+                "shortDescriptionLocaKey": "",
+                "longDescriptionLocaKey": "",
+                "removalDelayAfterPurchase": "",
+                "previewSubtitleLocaKey": "HomeScreenEvents/HomeScreenEvent_da_red_gobbo_Interstitial_Description",
+                "eventId": "da_red_gobbo",
+                "rewardProgressId": "hse_da_red_gobbo",
+                "theme": "da_red_gobbo",
+                "tradeInResourceCurrency": "gold",
+                "tradeInResourceAmountPerPoint": 150,
+                "endRewardTitle": "Inbox/SeasonalEvent_UnclaimedRewards_Title",
+                "endRewardBody": "Inbox/SeasonalEvent_UnclaimedRewards_Body",
+                "endRewardSender": "Inbox/Sender_Tacticus",
+                "endRewardValidFor": {
+                    "seconds": 0,
+                    "minutes": 0,
+                    "hours": 0,
+                    "days": 1
+                },
+                "initialOfferIds": [
+                    "offer_homescreen_event_da_red_gobbo_bundle",
+                    "offer_homescreen_event_da_red_gobbo_playmore",
+                    "offer_homescreen_event_da_red_gobbo_booster"
+                ],
+                "modifiers": [
+                    {
+                        "type": "battleEnvironmentAbility",
+                        "abilityId": "EnvSpawnEnemies:orksGrot",
+                        "locaKey": "HomeScreenEvents/Modifier_battleEnvironmentAbility_da_red_gobbo_Description",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP", "TreasureBeach", "Waves"]
+                        }
+                    },
+                    {
+                        "type": "battleEnvironmentAbility",
+                        "abilityId": "EnvExtraCharacter:orksRedGobbo",
+                        "locaKey": "HomeScreenEvents/Modifier_battleEnvironmentAbility_da_red_gobbo_Description_2",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP", "TreasureBeach", "Waves"]
+                        }
+                    }
+                ],
+                "trackers": [
+                    {
+                        "type": "killUnits",
+                        "scope": "personal",
+                        "points": 1,
+                        "locaKey": "HomeScreenEvents/Tracker_killunits_da_red_gobbo_Description",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP", "TreasureBeach", "Waves"]
+                        },
+                        "traitRestrictions": {
+                            "disallowed": ["Summon", "Steppable"]
+                        }
+                    },
+                    {
+                        "type": "killUnits",
+                        "scope": "personal",
+                        "points": 1,
+                        "unitId": "orksNpc1Grot",
+                        "locaKey": "HomeScreenEvents/Tracker_killunits_da_red_gobbo_Description_2",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP", "TreasureBeach", "Waves"]
+                        },
+                        "traitRestrictions": {
+                            "disallowed": ["Summon", "Steppable"]
+                        }
+                    },
+                    {
+                        "type": "killUnits",
+                        "scope": "personal",
+                        "points": 1,
+                        "locaKey": "HomeScreenEvents/Tracker_killunits_da_red_gobbo_Description_3",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP", "TreasureBeach", "Waves"]
+                        },
+                        "traitRestrictions": {
+                            "disallowed": ["Summon", "Steppable"]
+                        },
+                        "playerUnitRestrictions": {
+                            "allowed": ["orksRedGobbo"]
+                        }
+                    },
+                    {
+                        "type": "killUnits",
+                        "scope": "personal",
+                        "points": 1,
+                        "unitId": "orksNpc3GrotTank",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP", "TreasureBeach", "Waves"]
+                        },
+                        "traitRestrictions": {
+                            "disallowed": ["Summon", "Steppable"]
+                        }
+                    },
+                    {
+                        "type": "killUnits",
+                        "scope": "personal",
+                        "points": 1,
+                        "unitId": "orksNpc4AmmoGrot",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP", "TreasureBeach", "Waves"]
+                        },
+                        "traitRestrictions": {
+                            "disallowed": ["Summon", "Steppable"]
+                        }
+                    },
+                    {
+                        "type": "killUnits",
+                        "scope": "personal",
+                        "points": 1,
+                        "unitId": "orksNpc5LootGrotTeam",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP", "TreasureBeach", "Waves"]
+                        },
+                        "traitRestrictions": {
+                            "disallowed": ["Summon", "Steppable"]
+                        }
+                    }
+                ],
+                "unlockRequirements": {
+                    "PowerLevel": 7
+                }
+            },
+            "tieredProgressRewards": [
+                {
+                    "requiredProgress": 20,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:5"
+                },
+                {
+                    "requiredProgress": 50,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:5"
+                },
+                {
+                    "requiredProgress": 90,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:5"
+                },
+                {
+                    "requiredProgress": 140,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:5"
+                },
+                {
+                    "requiredProgress": 200,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:10"
+                },
+                {
+                    "requiredProgress": 270,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:10"
+                },
+                {
+                    "requiredProgress": 350,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:10"
+                },
+                {
+                    "requiredProgress": 440,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:10"
+                },
+                {
+                    "requiredProgress": 540,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:15"
+                },
+                {
+                    "requiredProgress": 650,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:15"
+                },
+                {
+                    "requiredProgress": 770,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:20"
+                },
+                {
+                    "requiredProgress": 910,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:25"
+                },
+                {
+                    "requiredProgress": 1060,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:30"
+                },
+                {
+                    "requiredProgress": 1235,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:35"
+                },
+                {
+                    "requiredProgress": 1435,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:40"
+                },
+                {
+                    "requiredProgress": 1685,
+                    "chestRewardId": "summoningToken"
+                },
+                {
+                    "requiredProgress": 2185,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:50"
+                },
+                {
+                    "requiredProgress": 50,
+                    "chestRewardId": "gold:3000",
+                    "endless": true
+                }
+            ],
+            "abilities": {
+                "EnvSpawnEnemies:orksGrot": {
+                    "ability": {
+                        "upgrades": null,
+                        "variables": {
+                            "summonHp": [
+                                40, 48, 56, 64, 72, 81, 90, 100, 131, 142, 153, 164, 175, 186, 197, 208, 219, 268, 281,
+                                294, 311, 335, 386, 437, 488, 539, 675, 733, 791, 849, 908, 966, 1024, 1082, 1140, 1349,
+                                1414, 1480, 1545, 1637, 1767, 1903, 2050, 2213, 2508, 2804, 3100, 3396, 3692, 3988,
+                                4480, 4540, 4600, 4680, 4760, 4840, 4920, 5020, 5120, 5220, 5340, 5460, 5580, 5700, 5820
+                            ],
+                            "summonDmg": [
+                                20, 24, 28, 32, 36, 41, 45, 50, 65, 71, 76, 82, 87, 93, 98, 104, 109, 134, 141, 147,
+                                156, 168, 193, 219, 244, 270, 337, 366, 396, 425, 454, 483, 512, 541, 570, 674, 707,
+                                740, 773, 819, 883, 951, 1025, 1106, 1254, 1402, 1550, 1698, 1846, 1994, 2240, 2270,
+                                2300, 2340, 2380, 2420, 2460, 2510, 2560, 2610, 2670, 2730, 2790, 2850, 2910
+                            ],
+                            "summonArmor": [
+                                0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                                0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                                0, 0, 0, 0, 0, 0, 0
+                            ]
+                        },
+                        "constants": {
+                            "nrOfSummons": "4",
+                            "nrOfSummons_2": "2",
+                            "unitId": "orksNpc1Grot"
+                        },
+                        "variablesAffectedByRarityBonus": ["summonHp", "summonDmg", "summonArmor"]
+                    },
+                    "powerModifier": {
+                        "baseMultiplier": 100
+                    }
+                },
+                "EnvExtraCharacter:orksRedGobbo": {
+                    "ability": {
+                        "upgrades": null,
+                        "variables": {
+                            "spawnHp": [
+                                215, 258, 301, 344, 387, 436, 486, 535, 702, 761, 820, 880, 939, 998, 1058, 1117, 1176,
+                                1442, 1511, 1580, 1674, 1803, 2077, 2351, 2625, 2899, 3626, 3939, 4252, 4565, 4878,
+                                5191, 5504, 5817, 6130, 7249, 7601, 7953, 8305, 8800, 9497, 10228, 11018, 11893, 13483,
+                                15074, 16664, 18255, 19845, 21436, 24080, 24403, 24725, 25155, 25585, 26015, 26445,
+                                26983, 27520, 28058, 28703, 29348, 29993, 30638, 31283
+                            ],
+                            "spawnDmg": [
+                                130, 156, 182, 208, 234, 264, 294, 324, 424, 460, 496, 532, 568, 604, 640, 675, 711,
+                                872, 914, 956, 1012, 1090, 1256, 1421, 1587, 1753, 2192, 2382, 2571, 2760, 2949, 3139,
+                                3328, 3517, 3707, 4383, 4596, 4809, 5022, 5321, 5742, 6185, 6662, 7191, 8153, 9114,
+                                10076, 11038, 12000, 12961, 14560, 14755, 14950, 15210, 15470, 15730, 15990, 16315,
+                                16640, 16965, 17355, 17745, 18135, 18525, 18915
+                            ],
+                            "spawnArmor": [
+                                45, 54, 63, 72, 81, 91, 102, 112, 147, 159, 172, 184, 197, 209, 221, 234, 246, 302, 316,
+                                331, 350, 377, 435, 492, 549, 607, 759, 824, 890, 955, 1021, 1086, 1152, 1218, 1283,
+                                1517, 1591, 1665, 1738, 1842, 1988, 2141, 2306, 2489, 2822, 3155, 3488, 3821, 4154,
+                                4487, 5040, 5108, 5175, 5265, 5355, 5445, 5535, 5648, 5760, 5873, 6008, 6143, 6278,
+                                6413, 6548
+                            ],
+                            "spawnCritChance": [
+                                0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                                0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                                0, 0, 0, 0, 0, 0, 0
+                            ],
+                            "spawnCritDmg": [
+                                0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                                0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                                0, 0, 0, 0, 0, 0, 0
+                            ]
+                        },
+                        "constants": {
+                            "heroId": "orksRedGobbo"
+                        },
+                        "variablesAffectedByRarityBonus": [
+                            "spawnHp",
+                            "spawnDmg",
+                            "spawnArmor",
+                            "spawnCritChance",
+                            "spawnCritDmg"
+                        ]
+                    },
+                    "powerModifier": {
+                        "baseMultiplier": 100
+                    }
+                }
+            },
+            "offers": {
+                "offer_homescreen_event_da_red_gobbo_bundle": {
+                    "offer": {
+                        "offerId": "offer_homescreen_event_da_red_gobbo_bundle",
+                        "conditions": {
+                            "needsAssetBundlesDownloaded": true
+                        },
+                        "interstitialPriority": 3100,
+                        "interstitialInterval": 86400,
+                        "maxPurchases": 2,
+                        "originalPriceMercadoId": "",
+                        "visualId": "template_offer",
+                        "segment": "specialOffer",
+                        "realMoneyProductId": "product_homescreen_event_da_red_gobbo_bundle"
+                    },
+                    "realMoneyProduct": {
+                        "category": "HSE Offers",
+                        "nativeStoreProductType": "Consumable",
+                        "nativeStoreProductId": "com.snowprintstudios.tacticus.iap.offer_02399",
+                        "price": 2399,
+                        "mercadoId": "offer_02399",
+                        "rewards": ["tieredRewardPoints_da_red_gobbo:70", "summoningToken:10", "gems:500"]
+                    }
+                },
+                "offer_homescreen_event_da_red_gobbo_playmore": {
+                    "offer": {
+                        "offerId": "offer_homescreen_event_da_red_gobbo_playmore",
+                        "conditions": {
+                            "needsAssetBundlesDownloaded": true
+                        },
+                        "interstitialPriority": 7900,
+                        "interstitialInterval": 86400,
+                        "maxPurchases": 3,
+                        "originalPriceMercadoId": "",
+                        "visualId": "template_offer",
+                        "segment": "specialOffer",
+                        "realMoneyProductId": "product_homescreen_event_da_red_gobbo_playmore"
+                    },
+                    "realMoneyProduct": {
+                        "category": "HSE Offers",
+                        "nativeStoreProductType": "Consumable",
+                        "nativeStoreProductId": "com.snowprintstudios.tacticus.iap.offer_00999",
+                        "price": 999,
+                        "mercadoId": "offer_00999",
+                        "rewards": [
+                            "tieredRewardPoints_da_red_gobbo:30",
+                            "stamina_waves:2",
+                            "stamina_treasureBeach:2",
+                            "gems:100"
+                        ]
+                    }
+                },
+                "offer_homescreen_event_da_red_gobbo_booster": {
+                    "offer": {
+                        "offerId": "offer_homescreen_event_da_red_gobbo_booster",
+                        "conditions": {
+                            "needsAssetBundlesDownloaded": true
+                        },
+                        "interstitialPriority": 2000,
+                        "interstitialInterval": 86400,
+                        "maxPurchases": 3,
+                        "originalPriceMercadoId": "",
+                        "visualId": "template_offer",
+                        "segment": "specialOffer",
+                        "realMoneyProductId": "product_homescreen_event_da_red_gobbo_booster"
+                    },
+                    "realMoneyProduct": {
+                        "category": "HSE Offers",
+                        "nativeStoreProductType": "Consumable",
+                        "nativeStoreProductId": "com.snowprintstudios.tacticus.iap.offer_00799",
+                        "price": 799,
+                        "mercadoId": "offer_00799",
+                        "rewards": ["tieredRewardPoints_da_red_gobbo:20", "gems:1000"]
+                    }
+                }
+            },
+            "descriptions": [
+                "<i>Da Red Gobbo</i> is here",
+                "Defeat enemies, especially Grots, gain points and claim exclusive rewards!",
+                "During this event, Arena, Onslaught and Salvage Run battles start with {[nrOfSummons]} enemy Grots and spawn {[nrOfSummons_2]} additional Grots whenever a new enemy wave spawns.",
+                "Additionally, Da Red Gobbo also spawns as a playable character on your team at the start of the battle.",
+                "Each time you defeat an enemy in Arena, Salvage Run or Onslaught, you gain <style=\"HSE_Points_DaRedGobbo\">1 Da Red Gobbo point</style>",
+                "+<style=\"HSE_Points_DaRedGobbo\">1 Da Red Gobbo point</style> If the enemy is a Grot of any kind (excluding Summons)",
+                "+<style=\"HSE_Points_DaRedGobbo\">1 Da Red Gobbo point</style> If the enemy is defeated by Da Red Gobbo."
+            ]
+        }
+    }
+}

@@ -263,6 +263,12 @@
         "name": "Marechal Supremo Helbrecht",
         "title": "Marechal Supremo dos Black Templars"
     },
+    "templGrimaldus": {
+        "extraShortName": "Grimaldus",
+        "shortName": "Chaplain Grimaldus",
+        "name": "Chaplain Merek Grimaldus",
+        "title": "Alto Chaplain dos Black Templars"
+    },
     "eldarRanger": {
         "extraShortName": "Calandis",
         "shortName": "Calandis",
@@ -712,6 +718,12 @@
         "shortName": "Obael",
         "name": "Obael",
         "title": "Exterminador da Deathwatch"
+    },
+    "astarLibrarian": {
+        "extraShortName": "Reszan",
+        "shortName": "Reszan",
+        "name": "Reszan Moradus",
+        "title": "Librarian em Armadura Phobos"
     },
     "lostaFearmonger": {
         "extraShortName": "Daras",

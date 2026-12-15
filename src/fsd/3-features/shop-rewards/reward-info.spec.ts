@@ -59,3 +59,12 @@ describe('rewardInfo', () => {
         expect(unresolved, `Reward types with no icon/label:\n${unresolved.join('\n')}`).toHaveLength(0);
     });
 });
+
+describe('rewardInfo faction shards', () => {
+    it.each([
+        ['ShardsTau:4-6', "T'au Shards"],
+        ['ShardsEldar:4-6', 'Aeldari Shards'],
+    ])('labels %s', (reward, label) => {
+        expect(rewardInfo(reward).label).toBe(label);
+    });
+});

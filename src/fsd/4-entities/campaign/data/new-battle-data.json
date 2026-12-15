@@ -77724,10 +77724,10 @@
                 }
             ]
         },
-        "enemyPower": 2556283,
+        "enemyPower": 2446552,
         "enemiesAlliances": ["Chaos"],
         "enemiesFactions": ["DeathGuard"],
-        "enemiesTotal": 10,
+        "enemiesTotal": 9,
         "enemiesTypes": ["Blightlord Terminator", "Nurglings", "Plague Marine", "Poxwalker"],
         "rawEnemyTypes": [
             {
@@ -77740,7 +77740,7 @@
             },
             {
                 "id": "deathNpc3Nurglings:35",
-                "count": 3
+                "count": 2
             },
             {
                 "id": "deathNpc4BlightlordTerminator:35",
@@ -77765,7 +77765,7 @@
             {
                 "id": "deathNpc3Nurglings",
                 "name": "Nurglings",
-                "count": 3,
+                "count": 2,
                 "stars": 13,
                 "rank": "Adamantine 1"
             },
@@ -82656,7 +82656,7 @@
                 }
             ]
         },
-        "enemyPower": 655,
+        "enemyPower": 643,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 9,
@@ -84053,7 +84053,7 @@
                 }
             ]
         },
-        "enemyPower": 17864,
+        "enemyPower": 17003,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 5,
@@ -84109,7 +84109,7 @@
                 }
             ]
         },
-        "enemyPower": 25938,
+        "enemyPower": 24733,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 8,
@@ -84321,7 +84321,7 @@
                 }
             ]
         },
-        "enemyPower": 51276,
+        "enemyPower": 50071,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 6,
@@ -84724,7 +84724,7 @@
                 }
             ]
         },
-        "enemyPower": 186709,
+        "enemyPower": 177911,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 9,
@@ -85227,7 +85227,7 @@
                 }
             ]
         },
-        "enemyPower": 1412146,
+        "enemyPower": 1221692,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["AstraMilitarum", "DarkAngels"],
         "enemiesTotal": 10,
@@ -85517,7 +85517,7 @@
                 }
             ]
         },
-        "enemyPower": 639554,
+        "enemyPower": 611922,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 8,
@@ -85863,7 +85863,7 @@
                 }
             ]
         },
-        "enemyPower": 1965448,
+        "enemyPower": 1870221,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 11,
@@ -86137,7 +86137,7 @@
                 }
             ]
         },
-        "enemyPower": 4250895,
+        "enemyPower": 4118457,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 10,
@@ -86268,7 +86268,7 @@
                 }
             ]
         },
-        "enemyPower": 2919090,
+        "enemyPower": 2786652,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 10,
@@ -86346,7 +86346,7 @@
                 }
             ]
         },
-        "enemyPower": 3105191,
+        "enemyPower": 2972753,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 9,
@@ -86569,7 +86569,7 @@
                 }
             ]
         },
-        "enemyPower": 6024196,
+        "enemyPower": 5759320,
         "enemiesAlliances": ["Imperial"],
         "enemiesFactions": ["DarkAngels"],
         "enemiesTotal": 8,
@@ -86624,7 +86624,7 @@
         ]
     },
     "IGS01": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 1,
@@ -86669,7 +86669,7 @@
         ]
     },
     "IGS02": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 2,
@@ -86725,7 +86725,7 @@
         ]
     },
     "IGS03": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 3,
@@ -86792,7 +86792,7 @@
         ]
     },
     "IGSC03B": {
-        "campaign": "Blood Angels Standard Challenge",
+        "campaign": "Astra Militarum Standard Challenge",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 3,
@@ -86881,7 +86881,7 @@
         ]
     },
     "IGS04": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 4,
@@ -86926,7 +86926,7 @@
         ]
     },
     "IGS05": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 5,
@@ -86982,7 +86982,7 @@
         ]
     },
     "IGS06": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 6,
@@ -87077,7 +87077,7 @@
         ]
     },
     "IGS07": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 7,
@@ -87122,7 +87122,7 @@
         ]
     },
     "IGS08": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 8,
@@ -87178,7 +87178,7 @@
         ]
     },
     "IGS09": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 9,
@@ -87245,7 +87245,7 @@
         ]
     },
     "IGS10": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 10,
@@ -87312,7 +87312,7 @@
         ]
     },
     "IGS11": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 11,
@@ -87390,7 +87390,7 @@
         ]
     },
     "IGS12": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 12,
@@ -87457,7 +87457,7 @@
         ]
     },
     "IGS13": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 13,
@@ -87546,7 +87546,7 @@
         ]
     },
     "IGSC13B": {
-        "campaign": "Blood Angels Standard Challenge",
+        "campaign": "Astra Militarum Standard Challenge",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 13,
@@ -87665,7 +87665,7 @@
         ]
     },
     "IGS14": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 14,
@@ -87732,7 +87732,7 @@
         ]
     },
     "IGS15": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 15,
@@ -87810,7 +87810,7 @@
         ]
     },
     "IGS16": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 16,
@@ -87877,7 +87877,7 @@
         ]
     },
     "IGS17": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 17,
@@ -87966,7 +87966,7 @@
         ]
     },
     "IGS18": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 18,
@@ -88022,7 +88022,7 @@
         ]
     },
     "IGS19": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 19,
@@ -88067,7 +88067,7 @@
         ]
     },
     "IGS20": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 20,
@@ -88145,7 +88145,7 @@
         ]
     },
     "IGS21": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 21,
@@ -88212,7 +88212,7 @@
         ]
     },
     "IGS22": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 22,
@@ -88290,7 +88290,7 @@
         ]
     },
     "IGS23": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 23,
@@ -88357,7 +88357,7 @@
         ]
     },
     "IGS24": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 24,
@@ -88452,7 +88452,7 @@
         ]
     },
     "IGS25": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 25,
@@ -88519,7 +88519,7 @@
         ]
     },
     "IGSC25B": {
-        "campaign": "Blood Angels Standard Challenge",
+        "campaign": "Astra Militarum Standard Challenge",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 25,
@@ -88630,7 +88630,7 @@
         ]
     },
     "IGS26": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 26,
@@ -88686,7 +88686,7 @@
         ]
     },
     "IGS27": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 27,
@@ -88764,7 +88764,7 @@
         ]
     },
     "IGS28": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 28,
@@ -88842,7 +88842,7 @@
         ]
     },
     "IGS29": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 29,
@@ -88920,7 +88920,7 @@
         ]
     },
     "IGS30": {
-        "campaign": "Blood Angels Standard",
+        "campaign": "Astra Militarum Standard",
         "campaignType": "Standard",
         "energyCost": 6,
         "nodeNumber": 30,
@@ -88943,11 +88943,11 @@
                 }
             ]
         },
-        "enemyPower": 54773,
-        "enemiesAlliances": ["Imperial"],
-        "enemiesFactions": ["AdeptusAstartes", "AstraMilitarum", "BloodAngels", "Ultramarines"],
+        "enemyPower": 54757,
+        "enemiesAlliances": ["Imperial", "Xenos"],
+        "enemiesFactions": ["AstraMilitarum", "BloodAngels", "Necrons", "Ultramarines"],
         "enemiesTotal": 9,
-        "enemiesTypes": ["Eliminator", "Jump Pack Intercessor", "Nubari", "Terminator", "Yarrick"],
+        "enemiesTypes": ["Anuphet", "Eliminator", "Jump Pack Intercessor", "Terminator", "Yarrick"],
         "rawEnemyTypes": [
             {
                 "id": "astarNpcEradiccator:11",
@@ -88973,7 +88973,7 @@
         "detailedEnemyTypes": [
             {
                 "id": "astarNpcEradiccator",
-                "name": "Nubari",
+                "name": "Anuphet",
                 "count": 1,
                 "stars": 8,
                 "rank": "Silver 2"
@@ -89009,7 +89009,7 @@
         ]
     },
     "IGE01": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 1,
@@ -89054,7 +89054,7 @@
         ]
     },
     "IGE02": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 2,
@@ -89110,7 +89110,7 @@
         ]
     },
     "IGE03": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 3,
@@ -89166,7 +89166,7 @@
         ]
     },
     "IGEC03B": {
-        "campaign": "Blood Angels Extremis Challenge",
+        "campaign": "Astra Militarum Extremis Challenge",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 3,
@@ -89255,7 +89255,7 @@
         ]
     },
     "IGE04": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 4,
@@ -89322,7 +89322,7 @@
         ]
     },
     "IGE05": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 5,
@@ -89389,7 +89389,7 @@
         ]
     },
     "IGE06": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 6,
@@ -89478,7 +89478,7 @@
         ]
     },
     "IGE07": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 7,
@@ -89534,7 +89534,7 @@
         ]
     },
     "IGE08": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 8,
@@ -89590,7 +89590,7 @@
         ]
     },
     "IGE09": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 9,
@@ -89646,7 +89646,7 @@
         ]
     },
     "IGE10": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 10,
@@ -89724,7 +89724,7 @@
         ]
     },
     "IGE11": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 11,
@@ -89802,7 +89802,7 @@
         ]
     },
     "IGE12": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 12,
@@ -89858,7 +89858,7 @@
         ]
     },
     "IGE13": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 13,
@@ -89936,7 +89936,7 @@
         ]
     },
     "IGEC13B": {
-        "campaign": "Blood Angels Extremis Challenge",
+        "campaign": "Astra Militarum Extremis Challenge",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 13,
@@ -90067,7 +90067,7 @@
         ]
     },
     "IGE14": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 14,
@@ -90134,7 +90134,7 @@
         ]
     },
     "IGE15": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 15,
@@ -90190,7 +90190,7 @@
         ]
     },
     "IGE16": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 16,
@@ -90268,7 +90268,7 @@
         ]
     },
     "IGE17": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 17,
@@ -90346,7 +90346,7 @@
         ]
     },
     "IGE18": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 18,
@@ -90402,7 +90402,7 @@
         ]
     },
     "IGE19": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 19,
@@ -90469,7 +90469,7 @@
         ]
     },
     "IGE20": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 20,
@@ -90547,7 +90547,7 @@
         ]
     },
     "IGE21": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 21,
@@ -90614,7 +90614,7 @@
         ]
     },
     "IGE22": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 22,
@@ -90692,7 +90692,7 @@
         ]
     },
     "IGE23": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 23,
@@ -90759,7 +90759,7 @@
         ]
     },
     "IGE24": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 24,
@@ -90826,7 +90826,7 @@
         ]
     },
     "IGE25": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 25,
@@ -90893,7 +90893,7 @@
         ]
     },
     "IGEC25B": {
-        "campaign": "Blood Angels Extremis Challenge",
+        "campaign": "Astra Militarum Extremis Challenge",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 25,
@@ -91004,7 +91004,7 @@
         ]
     },
     "IGE26": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 26,
@@ -91060,7 +91060,7 @@
         ]
     },
     "IGE27": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 27,
@@ -91149,7 +91149,7 @@
         ]
     },
     "IGE28": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 28,
@@ -91227,7 +91227,7 @@
         ]
     },
     "IGE29": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 29,
@@ -91305,7 +91305,7 @@
         ]
     },
     "IGE30": {
-        "campaign": "Blood Angels Extremis",
+        "campaign": "Astra Militarum Extremis",
         "campaignType": "Extremis",
         "energyCost": 6,
         "nodeNumber": 30,
@@ -91328,11 +91328,11 @@
                 }
             ]
         },
-        "enemyPower": 5645259,
-        "enemiesAlliances": ["Imperial", null],
-        "enemiesFactions": ["AdeptusAstartes", "AstraMilitarum", "BloodAngels", "Ultramarines", null],
+        "enemyPower": 5644351,
+        "enemiesAlliances": ["Imperial", "Xenos", null],
+        "enemiesFactions": ["AstraMilitarum", "BloodAngels", "Necrons", "Ultramarines", null],
         "enemiesTotal": 10,
-        "enemiesTypes": ["Eliminator", "Jump Pack Intercessor", "Nubari", "Oil Drum", "Terminator", "Yarrick"],
+        "enemiesTypes": ["Anuphet", "Eliminator", "Jump Pack Intercessor", "Oil Drum", "Terminator", "Yarrick"],
         "rawEnemyTypes": [
             {
                 "id": "Debris_OilDrum:30",
@@ -91369,7 +91369,7 @@
             },
             {
                 "id": "astarNpcEradiccator",
-                "name": "Nubari",
+                "name": "Anuphet",
                 "count": 1,
                 "stars": 12,
                 "rank": "Adamantine 2"

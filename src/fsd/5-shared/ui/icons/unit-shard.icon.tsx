@@ -5,21 +5,24 @@ import { AccessibleTooltip } from '../tooltip';
 
 export const UnitShardIcon = ({
     icon,
+    iconUrl,
     name,
     height,
     width,
     tooltip,
     mythic,
 }: {
+    /** Image path under `assets/images/`; ignored when `iconUrl` is given. */
     icon: string;
+    /** Already-resolved image URL (e.g. an imported faction logo). */
+    iconUrl?: string;
     name?: string;
     tooltip?: React.ReactNode;
     height?: number;
     width?: number;
     mythic?: boolean;
 }) => {
-    const hasIconUrl = icon && icon !== '';
-    const imageUrl = hasIconUrl ? getImageUrl(`${icon.replace('.webp', '.png')}`) : '';
+    const imageUrl = iconUrl ?? (icon ? getImageUrl(`${icon.replace('.webp', '.png')}`) : '');
     const borderImageUrl = mythic
         ? getImageUrl('snowprint_assets/frames/ui_icon_character_shard_mythic.png')
         : getImageUrl('snowprint_assets/frames/ui_icon_character_shard_empty.png');
@@ -47,7 +50,7 @@ export const UnitShardIcon = ({
                 src={borderImageUrl}
                 alt="character border"
             />
-            {hasIconUrl && (
+            {imageUrl && (
                 <div className="pointer-events-none absolute top-0 left-0 flex h-full w-full items-center justify-center">
                     <img
                         loading={'lazy'}

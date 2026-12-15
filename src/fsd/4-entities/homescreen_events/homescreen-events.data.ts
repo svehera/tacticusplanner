@@ -1,6 +1,7 @@
 import {
     arsenalOfWar,
     conflictOperations,
+    daRedGobbo,
     defeatWaves,
     defeatWaves2,
     factionBoostAdeptusMechanicus,
@@ -39,6 +40,7 @@ import type { HomescreenEventData } from './homescreen-event.model';
 const rawHomescreenEvents = [
     arsenalOfWar,
     conflictOperations,
+    daRedGobbo,
     defeatWaves2,
     defeatWaves,
     factionBoostAdeptusMechanicus,

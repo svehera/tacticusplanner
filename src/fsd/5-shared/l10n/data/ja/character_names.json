@@ -263,6 +263,12 @@
         "name": "大将帥ヘルブレヒト",
         "title": "ブラックテンプラーの大将帥"
     },
+    "templGrimaldus": {
+        "extraShortName": "グリマルドゥス",
+        "shortName": "教戒官グリマルドゥス",
+        "name": "教戒官（チャプレイン）メレク・グリマルドゥス",
+        "title": "ブラックテンプラーの高位教戒官（チャプレイン）"
+    },
     "eldarRanger": {
         "extraShortName": "カランディス",
         "shortName": "カランディス",
@@ -712,6 +718,12 @@
         "shortName": "オバエル",
         "name": "オバエル",
         "title": "デスウォッチ・ターミネイター"
+    },
+    "astarLibrarian": {
+        "extraShortName": "レザン",
+        "shortName": "レザン",
+        "name": "レザン・モラダス",
+        "title": "恐神装甲服（フォボスアーマー）の司書官（ライブラリアン）"
     },
     "lostaFearmonger": {
         "extraShortName": "ダラス",

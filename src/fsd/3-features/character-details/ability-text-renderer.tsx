@@ -53,7 +53,11 @@ function renderStyled(node: StyledNode, context: AbilityContext, keyPrefix: stri
     const inner = (
         <>
             {spec.icon && (
-                <img src={spec.icon} alt={spec.iconAlt ?? ''} className="mr-0.5 inline h-4 w-4 align-middle" />
+                <img
+                    src={spec.icon}
+                    alt={spec.iconAlt ?? ''}
+                    className="mr-0.5 inline h-4 w-4 object-contain align-middle"
+                />
             )}
             {content}
         </>

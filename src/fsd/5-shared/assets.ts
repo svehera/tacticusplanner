@@ -97,6 +97,7 @@ import survivalToken from '@/assets/images/snowprint_assets/misc/ui_icon_resourc
 import survivalStatBoost from '@/assets/images/snowprint_assets/misc/ui_icon_survival_boost_stats.png';
 import playerProfileThemeAstartes2 from '@/assets/images/snowprint_assets/misc/ui_player_profile_theme_reward_Astartes2.png';
 import playerProfileThemeDecember2026 from '@/assets/images/snowprint_assets/misc/ui_player_profile_theme_reward_december_2026.png';
+import playerProfileThemeHolidays2026 from '@/assets/images/snowprint_assets/misc/ui_player_profile_theme_reward_holidays_2026.png';
 import playerProfileThemeMay2026 from '@/assets/images/snowprint_assets/misc/ui_player_profile_theme_reward_may_2026.png';
 import playerProfileThemeNovember2026 from '@/assets/images/snowprint_assets/misc/ui_player_profile_theme_reward_november_2026.png';
 import chaosOnslaught from '@/assets/images/snowprint_assets/onslaught/chaos.png';
@@ -205,6 +206,8 @@ import draftOrbsMythic from '@/assets/images/snowprint_assets/resources/ui_icon_
 import draftOrbsRare from '@/assets/images/snowprint_assets/resources/ui_icon_droptable_draft_ascensionOrbsRare.png';
 import draftOrbsUncommon from '@/assets/images/snowprint_assets/resources/ui_icon_droptable_draft_ascensionOrbsUncommon.png';
 import draftMachinesOfWarComponents from '@/assets/images/snowprint_assets/resources/ui_icon_droptable_draft_machinesOfWarToken.png';
+import shardsChaosIcon from '@/assets/images/snowprint_assets/resources/ui_icon_droptable_HeroShard_Chaos_Medium.png';
+import shardsImperialIcon from '@/assets/images/snowprint_assets/resources/ui_icon_droptable_HeroShard_Imperial_Medium.png';
 import shardsWorldEatersIcon from '@/assets/images/snowprint_assets/resources/ui_icon_droptable_HeroShard_WorldEaters_Medium.png';
 import draftOfferDkokMixLarge from '@/assets/images/snowprint_assets/resources/ui_icon_droptable_resources_reqOrders_gems_xpbook_mythic.png';
 import raidTicket from '@/assets/images/snowprint_assets/resources/ui_icon_raid_ticket.png';
@@ -228,6 +231,7 @@ import seasonalEventCurrencyMarch2026 from '@/assets/images/snowprint_assets/res
 import seasonalEventCurrencyMay2026 from '@/assets/images/snowprint_assets/resources/ui_icon_resource_event_currency_may_2026.png';
 import seasonalEventCurrencyNovember2026 from '@/assets/images/snowprint_assets/resources/ui_icon_resource_event_currency_november_2026.png';
 import seasonalEventCurrencySeptember2026 from '@/assets/images/snowprint_assets/resources/ui_icon_resource_event_currency_september_2026.png';
+import daRedGobboPoints from '@/assets/images/snowprint_assets/resources/ui_icon_resource_event_da_red_gobbo.png';
 import eventPointsCrescendo from '@/assets/images/snowprint_assets/resources/ui_icon_resource_event_points_crescendo_event.png';
 import eventPoints from '@/assets/images/snowprint_assets/resources/ui_icon_resource_event_points_seasonalevent.png';
 import guildCredits from '@/assets/images/snowprint_assets/resources/ui_icon_resource_guild_credits_large.png';
@@ -372,6 +376,11 @@ export const snowprintIcons: Record<string, SnowprintIcon> = {
     seasonalEventCurrencyAugust2026: {
         file: seasonalEventCurrencyAugust2026,
         label: 'Seasonal Event Currency (August 2026)',
+    },
+    seasonalEventCurrencyHolidays2026: {
+        // Stikkbomb, same art as Holidays 2025
+        file: seasonalEventCurrencyHolidays2025,
+        label: 'Seasonal Event Currency (Holidays 2026)',
     },
     seasonalEventCurrencyHolidays2025: {
         file: seasonalEventCurrencyHolidays2025,
@@ -676,6 +685,10 @@ export const snowprintIcons: Record<string, SnowprintIcon> = {
     playerProfileThemeAstartes2: {
         file: playerProfileThemeAstartes2,
         label: 'Astartes Profile Theme',
+    },
+    playerProfileThemeHolidays2026: {
+        file: playerProfileThemeHolidays2026,
+        label: 'Seasonal Event (Holidays 2026) Profile Theme',
     },
     playerProfileThemeDecember2026: {
         file: playerProfileThemeDecember2026,
@@ -1041,6 +1054,14 @@ export const snowprintIcons: Record<string, SnowprintIcon> = {
         file: shardIcon,
         label: 'Unit Shard',
     },
+    shardsImperial: {
+        file: shardsImperialIcon,
+        label: 'Imperial Shards',
+    },
+    shardsChaos: {
+        file: shardsChaosIcon,
+        label: 'Chaos Shards',
+    },
     shardsWorldEaters: {
         file: shardsWorldEatersIcon,
         label: 'World Eaters Shards',
@@ -1076,6 +1097,10 @@ export const snowprintIcons: Record<string, SnowprintIcon> = {
     adeptusAstartesReq: {
         file: adeptusAstartesReq,
         label: 'Adeptus Astartes Requisition',
+    },
+    daRedGobboPoints: {
+        file: daRedGobboPoints,
+        label: 'Da Red Gobbo Points',
     },
     armageddonCurrency: {
         file: armageddonCurrency,

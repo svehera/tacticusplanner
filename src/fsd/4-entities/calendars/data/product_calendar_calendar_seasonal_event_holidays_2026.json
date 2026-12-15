@@ -1,0 +1,2550 @@
+{
+    "calendar": "calendar_seasonal_event_holidays_2026",
+    "days": [
+        {
+            "day": 1,
+            "offers": [
+                {
+                    "variant": "free",
+                    "title": "Merry Grotmas!",
+                    "banner": "Free gift!",
+                    "free": true,
+                    "priceCents": 0,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:10", "summoningToken:2", "gems:50"]
+                },
+                {
+                    "variant": "M1_SHD",
+                    "title": "Grotmas Rush",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 3499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:280",
+                        "stamina:840",
+                        "raidTicket:140",
+                        "expeditionSpeedUp:70"
+                    ]
+                },
+                {
+                    "variant": "M1_under20_SHD",
+                    "title": "Grotmas Rush",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 3499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:280",
+                        "summoningToken:7",
+                        "stamina:252",
+                        "raidTicket:42"
+                    ]
+                },
+                {
+                    "variant": "M1_HD",
+                    "title": "Grotmas Rush",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "stamina:600",
+                        "raidTicket:100",
+                        "expeditionSpeedUp:50"
+                    ]
+                },
+                {
+                    "variant": "M1_under20_HD",
+                    "title": "Grotmas Rush",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "summoningToken:5",
+                        "stamina:180",
+                        "raidTicket:30"
+                    ]
+                },
+                {
+                    "variant": "M1_MD",
+                    "title": "Grotmas Rush",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "stamina:360",
+                        "raidTicket:60",
+                        "expeditionSpeedUp:30"
+                    ]
+                },
+                {
+                    "variant": "M1_under20_MD",
+                    "title": "Grotmas Rush",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "summoningToken:3",
+                        "stamina:108",
+                        "raidTicket:18"
+                    ]
+                },
+                {
+                    "variant": "M1_LD",
+                    "title": "Grotmas Rush",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:40",
+                        "stamina:120",
+                        "raidTicket:20",
+                        "expeditionSpeedUp:10"
+                    ]
+                },
+                {
+                    "variant": "M1_under20_LD",
+                    "title": "Grotmas Rush",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:40",
+                        "summoningToken:1",
+                        "stamina:36",
+                        "raidTicket:6"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 2,
+            "offers": [
+                {
+                    "variant": "XS4_SHD",
+                    "title": "Texts and Trinkets",
+                    "banner": "XP and more!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:100", "gems:250", "xpLegendary:5", "gold:2500"]
+                },
+                {
+                    "variant": "L1_M_SHD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 4999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "itemsMythic_I_Crit:1",
+                        "itemsMythic_I_Booster_Crit:1",
+                        "itemsMythic_I_Block:1",
+                        "itemsMythic_I_Booster_Block:1",
+                        "itemsMythic_I_Defensive:1",
+                        "upgradesMythic:2",
+                        "upgradesMythic:2",
+                        "upgradesMythic:2",
+                        "upgradesMythic:2",
+                        "upgradesMythic:2"
+                    ]
+                },
+                {
+                    "variant": "L1_L_SHD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 4999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "itemsLegendary_I_Crit:2",
+                        "itemsLegendary_I_Block:2",
+                        "itemsLegendary_I_Booster_Crit:2",
+                        "itemsLegendary_I_Booster_Block:2",
+                        "itemsLegendary_I_Defensive:2",
+                        "upgradesLegendary:10",
+                        "upgradesEpic:10",
+                        "upgradesEpic:10",
+                        "upgradesEpic:10",
+                        "upgradesRare:25",
+                        "upgradesRare:25"
+                    ]
+                },
+                {
+                    "variant": "L1_E_SHD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 4999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "itemsEpic_I_Crit:5",
+                        "itemsEpic_I_Block:5",
+                        "itemsEpic_I_Booster_Crit:5",
+                        "itemsEpic_I_Booster_Block:5",
+                        "itemsEpic_I_Defensive:5",
+                        "upgradesLegendary:5",
+                        "upgradesLegendary:5",
+                        "upgradesEpic:25",
+                        "upgradesEpic:25",
+                        "upgradesRare:25",
+                        "upgradesRare:25"
+                    ]
+                },
+                {
+                    "variant": "L1_CUR_SHD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 4999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "itemsRare:10",
+                        "itemsRare:10",
+                        "itemsRare:5",
+                        "itemsUncommon:10",
+                        "itemsUncommon:10",
+                        "itemsUncommon:5",
+                        "upgradesLegendary:25",
+                        "upgradesEpic:25",
+                        "upgradesEpic:25",
+                        "upgradesRare:25",
+                        "upgradesRare:25"
+                    ]
+                },
+                {
+                    "variant": "XS4_HD",
+                    "title": "Texts and Trinkets",
+                    "banner": "XP and more!",
+                    "free": false,
+                    "priceCents": 599,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:60", "gems:150", "xpLegendary:3", "gold:1500"]
+                },
+                {
+                    "variant": "L1_M_HD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:160",
+                        "itemsMythic_I_Crit:1",
+                        "itemsMythic_I_Booster_Crit:1",
+                        "itemsMythic_I_Block:1",
+                        "itemsMythic_I_Booster_Block:1",
+                        "upgradesMythic:2",
+                        "upgradesMythic:2",
+                        "upgradesMythic:2",
+                        "upgradesMythic:2"
+                    ]
+                },
+                {
+                    "variant": "L1_L_HD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:160",
+                        "itemsLegendary_I_Crit:2",
+                        "itemsLegendary_I_Block:2",
+                        "itemsLegendary_I_Booster_Crit:2",
+                        "itemsLegendary_I_Booster_Block:2",
+                        "upgradesLegendary:8",
+                        "upgradesEpic:8",
+                        "upgradesEpic:8",
+                        "upgradesEpic:8",
+                        "upgradesRare:15",
+                        "upgradesRare:15",
+                        "upgradesRare:10"
+                    ]
+                },
+                {
+                    "variant": "L1_E_HD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:160",
+                        "itemsEpic_I_Crit:4",
+                        "itemsEpic_I_Block:4",
+                        "itemsEpic_I_Booster_Crit:4",
+                        "itemsEpic_I_Booster_Block:4",
+                        "itemsEpic_I_Defensive:4",
+                        "upgradesLegendary:8",
+                        "upgradesEpic:20",
+                        "upgradesEpic:20",
+                        "upgradesRare:20",
+                        "upgradesRare:20"
+                    ]
+                },
+                {
+                    "variant": "L1_CUR_HD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:160",
+                        "itemsRare:10",
+                        "itemsRare:10",
+                        "itemsUncommon:10",
+                        "itemsUncommon:10",
+                        "upgradesLegendary:10",
+                        "upgradesLegendary:10",
+                        "upgradesEpic:20",
+                        "upgradesEpic:20",
+                        "upgradesRare:20",
+                        "upgradesRare:20"
+                    ]
+                },
+                {
+                    "variant": "XS4_MD",
+                    "title": "Texts and Trinkets",
+                    "banner": "XP and more!",
+                    "free": false,
+                    "priceCents": 399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:40", "gems:100", "xpLegendary:2", "gold:1000"]
+                },
+                {
+                    "variant": "L1_M_MD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "itemsMythic_I_Crit:1",
+                        "itemsMythic_I_Booster_Crit:1",
+                        "itemsMythic_I_Block:1",
+                        "upgradesMythic:2",
+                        "upgradesMythic:2",
+                        "upgradesMythic:1",
+                        "upgradesMythic:1"
+                    ]
+                },
+                {
+                    "variant": "L1_L_MD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "itemsLegendary_I_Crit:2",
+                        "itemsLegendary_I_Block:2",
+                        "itemsLegendary_I_Booster_Crit:2",
+                        "upgradesLegendary:6",
+                        "upgradesEpic:6",
+                        "upgradesEpic:6",
+                        "upgradesEpic:6",
+                        "upgradesRare:10",
+                        "upgradesRare:10",
+                        "upgradesRare:10"
+                    ]
+                },
+                {
+                    "variant": "L1_E_MD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "itemsEpic_I_Crit:3",
+                        "itemsEpic_I_Block:3",
+                        "itemsEpic_I_Booster_Crit:3",
+                        "itemsEpic_I_Booster_Block:3",
+                        "itemsEpic_I_Defensive:3",
+                        "upgradesLegendary:6",
+                        "upgradesEpic:15",
+                        "upgradesEpic:15",
+                        "upgradesRare:15",
+                        "upgradesRare:15"
+                    ]
+                },
+                {
+                    "variant": "L1_CUR_MD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "itemsRare:5",
+                        "itemsRare:5",
+                        "itemsRare:5",
+                        "itemsUncommon:5",
+                        "itemsUncommon:5",
+                        "itemsUncommon:5",
+                        "upgradesLegendary:15",
+                        "upgradesEpic:15",
+                        "upgradesEpic:15",
+                        "upgradesRare:15",
+                        "upgradesRare:15"
+                    ]
+                },
+                {
+                    "variant": "XS4_LD",
+                    "title": "Texts and Trinkets",
+                    "banner": "XP and more!",
+                    "free": false,
+                    "priceCents": 199,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:20", "gems:50", "xpLegendary:1", "gold:500"]
+                },
+                {
+                    "variant": "L1_M_LD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:80",
+                        "itemsMythic_I_Crit:1",
+                        "itemsMythic_I_Booster_Crit:1",
+                        "upgradesMythic:1",
+                        "upgradesMythic:1",
+                        "upgradesMythic:1",
+                        "upgradesMythic:1"
+                    ]
+                },
+                {
+                    "variant": "L1_L_LD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:80",
+                        "itemsLegendary_I_Crit:2",
+                        "itemsLegendary_I_Block:2",
+                        "upgradesLegendary:4",
+                        "upgradesEpic:6",
+                        "upgradesEpic:6",
+                        "upgradesRare:10",
+                        "upgradesRare:10"
+                    ]
+                },
+                {
+                    "variant": "L1_E_LD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:80",
+                        "itemsEpic_I_Crit:2",
+                        "itemsEpic_I_Block:2",
+                        "itemsEpic_I_Booster_Crit:2",
+                        "itemsEpic_I_Booster_Block:2",
+                        "itemsEpic_I_Defensive:2",
+                        "upgradesLegendary:4",
+                        "upgradesEpic:10",
+                        "upgradesEpic:10",
+                        "upgradesRare:10",
+                        "upgradesRare:10"
+                    ]
+                },
+                {
+                    "variant": "L1_CUR_LD",
+                    "title": "Grotmas Gear",
+                    "banner": "Potent Upgrades!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:80",
+                        "itemsRare:5",
+                        "itemsRare:5",
+                        "itemsUncommon:5",
+                        "itemsUncommon:5",
+                        "upgradesLegendary:10",
+                        "upgradesEpic:10",
+                        "upgradesEpic:10",
+                        "upgradesRare:10",
+                        "upgradesRare:10"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 3,
+            "offers": [
+                {
+                    "variant": "M1_SHD",
+                    "title": "Festive Hymns",
+                    "banner": "XP Tomes!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:180", "xpLegendary:20", "xpEpic:80", "gold:22000"]
+                },
+                {
+                    "variant": "XL1_M_SHD",
+                    "title": "Holiday Party",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 9999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:600",
+                        "summoningToken:20",
+                        "gems:1200",
+                        "xpMythic:12",
+                        "gold:24000"
+                    ]
+                },
+                {
+                    "variant": "XL1_CUREL_SHD",
+                    "title": "Holiday Party",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 9999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:600",
+                        "summoningToken:40",
+                        "gems:400",
+                        "xpLegendary:5",
+                        "xpEpic:20",
+                        "gold:5500"
+                    ]
+                },
+                {
+                    "variant": "M1_HD",
+                    "title": "Festive Hymns",
+                    "banner": "XP Tomes!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:150", "xpLegendary:15", "xpEpic:75", "gold:18750"]
+                },
+                {
+                    "variant": "XL1_M_HD",
+                    "title": "Holiday Party",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 7999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:450",
+                        "summoningToken:16",
+                        "gems:1000",
+                        "xpMythic:10",
+                        "xpLegendary:3",
+                        "gold:21500"
+                    ]
+                },
+                {
+                    "variant": "XL1_CUREL_HD",
+                    "title": "Holiday Party",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 7999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:480",
+                        "summoningToken:32",
+                        "gems:320",
+                        "xpEpic:17",
+                        "xpRare:88",
+                        "gold:6950"
+                    ]
+                },
+                {
+                    "variant": "M1_MD",
+                    "title": "Festive Hymns",
+                    "banner": "XP Tomes!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:120", "xpLegendary:12", "xpEpic:60", "gold:15500"]
+                },
+                {
+                    "variant": "XL1_M_MD",
+                    "title": "Holiday Party",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 4999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:300",
+                        "summoningToken:10",
+                        "gems:600",
+                        "xpMythic:6",
+                        "gold:12000"
+                    ]
+                },
+                {
+                    "variant": "XL1_CUREL_MD",
+                    "title": "Holiday Party",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 4999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:300",
+                        "summoningToken:20",
+                        "gems:200",
+                        "xpEpic:10",
+                        "xpRare:60",
+                        "gold:4500"
+                    ]
+                },
+                {
+                    "variant": "M1_LD",
+                    "title": "Festive Hymns",
+                    "banner": "XP Tomes!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:60", "xpLegendary:5", "xpEpic:35", "gold:7750"]
+                },
+                {
+                    "variant": "XL1_M_LD",
+                    "title": "Holiday Party",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:150",
+                        "summoningToken:5",
+                        "gems:300",
+                        "xpMythic:3",
+                        "gold:6000"
+                    ]
+                },
+                {
+                    "variant": "XL1_CUREL_LD",
+                    "title": "Holiday Party",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:150",
+                        "summoningToken:10",
+                        "gems:100",
+                        "xpEpic:5",
+                        "xpRare:30",
+                        "gold:2250"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 4,
+            "offers": [
+                {
+                    "variant": "free",
+                    "title": "Grotmas Gifts!",
+                    "banner": "Free gift!",
+                    "free": true,
+                    "priceCents": 0,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:10", "summoningToken:1"]
+                },
+                {
+                    "variant": "L1_MOW_SHD",
+                    "title": "Happy Volley-days",
+                    "banner": "Machine Resources!",
+                    "free": false,
+                    "priceCents": 4999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:300",
+                        "draft_machinesOfWarTokens:150",
+                        "draft_machinesOfWarTokens:150",
+                        "ShardsMoW:150"
+                    ]
+                },
+                {
+                    "variant": "L1_SHD",
+                    "title": "Happy Volley-days",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 4999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:300", "summoningToken:20", "gems:650"]
+                },
+                {
+                    "variant": "L1_MOW_HD",
+                    "title": "Happy Volley-days",
+                    "banner": "Machine Resources!",
+                    "free": false,
+                    "priceCents": 3499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:210",
+                        "draft_machinesOfWarTokens:105",
+                        "draft_machinesOfWarTokens:105",
+                        "ShardsMoW:105"
+                    ]
+                },
+                {
+                    "variant": "L1_HD",
+                    "title": "Happy Volley-days",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 3499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:210", "summoningToken:14", "gems:455"]
+                },
+                {
+                    "variant": "L1_MOW_MD",
+                    "title": "Happy Volley-days",
+                    "banner": "Machine Resources!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:150",
+                        "draft_machinesOfWarTokens:75",
+                        "draft_machinesOfWarTokens:75",
+                        "ShardsMoW:75"
+                    ]
+                },
+                {
+                    "variant": "L1_MD",
+                    "title": "Happy Volley-days",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:150", "summoningToken:10", "gems:325"]
+                },
+                {
+                    "variant": "L1_MOW_LD",
+                    "title": "Happy Volley-days",
+                    "banner": "Machine Resources!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:90",
+                        "draft_machinesOfWarTokens:45",
+                        "draft_machinesOfWarTokens:45",
+                        "ShardsMoW:45"
+                    ]
+                },
+                {
+                    "variant": "L1_LD",
+                    "title": "Happy Volley-days",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:90", "summoningToken:6", "gems:195"]
+                }
+            ]
+        },
+        {
+            "day": 5,
+            "offers": [
+                {
+                    "variant": "S1_SHD",
+                    "title": "Grotmas Treasures",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 2399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:210", "stamina_treasureBeach:4", "gems:975"]
+                },
+                {
+                    "variant": "M1_M_SHD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:240",
+                        "draft_ascensionOrbsMythic:4",
+                        "draft_abilityTokensMythic:4",
+                        "itemAscensionResource_Mythic:4",
+                        "gold:500000"
+                    ]
+                },
+                {
+                    "variant": "M1_L_SHD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:240",
+                        "draft_ascensionOrbsLegendary:8",
+                        "draft_abilityTokensLegendary:4",
+                        "draft_abilityTokensEpic:8",
+                        "itemAscensionResource_Legendary:4",
+                        "itemAscensionResource_Epic:4",
+                        "gold:260000"
+                    ]
+                },
+                {
+                    "variant": "M1_E_SHD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:240",
+                        "draft_ascensionOrbsLegendary:8",
+                        "draft_abilityTokensLegendary:4",
+                        "draft_abilityTokensEpic:8",
+                        "itemAscensionResource_Legendary:4",
+                        "itemAscensionResource_Epic:4",
+                        "gold:260000"
+                    ]
+                },
+                {
+                    "variant": "M1_CUR_SHD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:240",
+                        "draft_ascensionOrbsRare:20",
+                        "draft_ascensionOrbsUncommon:20",
+                        "draft_abilityTokensRare:48",
+                        "draft_abilityTokensUncommon:48",
+                        "draft_abilityTokensCommon:48",
+                        "itemAscensionResource_Rare:12",
+                        "itemAscensionResource_Uncommon:12",
+                        "gold:80000"
+                    ]
+                },
+                {
+                    "variant": "S1_HD",
+                    "title": "Grotmas Treasures",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 1599,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:140", "stamina_treasureBeach:3", "gems:580"]
+                },
+                {
+                    "variant": "M1_M_HD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:180",
+                        "draft_ascensionOrbsMythic:3",
+                        "draft_abilityTokensMythic:3",
+                        "itemAscensionResource_Mythic:3",
+                        "gold:375000"
+                    ]
+                },
+                {
+                    "variant": "M1_L_HD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:180",
+                        "draft_ascensionOrbsLegendary:6",
+                        "draft_abilityTokensLegendary:3",
+                        "draft_abilityTokensEpic:6",
+                        "itemAscensionResource_Legendary:3",
+                        "itemAscensionResource_Epic:3",
+                        "gold:195000"
+                    ]
+                },
+                {
+                    "variant": "M1_E_HD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:180",
+                        "draft_ascensionOrbsLegendary:6",
+                        "draft_abilityTokensLegendary:3",
+                        "draft_abilityTokensEpic:6",
+                        "itemAscensionResource_Legendary:3",
+                        "itemAscensionResource_Epic:3",
+                        "gold:195000"
+                    ]
+                },
+                {
+                    "variant": "M1_CUR_HD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:180",
+                        "draft_ascensionOrbsRare:15",
+                        "draft_ascensionOrbsUncommon:15",
+                        "draft_abilityTokensRare:36",
+                        "draft_abilityTokensUncommon:36",
+                        "draft_abilityTokensCommon:36",
+                        "itemAscensionResource_Rare:9",
+                        "itemAscensionResource_Uncommon:9",
+                        "gold:60000"
+                    ]
+                },
+                {
+                    "variant": "S1_MD",
+                    "title": "Grotmas Treasures",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 799,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:70", "stamina_treasureBeach:2", "gems:200"]
+                },
+                {
+                    "variant": "M1_M_MD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "draft_ascensionOrbsMythic:2",
+                        "draft_abilityTokensMythic:2",
+                        "itemAscensionResource_Mythic:2",
+                        "gold:250000"
+                    ]
+                },
+                {
+                    "variant": "M1_L_MD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "draft_ascensionOrbsLegendary:4",
+                        "draft_abilityTokensLegendary:2",
+                        "draft_abilityTokensEpic:4",
+                        "itemAscensionResource_Legendary:2",
+                        "itemAscensionResource_Epic:2",
+                        "gold:130000"
+                    ]
+                },
+                {
+                    "variant": "M1_E_MD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "draft_ascensionOrbsLegendary:4",
+                        "draft_abilityTokensLegendary:2",
+                        "draft_abilityTokensEpic:4",
+                        "itemAscensionResource_Legendary:2",
+                        "itemAscensionResource_Epic:2",
+                        "gold:130000"
+                    ]
+                },
+                {
+                    "variant": "M1_CUR_MD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:120",
+                        "draft_ascensionOrbsRare:10",
+                        "draft_ascensionOrbsUncommon:10",
+                        "draft_abilityTokensRare:24",
+                        "draft_abilityTokensUncommon:24",
+                        "draft_abilityTokensCommon:24",
+                        "itemAscensionResource_Rare:6",
+                        "itemAscensionResource_Uncommon:6",
+                        "gold:40000"
+                    ]
+                },
+                {
+                    "variant": "S1_LD",
+                    "title": "Grotmas Treasures",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:35", "stamina_treasureBeach:1", "gems:100"]
+                },
+                {
+                    "variant": "M1_M_LD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:60",
+                        "draft_ascensionOrbsMythic:1",
+                        "draft_abilityTokensMythic:1",
+                        "itemAscensionResource_Mythic:1",
+                        "gold:125000"
+                    ]
+                },
+                {
+                    "variant": "M1_L_LD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:60",
+                        "draft_ascensionOrbsLegendary:2",
+                        "draft_abilityTokensLegendary:1",
+                        "draft_abilityTokensEpic:2",
+                        "itemAscensionResource_Legendary:1",
+                        "itemAscensionResource_Epic:1",
+                        "gold:65000"
+                    ]
+                },
+                {
+                    "variant": "M1_E_LD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:60",
+                        "draft_ascensionOrbsLegendary:2",
+                        "draft_abilityTokensLegendary:1",
+                        "draft_abilityTokensEpic:2",
+                        "itemAscensionResource_Legendary:1",
+                        "itemAscensionResource_Epic:1",
+                        "gold:65000"
+                    ]
+                },
+                {
+                    "variant": "M1_CUR_LD",
+                    "title": "Grotmas Ascensions",
+                    "banner": "Your choice!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:60",
+                        "draft_ascensionOrbsRare:5",
+                        "draft_ascensionOrbsUncommon:5",
+                        "draft_abilityTokensRare:12",
+                        "draft_abilityTokensUncommon:12",
+                        "draft_abilityTokensCommon:12",
+                        "itemAscensionResource_Rare:3",
+                        "itemAscensionResource_Uncommon:3",
+                        "gold:20000"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 6,
+            "offers": [
+                {
+                    "variant": "M1_SHD",
+                    "title": "Grotmas Gathering",
+                    "banner": "Blessed Requisitions!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:200", "specialSummoningToken:15"]
+                },
+                {
+                    "variant": "M1_under15_SHD",
+                    "title": "Grotmas Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:200", "summoningToken:20"]
+                },
+                {
+                    "variant": "L1_SHD",
+                    "title": "Grotmas Lists",
+                    "banner": "XP Tomes!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:480",
+                        "xpMythic:6",
+                        "xpLegendary:20",
+                        "xpEpic:20",
+                        "xpRare:10",
+                        "gold:25500"
+                    ]
+                },
+                {
+                    "variant": "M1_HD",
+                    "title": "Grotmas Gathering",
+                    "banner": "Blessed Requisitions!",
+                    "free": false,
+                    "priceCents": 2399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:120", "specialSummoningToken:9"]
+                },
+                {
+                    "variant": "M1_under15_HD",
+                    "title": "Grotmas Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 2399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:120", "summoningToken:12"]
+                },
+                {
+                    "variant": "L1_HD",
+                    "title": "Grotmas Lists",
+                    "banner": "XP Tomes!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:320",
+                        "xpMythic:2",
+                        "xpLegendary:14",
+                        "xpEpic:50",
+                        "xpRare:50",
+                        "gold:21000"
+                    ]
+                },
+                {
+                    "variant": "M1_MD",
+                    "title": "Grotmas Gathering",
+                    "banner": "Blessed Requisitions!",
+                    "free": false,
+                    "priceCents": 1599,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:80", "specialSummoningToken:6"]
+                },
+                {
+                    "variant": "M1_under15_MD",
+                    "title": "Grotmas Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 1599,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:80", "summoningToken:8"]
+                },
+                {
+                    "variant": "L1_MD",
+                    "title": "Grotmas Lists",
+                    "banner": "XP Tomes!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "xpLegendary:15",
+                        "xpEpic:25",
+                        "xpRare:65",
+                        "gold:14500"
+                    ]
+                },
+                {
+                    "variant": "M1_LD",
+                    "title": "Grotmas Gathering",
+                    "banner": "Blessed Requisitions!",
+                    "free": false,
+                    "priceCents": 799,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:40", "specialSummoningToken:3"]
+                },
+                {
+                    "variant": "M1_under15_LD",
+                    "title": "Grotmas Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 799,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:40", "summoningToken:4"]
+                },
+                {
+                    "variant": "L1_LD",
+                    "title": "Grotmas Lists",
+                    "banner": "XP Tomes!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:80",
+                        "xpLegendary:5",
+                        "xpEpic:15",
+                        "xpRare:25",
+                        "gold:6000"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 7,
+            "offers": [
+                {
+                    "variant": "S1_SHD",
+                    "title": "Merry and Bright",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:140",
+                        "ShardsAll:100",
+                        "stamina:240",
+                        "raidTicket:40"
+                    ]
+                },
+                {
+                    "variant": "XL1_M_SHD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 7999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:640",
+                        "stamina_waves:4",
+                        "xpMythic:4",
+                        "draft_ascensionOrbsMythic:4",
+                        "gold:8000"
+                    ]
+                },
+                {
+                    "variant": "XL1_L_SHD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 7999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:640",
+                        "stamina_waves:4",
+                        "xpLegendary:8",
+                        "draft_ascensionOrbsLegendary:12",
+                        "gold:4000"
+                    ]
+                },
+                {
+                    "variant": "XL1_E_SHD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 7999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:640",
+                        "stamina_waves:4",
+                        "xpLegendary:8",
+                        "draft_ascensionOrbsLegendary:12",
+                        "gold:4000"
+                    ]
+                },
+                {
+                    "variant": "XL1_CUR_SHD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 7999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:640",
+                        "stamina_waves:4",
+                        "xpEpic:16",
+                        "draft_ascensionOrbsEpic:20",
+                        "draft_ascensionOrbsRare:20",
+                        "draft_ascensionOrbsUncommon:20",
+                        "gold:2400"
+                    ]
+                },
+                {
+                    "variant": "S1_HD",
+                    "title": "Merry and Bright",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:105", "ShardsAll:75", "stamina:180", "raidTicket:30"]
+                },
+                {
+                    "variant": "XL1_M_HD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:480",
+                        "stamina_waves:3",
+                        "xpMythic:3",
+                        "draft_ascensionOrbsMythic:3",
+                        "gold:6000"
+                    ]
+                },
+                {
+                    "variant": "XL1_L_HD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:480",
+                        "stamina_waves:3",
+                        "xpLegendary:6",
+                        "draft_ascensionOrbsLegendary:9",
+                        "gold:3000"
+                    ]
+                },
+                {
+                    "variant": "XL1_E_HD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:480",
+                        "stamina_waves:3",
+                        "xpLegendary:6",
+                        "draft_ascensionOrbsLegendary:9",
+                        "gold:3000"
+                    ]
+                },
+                {
+                    "variant": "XL1_CUR_HD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:480",
+                        "stamina_waves:3",
+                        "xpEpic:12",
+                        "draft_ascensionOrbsEpic:15",
+                        "draft_ascensionOrbsRare:15",
+                        "draft_ascensionOrbsUncommon:15",
+                        "gold:1800"
+                    ]
+                },
+                {
+                    "variant": "S1_MD",
+                    "title": "Merry and Bright",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:70", "ShardsAll:50", "stamina:120", "raidTicket:20"]
+                },
+                {
+                    "variant": "XL1_M_MD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:320",
+                        "stamina_waves:2",
+                        "xpMythic:2",
+                        "draft_ascensionOrbsMythic:2",
+                        "gold:4000"
+                    ]
+                },
+                {
+                    "variant": "XL1_L_MD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:320",
+                        "stamina_waves:2",
+                        "xpLegendary:4",
+                        "draft_ascensionOrbsLegendary:6",
+                        "gold:2000"
+                    ]
+                },
+                {
+                    "variant": "XL1_E_MD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:320",
+                        "stamina_waves:2",
+                        "xpLegendary:4",
+                        "draft_ascensionOrbsLegendary:6",
+                        "gold:2000"
+                    ]
+                },
+                {
+                    "variant": "XL1_CUR_MD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:320",
+                        "stamina_waves:2",
+                        "xpEpic:8",
+                        "draft_ascensionOrbsEpic:10",
+                        "draft_ascensionOrbsRare:10",
+                        "draft_ascensionOrbsUncommon:10",
+                        "gold:1200"
+                    ]
+                },
+                {
+                    "variant": "S1_LD",
+                    "title": "Merry and Bright",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:35", "ShardsAll:25", "stamina:60", "raidTicket:10"]
+                },
+                {
+                    "variant": "XL1_M_LD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:160",
+                        "stamina_waves:1",
+                        "xpMythic:1",
+                        "draft_ascensionOrbsMythic:1",
+                        "gold:2000"
+                    ]
+                },
+                {
+                    "variant": "XL1_L_LD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:160",
+                        "stamina_waves:1",
+                        "xpLegendary:2",
+                        "draft_ascensionOrbsLegendary:3",
+                        "gold:1000"
+                    ]
+                },
+                {
+                    "variant": "XL1_E_LD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:160",
+                        "stamina_waves:1",
+                        "xpLegendary:2",
+                        "draft_ascensionOrbsLegendary:3",
+                        "gold:1000"
+                    ]
+                },
+                {
+                    "variant": "XL1_CUR_LD",
+                    "title": "Grotmas Goodies",
+                    "banner": "Battle Tokens!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:160",
+                        "stamina_waves:1",
+                        "xpEpic:4",
+                        "draft_ascensionOrbsEpic:5",
+                        "draft_ascensionOrbsRare:5",
+                        "draft_ascensionOrbsUncommon:5",
+                        "gold:600"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 8,
+            "offers": [
+                {
+                    "variant": "free",
+                    "title": "Happy New Year!",
+                    "banner": "Free gift!",
+                    "free": true,
+                    "priceCents": 0,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:10", "gems:100", "stamina:60", "raidTicket:10"]
+                },
+                {
+                    "variant": "M1_SHD",
+                    "title": "New Year's Krumpin'!",
+                    "banner": "WAAAAGH!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:150",
+                        "ShardsOrks:150",
+                        "stamina:108",
+                        "raidTicket:18"
+                    ]
+                },
+                {
+                    "variant": "M1_HD",
+                    "title": "New Year's Krumpin'!",
+                    "banner": "WAAAAGH!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:100",
+                        "ShardsOrks:100",
+                        "stamina:72",
+                        "raidTicket:12"
+                    ]
+                },
+                {
+                    "variant": "M1_MD",
+                    "title": "New Year's Krumpin'!",
+                    "banner": "WAAAAGH!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:75", "ShardsOrks:75", "stamina:54", "raidTicket:9"]
+                },
+                {
+                    "variant": "M1_LD",
+                    "title": "New Year's Krumpin'!",
+                    "banner": "WAAAAGH!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:50", "ShardsOrks:50", "stamina:36", "raidTicket:6"]
+                }
+            ]
+        },
+        {
+            "day": 9,
+            "offers": [
+                {
+                    "variant": "M1_SHD",
+                    "title": "Glad Tidings",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 3499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:350", "gems:700", "stamina:420", "raidTicket:70"]
+                },
+                {
+                    "variant": "L1_M_SHD",
+                    "title": "Grotmas Ornaments",
+                    "banner": "Orbs Aplenty!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:270",
+                        "draft_ascensionOrbsMythic:18",
+                        "draft_ascensionOrbsLegendary:12"
+                    ]
+                },
+                {
+                    "variant": "M1_HD",
+                    "title": "Glad Tidings",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:250", "gems:500", "stamina:300", "raidTicket:50"]
+                },
+                {
+                    "variant": "L1_M_HD",
+                    "title": "Grotmas Ornaments",
+                    "banner": "Orbs Aplenty!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:180",
+                        "draft_ascensionOrbsMythic:12",
+                        "draft_ascensionOrbsLegendary:8"
+                    ]
+                },
+                {
+                    "variant": "M1_MD",
+                    "title": "Glad Tidings",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:150", "gems:300", "stamina:180", "raidTicket:30"]
+                },
+                {
+                    "variant": "L1_M_MD",
+                    "title": "Grotmas Ornaments",
+                    "banner": "Orbs Aplenty!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:135",
+                        "draft_ascensionOrbsMythic:9",
+                        "draft_ascensionOrbsLegendary:6"
+                    ]
+                },
+                {
+                    "variant": "M1_LD",
+                    "title": "Glad Tidings",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:50", "gems:100", "stamina:60", "raidTicket:10"]
+                },
+                {
+                    "variant": "L1_M_LD",
+                    "title": "Grotmas Ornaments",
+                    "banner": "Orbs Aplenty!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:90",
+                        "draft_ascensionOrbsMythic:6",
+                        "draft_ascensionOrbsLegendary:4"
+                    ]
+                },
+                {
+                    "variant": "L1_CUREL_LD",
+                    "title": "Grotmas Ornaments",
+                    "banner": "Orbs Aplenty!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:90",
+                        "draft_ascensionOrbsLegendary:10",
+                        "draft_ascensionOrbsEpic:10",
+                        "draft_ascensionOrbsRare:10",
+                        "draft_ascensionOrbsUncommon:10"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 10,
+            "offers": [
+                {
+                    "variant": "XS4_M_SHD",
+                    "title": "Happy Holidays",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:75", "stamina:300", "raidTicket:50", "mythicDust:25"]
+                },
+                {
+                    "variant": "XS4_CUREL_SHD",
+                    "title": "Happy Holidays",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:75", "stamina:300", "raidTicket:50", "dust:250"]
+                },
+                {
+                    "variant": "L1_M_SHD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:360",
+                        "draft_abilityTokensMythic:4",
+                        "draft_abilityTokensLegendary:8",
+                        "gold:1200000"
+                    ]
+                },
+                {
+                    "variant": "L1_L_SHD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:360",
+                        "draft_abilityTokensLegendary:16",
+                        "draft_abilityTokensEpic:32",
+                        "gold:880000"
+                    ]
+                },
+                {
+                    "variant": "L1_CURE_SHD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:360",
+                        "draft_abilityTokensEpic:40",
+                        "draft_abilityTokensRare:48",
+                        "draft_abilityTokensUncommon:64",
+                        "draft_abilityTokensCommon:64",
+                        "gold:200000"
+                    ]
+                },
+                {
+                    "variant": "XS4_M_HD",
+                    "title": "Happy Holidays",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 799,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:60", "stamina:240", "raidTicket:40", "mythicDust:20"]
+                },
+                {
+                    "variant": "XS4_CUREL_HD",
+                    "title": "Happy Holidays",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 799,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:60", "stamina:240", "raidTicket:40", "dust:200"]
+                },
+                {
+                    "variant": "L1_M_HD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 4499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:270",
+                        "draft_abilityTokensMythic:3",
+                        "draft_abilityTokensLegendary:6",
+                        "gold:900000"
+                    ]
+                },
+                {
+                    "variant": "L1_L_HD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 4499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:270",
+                        "draft_abilityTokensLegendary:12",
+                        "draft_abilityTokensEpic:24",
+                        "gold:660000"
+                    ]
+                },
+                {
+                    "variant": "L1_CURE_HD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 4499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:270",
+                        "draft_abilityTokensEpic:30",
+                        "draft_abilityTokensRare:36",
+                        "draft_abilityTokensUncommon:48",
+                        "draft_abilityTokensCommon:48",
+                        "gold:150000"
+                    ]
+                },
+                {
+                    "variant": "XS4_M_MD",
+                    "title": "Happy Holidays",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 599,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:45", "stamina:180", "raidTicket:30", "mythicDust:15"]
+                },
+                {
+                    "variant": "XS4_CUREL_MD",
+                    "title": "Happy Holidays",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 599,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:45", "stamina:180", "raidTicket:30", "dust:150"]
+                },
+                {
+                    "variant": "L1_M_MD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:180",
+                        "draft_abilityTokensMythic:2",
+                        "draft_abilityTokensLegendary:4",
+                        "gold:600000"
+                    ]
+                },
+                {
+                    "variant": "L1_L_MD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:180",
+                        "draft_abilityTokensLegendary:8",
+                        "draft_abilityTokensEpic:16",
+                        "gold:440000"
+                    ]
+                },
+                {
+                    "variant": "L1_CURE_MD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:180",
+                        "draft_abilityTokensEpic:20",
+                        "draft_abilityTokensRare:24",
+                        "draft_abilityTokensUncommon:32",
+                        "draft_abilityTokensCommon:32",
+                        "gold:100000"
+                    ]
+                },
+                {
+                    "variant": "XS4_M_LD",
+                    "title": "Happy Holidays",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:30", "stamina:120", "raidTicket:20", "mythicDust:10"]
+                },
+                {
+                    "variant": "XS4_CUREL_LD",
+                    "title": "Happy Holidays",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:30", "stamina:120", "raidTicket:20", "dust:100"]
+                },
+                {
+                    "variant": "L1_M_LD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:90",
+                        "draft_abilityTokensMythic:1",
+                        "draft_abilityTokensLegendary:2",
+                        "gold:300000"
+                    ]
+                },
+                {
+                    "variant": "L1_L_LD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:90",
+                        "draft_abilityTokensLegendary:4",
+                        "draft_abilityTokensEpic:8",
+                        "gold:220000"
+                    ]
+                },
+                {
+                    "variant": "L1_CURE_LD",
+                    "title": "Brilliant Badges",
+                    "banner": "Ability Badges!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:90",
+                        "draft_abilityTokensEpic:10",
+                        "draft_abilityTokensRare:12",
+                        "draft_abilityTokensUncommon:16",
+                        "draft_abilityTokensCommon:16",
+                        "gold:50000"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 11,
+            "offers": [
+                {
+                    "variant": "M1_SHD",
+                    "title": "Holiday Sparkle",
+                    "banner": "More Blackstone!",
+                    "free": false,
+                    "priceCents": 3499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:250", "gold:350000", "gems:1750", "raidTicket:350"]
+                },
+                {
+                    "variant": "L1_M_SHD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:400",
+                        "I_Crit_M007:1",
+                        "I_Booster_Crit_M004:1",
+                        "I_Block_M003:1",
+                        "I_Booster_Block_M002:1",
+                        "stamina_waves:4",
+                        "mythicDust:200"
+                    ]
+                },
+                {
+                    "variant": "L1_L_SHD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:400",
+                        "I_Crit_L007:2",
+                        "I_Booster_Crit_L004:2",
+                        "I_Block_L003:2",
+                        "I_Booster_Block_L002:2",
+                        "stamina_waves:4",
+                        "dust:3200"
+                    ]
+                },
+                {
+                    "variant": "L1_E_SHD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:400",
+                        "I_Crit_E007:1",
+                        "I_Crit_R007:1",
+                        "I_Booster_Crit_E004:1",
+                        "I_Booster_Crit_R004:1",
+                        "I_Block_E003:1",
+                        "I_Block_R003:1",
+                        "I_Booster_Block_E002:1",
+                        "I_Booster_Block_R002:1",
+                        "stamina_waves:4",
+                        "dust:400"
+                    ]
+                },
+                {
+                    "variant": "L1_R_SHD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:400",
+                        "I_Crit_E007:1",
+                        "I_Crit_R007:1",
+                        "I_Booster_Crit_E004:1",
+                        "I_Booster_Crit_R004:1",
+                        "I_Block_E003:1",
+                        "I_Block_R003:1",
+                        "I_Booster_Block_E002:1",
+                        "I_Booster_Block_R002:1",
+                        "stamina_waves:4",
+                        "dust:400"
+                    ]
+                },
+                {
+                    "variant": "M1_HD",
+                    "title": "Holiday Sparkle",
+                    "banner": "More Blackstone!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:143", "gold:203000", "gems:1000", "raidTicket:200"]
+                },
+                {
+                    "variant": "L1_M_HD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 4499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:300",
+                        "I_Crit_M007:1",
+                        "I_Booster_Crit_M004:1",
+                        "I_Block_M003:1",
+                        "stamina_waves:3",
+                        "mythicDust:150"
+                    ]
+                },
+                {
+                    "variant": "L1_L_HD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 4499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:300",
+                        "I_Crit_L007:2",
+                        "I_Booster_Crit_L004:2",
+                        "I_Block_L003:2",
+                        "stamina_waves:3",
+                        "dust:2400"
+                    ]
+                },
+                {
+                    "variant": "L1_E_HD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:300",
+                        "I_Crit_E007:1",
+                        "I_Crit_R007:1",
+                        "I_Booster_Crit_E004:1",
+                        "I_Booster_Crit_R004:1",
+                        "I_Block_E003:1",
+                        "I_Block_R003:1",
+                        "stamina_waves:3",
+                        "dust:300"
+                    ]
+                },
+                {
+                    "variant": "L1_R_HD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:300",
+                        "I_Crit_E007:1",
+                        "I_Crit_R007:1",
+                        "I_Booster_Crit_E004:1",
+                        "I_Booster_Crit_R004:1",
+                        "I_Block_E003:1",
+                        "I_Block_R003:1",
+                        "stamina_waves:3",
+                        "dust:300"
+                    ]
+                },
+                {
+                    "variant": "M1_MD",
+                    "title": "Holiday Sparkle",
+                    "banner": "More Blackstone!",
+                    "free": false,
+                    "priceCents": 1399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:100", "gold:140000", "gems:700", "raidTicket:140"]
+                },
+                {
+                    "variant": "L1_M_MD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "I_Crit_M007:1",
+                        "I_Booster_Crit_M004:1",
+                        "stamina_waves:2",
+                        "mythicDust:100"
+                    ]
+                },
+                {
+                    "variant": "L1_L_MD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "I_Crit_L007:2",
+                        "I_Booster_Crit_L004:2",
+                        "stamina_waves:2",
+                        "dust:1600"
+                    ]
+                },
+                {
+                    "variant": "L1_E_MD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "I_Crit_E007:1",
+                        "I_Crit_R007:1",
+                        "I_Booster_Crit_E004:1",
+                        "I_Booster_Crit_R004:1",
+                        "stamina_waves:2",
+                        "dust:200"
+                    ]
+                },
+                {
+                    "variant": "L1_R_MD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "I_Crit_E007:1",
+                        "I_Crit_R007:1",
+                        "I_Booster_Crit_E004:1",
+                        "I_Booster_Crit_R004:1",
+                        "stamina_waves:2",
+                        "dust:200"
+                    ]
+                },
+                {
+                    "variant": "M1_LD",
+                    "title": "Holiday Sparkle",
+                    "banner": "More Blackstone!",
+                    "free": false,
+                    "priceCents": 699,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:50", "gold:70000", "gems:350", "raidTicket:70"]
+                },
+                {
+                    "variant": "L1_M_LD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:100",
+                        "I_Crit_M007:1",
+                        "stamina_waves:1",
+                        "mythicDust:50"
+                    ]
+                },
+                {
+                    "variant": "L1_L_LD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:100", "I_Crit_L007:2", "stamina_waves:1", "dust:800"]
+                },
+                {
+                    "variant": "L1_E_LD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:100",
+                        "I_Crit_E007:1",
+                        "I_Crit_R007:1",
+                        "stamina_waves:1",
+                        "dust:100"
+                    ]
+                },
+                {
+                    "variant": "L1_R_LD",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:100",
+                        "I_Crit_E007:1",
+                        "I_Crit_R007:1",
+                        "stamina_waves:1",
+                        "dust:100"
+                    ]
+                },
+                {
+                    "variant": "L1_CU_fallback",
+                    "title": "Dakka the Halls",
+                    "banner": "Salvaged Goods!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:100",
+                        "I_Crit_U007:1",
+                        "I_Crit_C007:1",
+                        "I_Booster_Crit_U004:1",
+                        "I_Booster_Crit_C004:1",
+                        "I_Block_U003:1",
+                        "I_Block_C003:1",
+                        "I_Booster_Block_U002:1",
+                        "I_Booster_Block_C002:1",
+                        "stamina_waves:1",
+                        "dust:200"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 12,
+            "offers": [
+                {
+                    "variant": "free",
+                    "title": "Grotmas Gifts!",
+                    "banner": "Free gift!",
+                    "free": true,
+                    "priceCents": 0,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:10", "summoningToken:1"]
+                },
+                {
+                    "variant": "M1_SHD",
+                    "title": "Jolly Good Time",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "summoningToken:12",
+                        "stamina:1200",
+                        "raidTicket:200"
+                    ]
+                },
+                {
+                    "variant": "M1_under40_SHD",
+                    "title": "Jolly Good Time",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:200",
+                        "summoningToken:20",
+                        "stamina:240",
+                        "raidTicket:40"
+                    ]
+                },
+                {
+                    "variant": "M1_HD",
+                    "title": "Jolly Good Time",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:150",
+                        "summoningToken:9",
+                        "stamina:900",
+                        "raidTicket:150"
+                    ]
+                },
+                {
+                    "variant": "M1_under40_HD",
+                    "title": "Jolly Good Time",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:150",
+                        "summoningToken:15",
+                        "stamina:180",
+                        "raidTicket:30"
+                    ]
+                },
+                {
+                    "variant": "M1_MD",
+                    "title": "Jolly Good Time",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:100",
+                        "summoningToken:6",
+                        "stamina:600",
+                        "raidTicket:100"
+                    ]
+                },
+                {
+                    "variant": "M1_under40_MD",
+                    "title": "Jolly Good Time",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:100",
+                        "summoningToken:10",
+                        "stamina:120",
+                        "raidTicket:20"
+                    ]
+                },
+                {
+                    "variant": "M1_LD",
+                    "title": "Jolly Good Time",
+                    "banner": "Energy Boost!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:50",
+                        "summoningToken:3",
+                        "stamina:300",
+                        "raidTicket:50"
+                    ]
+                },
+                {
+                    "variant": "M1_under40_LD",
+                    "title": "Jolly Good Time",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:50",
+                        "summoningToken:5",
+                        "stamina:60",
+                        "raidTicket:10"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": 13,
+            "offers": [
+                {
+                    "variant": "XS4_SHD",
+                    "title": "Shimmer and Shards",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 1399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:105", "ShardsIfUnlocked:70", "gems:350"]
+                },
+                {
+                    "variant": "XL1_SHD",
+                    "title": "Holiday Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 9999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:720", "summoningToken:40"]
+                },
+                {
+                    "variant": "XS4_HD",
+                    "title": "Shimmer and Shards",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 799,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:60", "ShardsIfUnlocked:40", "gems:200"]
+                },
+                {
+                    "variant": "XL1_HD",
+                    "title": "Holiday Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 7999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:576", "summoningToken:32"]
+                },
+                {
+                    "variant": "XS4_MD",
+                    "title": "Shimmer and Shards",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 399,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:30", "ShardsIfUnlocked:20", "gems:100"]
+                },
+                {
+                    "variant": "XL1_MD",
+                    "title": "Holiday Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 4999,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:360", "summoningToken:20"]
+                },
+                {
+                    "variant": "XS4_LD",
+                    "title": "Shimmer and Shards",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 199,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:15", "ShardsIfUnlocked:10", "gems:50"]
+                },
+                {
+                    "variant": "XL1_LD",
+                    "title": "Holiday Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": ["seasonalEventCurrencyHolidays2026:180", "summoningToken:10"]
+                }
+            ]
+        },
+        {
+            "day": 14,
+            "offers": [
+                {
+                    "variant": "M1_SHD",
+                    "title": "Allies and Energy",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 3999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:250",
+                        "ShardsIfUnlocked:100",
+                        "ShardsIfUnlocked:100",
+                        "stamina:600",
+                        "raidTicket:100"
+                    ]
+                },
+                {
+                    "variant": "L1_M_SHD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:380",
+                        "draft_ascensionOrbsMythic:4",
+                        "draft_ascensionOrbsLegendary:4",
+                        "xpMythic:4",
+                        "xpLegendary:12",
+                        "mythicDust:200",
+                        "gold:14000"
+                    ]
+                },
+                {
+                    "variant": "L1_L_SHD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:380",
+                        "draft_ascensionOrbsLegendary:8",
+                        "draft_ascensionOrbsEpic:12",
+                        "xpMythic:4",
+                        "xpLegendary:12",
+                        "dust:2000",
+                        "gold:14000"
+                    ]
+                },
+                {
+                    "variant": "L1_CURE_SHD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 5999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:380",
+                        "draft_ascensionOrbsEpic:20",
+                        "draft_ascensionOrbsRare:20",
+                        "draft_ascensionOrbsUncommon:20",
+                        "xpLegendary:24",
+                        "xpEpic:32",
+                        "dust:2000",
+                        "gold:16800"
+                    ]
+                },
+                {
+                    "variant": "M1_HD",
+                    "title": "Allies and Energy",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 2399,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:150",
+                        "ShardsIfUnlocked:60",
+                        "ShardsIfUnlocked:60",
+                        "stamina:360",
+                        "raidTicket:60"
+                    ]
+                },
+                {
+                    "variant": "L1_M_HD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 4499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:285",
+                        "draft_ascensionOrbsMythic:3",
+                        "draft_ascensionOrbsLegendary:3",
+                        "xpMythic:3",
+                        "xpLegendary:9",
+                        "mythicDust:150",
+                        "gold:10500"
+                    ]
+                },
+                {
+                    "variant": "L1_L_HD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 4499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:285",
+                        "draft_ascensionOrbsLegendary:6",
+                        "draft_ascensionOrbsEpic:9",
+                        "xpMythic:3",
+                        "xpLegendary:9",
+                        "dust:1500",
+                        "gold:10500"
+                    ]
+                },
+                {
+                    "variant": "L1_CURE_HD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 4499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:285",
+                        "draft_ascensionOrbsEpic:15",
+                        "draft_ascensionOrbsRare:15",
+                        "draft_ascensionOrbsUncommon:15",
+                        "xpLegendary:18",
+                        "xpEpic:24",
+                        "dust:1500",
+                        "gold:12600"
+                    ]
+                },
+                {
+                    "variant": "M1_MD",
+                    "title": "Allies and Energy",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 1599,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:100",
+                        "ShardsIfUnlocked:40",
+                        "ShardsIfUnlocked:40",
+                        "stamina:240",
+                        "raidTicket:40"
+                    ]
+                },
+                {
+                    "variant": "L1_M_MD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:190",
+                        "draft_ascensionOrbsMythic:2",
+                        "draft_ascensionOrbsLegendary:2",
+                        "xpMythic:2",
+                        "xpLegendary:6",
+                        "mythicDust:100",
+                        "gold:7000"
+                    ]
+                },
+                {
+                    "variant": "L1_L_MD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:190",
+                        "draft_ascensionOrbsLegendary:4",
+                        "draft_ascensionOrbsEpic:6",
+                        "xpMythic:2",
+                        "xpLegendary:6",
+                        "dust:1000",
+                        "gold:7000"
+                    ]
+                },
+                {
+                    "variant": "L1_CURE_MD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 2999,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:190",
+                        "draft_ascensionOrbsEpic:10",
+                        "draft_ascensionOrbsRare:10",
+                        "draft_ascensionOrbsUncommon:10",
+                        "xpLegendary:12",
+                        "xpEpic:16",
+                        "dust:1000",
+                        "gold:8400"
+                    ]
+                },
+                {
+                    "variant": "M1_LD",
+                    "title": "Allies and Energy",
+                    "banner": "Character Shards!",
+                    "free": false,
+                    "priceCents": 799,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:50",
+                        "ShardsIfUnlocked:20",
+                        "ShardsIfUnlocked:20",
+                        "stamina:120",
+                        "raidTicket:20"
+                    ]
+                },
+                {
+                    "variant": "L1_M_LD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:95",
+                        "draft_ascensionOrbsMythic:1",
+                        "draft_ascensionOrbsLegendary:1",
+                        "xpMythic:1",
+                        "xpLegendary:3",
+                        "mythicDust:50",
+                        "gold:3500"
+                    ]
+                },
+                {
+                    "variant": "L1_L_LD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:95",
+                        "draft_ascensionOrbsLegendary:2",
+                        "draft_ascensionOrbsEpic:3",
+                        "xpMythic:1",
+                        "xpLegendary:3",
+                        "dust:500",
+                        "gold:3500"
+                    ]
+                },
+                {
+                    "variant": "L1_CURE_LD",
+                    "title": "Holiday Ascendant",
+                    "banner": "Orbs and more!",
+                    "free": false,
+                    "priceCents": 1499,
+                    "rewards": [
+                        "seasonalEventCurrencyHolidays2026:95",
+                        "draft_ascensionOrbsEpic:5",
+                        "draft_ascensionOrbsRare:5",
+                        "draft_ascensionOrbsUncommon:5",
+                        "xpLegendary:6",
+                        "xpEpic:8",
+                        "dust:500",
+                        "gold:4200"
+                    ]
+                }
+            ]
+        }
+    ]
+}

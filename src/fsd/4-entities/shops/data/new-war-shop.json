@@ -289,7 +289,9 @@
             {
                 "slot": 4,
                 "weight": 1,
-                "conditions": {},
+                "conditions": {
+                    "lockId": "lock_daily_deals_crusadeSeason2start"
+                },
                 "cronSchedule": "0 0 0 ? * SUN *",
                 "reward": "shards_bloodMephiston:5",
                 "maxPurchases": "2",
@@ -301,11 +303,9 @@
             {
                 "slot": 4,
                 "weight": 1,
-                "conditions": {
-                    "lockId": "lock_daily_deals_character_rotation_current"
-                },
+                "conditions": {},
                 "cronSchedule": "0 0 0 ? * SUN *",
-                "reward": "shards_genesPatriarch:5",
+                "reward": "shards_bloodDante:5",
                 "maxPurchases": "2",
                 "cost": {
                     "type": "guildWarCurrency",
@@ -348,9 +348,24 @@
             {
                 "slot": 4,
                 "weight": 1,
-                "conditions": {},
+                "conditions": {
+                    "lockId": "lock_daily_deals_crusadeSeason2start"
+                },
                 "cronSchedule": "0 0 0 ? * THU *",
                 "reward": "shards_bloodMephiston:20",
+                "cost": {
+                    "type": "guildWarCurrency",
+                    "amount": 3600
+                }
+            },
+            {
+                "slot": 4,
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_daily_deals_character_rotation_current"
+                },
+                "cronSchedule": "0 0 0 ? * THU *",
+                "reward": "shards_bloodDante:20",
                 "cost": {
                     "type": "guildWarCurrency",
                     "amount": 3600
@@ -387,7 +402,7 @@
                     "lockId": "lock_daily_deals_character_rotation_last"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_genesPatriarch:20",
+                "reward": "shards_bloodDante:20",
                 "cost": {
                     "type": "guildWarCurrency",
                     "amount": 3600
@@ -400,7 +415,7 @@
                     "lockId": "lock_daily_deals_character_rotation_current"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_bloodDante:20",
+                "reward": "shards_custoTrajann:20",
                 "cost": {
                     "type": "guildWarCurrency",
                     "amount": 3600
@@ -413,7 +428,7 @@
                     "lockId": "lock_daily_deals_crusadeSeason2start"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_bloodDante:20",
+                "reward": "shards_custoTrajann:20",
                 "cost": {
                     "type": "guildWarCurrency",
                     "amount": 3600
@@ -428,7 +443,7 @@
                     "lockId": "lock_daily_deals_character_rotation_last"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_bloodDante:20",
+                "reward": "shards_custoTrajann:20",
                 "cost": {
                     "type": "guildWarCurrency",
                     "amount": 3600
@@ -441,7 +456,7 @@
                     "lockId": "lock_daily_deals_character_rotation_current"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_custoTrajann:20",
+                "reward": "shards_emperLucius:20",
                 "cost": {
                     "type": "guildWarCurrency",
                     "amount": 3600

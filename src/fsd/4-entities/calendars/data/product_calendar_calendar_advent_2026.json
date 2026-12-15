@@ -1279,6 +1279,14 @@
                     "free": false,
                     "priceCents": 299,
                     "rewards": ["gems:150", "raidTicket:10", "xpLegendary:5", "gold:2500"]
+                },
+                {
+                    "variant": "under15_free",
+                    "title": "'Tis The Season",
+                    "banner": "A Holiday Treat!",
+                    "free": true,
+                    "priceCents": 0,
+                    "rewards": ["summoningToken:1"]
                 }
             ]
         },
@@ -2006,6 +2014,14 @@
                     "rewards": ["specialSummoningToken:10", "summoningToken:10"]
                 },
                 {
+                    "variant": "M1_under15_SHD",
+                    "title": "Yuletide Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 2499,
+                    "rewards": ["summoningToken:20"]
+                },
+                {
                     "variant": "S1_HD",
                     "title": "Mirth and Mischief",
                     "banner": "More Blackstone!",
@@ -2020,6 +2036,14 @@
                     "free": false,
                     "priceCents": 2399,
                     "rewards": ["specialSummoningToken:8", "summoningToken:8"]
+                },
+                {
+                    "variant": "M1_under15_HD",
+                    "title": "Yuletide Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 1999,
+                    "rewards": ["summoningToken:16"]
                 },
                 {
                     "variant": "S1_MD",
@@ -2038,6 +2062,14 @@
                     "rewards": ["specialSummoningToken:3", "summoningToken:3"]
                 },
                 {
+                    "variant": "M1_under15_MD",
+                    "title": "Yuletide Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 999,
+                    "rewards": ["summoningToken:8"]
+                },
+                {
                     "variant": "S1_LD",
                     "title": "Mirth and Mischief",
                     "banner": "More Blackstone!",
@@ -2052,6 +2084,14 @@
                     "free": false,
                     "priceCents": 599,
                     "rewards": ["specialSummoningToken:2", "summoningToken:2"]
+                },
+                {
+                    "variant": "M1_under15_LD",
+                    "title": "Yuletide Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 499,
+                    "rewards": ["summoningToken:4"]
                 }
             ]
         },
@@ -2304,7 +2344,7 @@
                 {
                     "variant": "M1_M_SHD",
                     "title": "Jolly Upgrades",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 2499,
                     "rewards": [
@@ -2319,7 +2359,7 @@
                 {
                     "variant": "M1_CUREL_SHD",
                     "title": "Jolly Upgrades",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 2499,
                     "rewards": [
@@ -2372,7 +2412,7 @@
                 {
                     "variant": "M1_M_HD",
                     "title": "Jolly Upgrades",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 1499,
                     "rewards": ["upgradesMythic:6", "upgradesMythic:6", "upgradesLegendary:6", "upgradesLegendary:6"]
@@ -2380,7 +2420,7 @@
                 {
                     "variant": "M1_CUREL_HD",
                     "title": "Jolly Upgrades",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 1499,
                     "rewards": [
@@ -2428,7 +2468,7 @@
                 {
                     "variant": "M1_M_MD",
                     "title": "Jolly Upgrades",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 999,
                     "rewards": ["upgradesMythic:4", "upgradesMythic:4", "upgradesLegendary:4", "upgradesLegendary:4"]
@@ -2436,7 +2476,7 @@
                 {
                     "variant": "M1_CUREL_MD",
                     "title": "Jolly Upgrades",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 999,
                     "rewards": [
@@ -2467,7 +2507,7 @@
                 {
                     "variant": "M1_M_LD",
                     "title": "Jolly Upgrades",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 499,
                     "rewards": ["upgradesMythic:2", "upgradesMythic:2", "upgradesLegendary:2", "upgradesLegendary:2"]
@@ -2475,7 +2515,7 @@
                 {
                     "variant": "M1_CUREL_LD",
                     "title": "Jolly Upgrades",
-                    "banner": "Upgrades!",
+                    "banner": "Potent Upgrades!",
                     "free": false,
                     "priceCents": 499,
                     "rewards": [
@@ -2588,12 +2628,28 @@
                     "rewards": ["specialSummoningToken:20"]
                 },
                 {
+                    "variant": "M1_under15_SHD",
+                    "title": "Blessed Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 2399,
+                    "rewards": ["gems:3000", "stamina:720", "raidTicket:120"]
+                },
+                {
                     "variant": "M1_HD",
                     "title": "Blessed Gathering",
                     "banner": "Blessed Requisitions!",
                     "free": false,
                     "priceCents": 3499,
                     "rewards": ["specialSummoningToken:20"]
+                },
+                {
+                    "variant": "M1_under15_HD",
+                    "title": "Blessed Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 1599,
+                    "rewards": ["gems:2000", "stamina:480", "raidTicket:80"]
                 },
                 {
                     "variant": "M1_MD",
@@ -2604,12 +2660,28 @@
                     "rewards": ["specialSummoningToken:8"]
                 },
                 {
+                    "variant": "M1_under15_MD",
+                    "title": "Blessed Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 799,
+                    "rewards": ["gems:1000", "stamina:240", "raidTicket:40"]
+                },
+                {
                     "variant": "M1_LD",
                     "title": "Blessed Gathering",
                     "banner": "Blessed Requisitions!",
                     "free": false,
                     "priceCents": 699,
                     "rewards": ["specialSummoningToken:4"]
+                },
+                {
+                    "variant": "M1_under15_LD",
+                    "title": "Blessed Gathering",
+                    "banner": "Requisition Orders!",
+                    "free": false,
+                    "priceCents": 399,
+                    "rewards": ["gems:500", "stamina:120", "raidTicket:20"]
                 }
             ]
         },

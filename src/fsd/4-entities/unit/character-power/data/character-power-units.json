@@ -3172,11 +3172,9 @@
             "itemSlotsRelic": [0],
             "eligibilityRequirements": {
                 "canDropIfHeroUnlocked": true,
-                "canDropIfHeroNotUnlocked": true,
-                "timestampIfHeroUnlocked": 1793577600000,
-                "timestampIfHeroNotUnlocked": 1795564800000
+                "canDropIfHeroNotUnlocked": true
             },
-            "releaseStatus": "1792022400000",
+            "releaseStatus": "released",
             "unlockQuestIds": ["hero_orksWeirdboy_01"],
             "upgrades": [
                 ["upgHpC015", "upgHpC008", "upgDmgC009", "upgDmgC014", "upgArmC004", "upgArmC012"],
@@ -3656,6 +3654,83 @@
                 [237, 237, 40, 34, 59, 51],
                 [256, 219, 40, 35, 59, 51],
                 [211, 263, 33, 42, 49, 61]
+            ]
+        },
+        "templGrimaldus": {
+            "name": "Grimaldus",
+            "FactionId": "BlackTemplars",
+            "GrandAllianceId": "Imperial",
+            "BaseRarity": "Legendary",
+            "powerMultiplier": 91,
+            "Movement": 3,
+            "weapons": [
+                {
+                    "hits": 4,
+                    "DamageProfile": "Power"
+                }
+            ],
+            "stats": {
+                "Health": 100,
+                "Damage": 20,
+                "FixedArmor": 21,
+                "ProgressionIndex": 12
+            },
+            "traits": ["Hero", "FinalJustice", "Parry", "Terrifying"],
+            "activeAbilities": ["PsalmOfRemorselessPersecution"],
+            "passiveAbilities": ["LitaniesOfTheDevout"],
+            "itemSlots": ["I_Crit", "I_Block", "I_Booster_Crit"],
+            "itemSlotsRelic": [2],
+            "eligibilityRequirements": {
+                "canDropIfHeroUnlocked": true,
+                "canDropIfHeroNotUnlocked": true,
+                "timestampIfHeroUnlocked": 1810425600000,
+                "timestampIfHeroNotUnlocked": 1810425600000
+            },
+            "releaseStatus": "1798329600000",
+            "unlockQuestIds": ["hero_templGrimaldus_01"],
+            "upgrades": [
+                ["upgHpC015", "upgHpC004", "upgDmgC012", "upgDmgC011", "upgArmC002", "upgArmC006"],
+                ["upgHpC003", "upgHpC002", "upgDmgU009", "upgDmgU015C", "upgArmC006", "upgArmC001"],
+                ["upgHpU002", "upgHpU004C", "upgDmgC013", "upgDmgC010", "upgArmU005", "upgArmU013"],
+                ["upgHpU018C", "upgHpU016", "upgDmgU009", "upgDmgU010", "upgArmU013", "upgArmU010C"],
+                ["upgHpU002", "upgHpR016C", "upgDmgU018C", "upgDmgU011", "upgArmR010", "upgArmU001"],
+                ["upgHpR020C", "upgHpU006", "upgDmgR021", "upgDmgR010C", "upgArmU010C", "upgArmR015"],
+                ["upgHpR021", "upgHpR005", "upgDmgR13C", "upgDmgR002", "upgArmR003C", "upgArmR013C"],
+                ["upgHpE021C", "upgHpR004C", "upgDmgR003", "upgDmgE006C", "upgArmR021", "upgArmR001C"],
+                ["upgHpR002", "upgHpE001C", "upgDmgE021C", "upgDmgR015C", "upgArmE021C", "upgArmE013"],
+                ["upgHpE021C", "upgHpE003", "upgDmgE021C", "upgDmgE011", "upgArmE021C", "upgArmE004C"],
+                ["upgHpL101", "upgHpE002C", "upgDmgL021C", "upgDmgE006C", "upgArmE021C", "upgArmE011C"],
+                ["upgHpE021C", "upgHpL011C", "upgDmgE021C", "upgDmgL015C", "upgArmL203", "upgArmL004C"],
+                ["upgHpL021C", "upgHpL001C", "upgDmgL003", "upgDmgL005C", "upgArmL021C", "upgArmL011C"],
+                ["upgHpL121C", "upgHpL002C", "upgDmgL021C", "upgDmgL015C", "upgArmL021C", "upgArmL010C"],
+                ["upgHpL021C", "upgHpL009C", "upgDmgL121C", "upgDmgL008C", "upgArmL121C", "upgArmL011C"],
+                ["upgHpL121C", "upgHpL002C", "upgDmgL121C", "upgDmgL012C", "upgArmL121C", "upgArmL004C"],
+                ["upgHpL121C", "upgHpL213C", "upgDmgL121C", "upgDmgL213C", "upgArmL121C", "upgArmL213C"],
+                ["upgHpL121C", "upgHpL213C", "upgDmgM213C", "upgDmgL213C", "upgArmM211C", "upgArmL213C"],
+                ["upgHpM121C", "upgHpL213C", "upgDmgM213C", "upgDmgL213C", "upgArmM213C", "upgArmL213C"],
+                ["upgHpECS", "upgHpCS", "upgDmgECS", "upgDmgCS", "upgArmECS", "upgArmCS"]
+            ],
+            "upgradesStatIncrease": [
+                [13, 13, 3, 3, 3, 3],
+                [16, 16, 2, 3, 3, 3],
+                [15, 23, 4, 4, 4, 4],
+                [30, 20, 5, 5, 4, 7],
+                [21, 41, 8, 5, 8, 5],
+                [51, 26, 6, 9, 8, 8],
+                [49, 49, 11, 8, 10, 10],
+                [67, 54, 9, 16, 11, 15],
+                [57, 95, 17, 13, 18, 14],
+                [106, 84, 21, 17, 20, 20],
+                [120, 120, 26, 22, 25, 25],
+                [135, 162, 27, 33, 29, 34],
+                [187, 187, 34, 40, 39, 39],
+                [234, 234, 47, 47, 49, 49],
+                [293, 293, 59, 59, 62, 62],
+                [367, 367, 73, 73, 77, 77],
+                [459, 459, 92, 92, 96, 96],
+                [250, 250, 54, 46, 57, 48],
+                [269, 231, 54, 46, 57, 48],
+                [222, 278, 44, 56, 47, 58]
             ]
         },
         "eldarRanger": {
@@ -4583,11 +4658,18 @@
             "itemSlots": ["I_Crit", "I_Block", "I_Booster_Crit"],
             "itemSlotsRelic": [0],
             "eligibilityRequirements": {
-                "canDropIfHeroUnlocked": false,
-                "canDropIfHeroNotUnlocked": false
+                "canDropIfHeroUnlocked": true,
+                "canDropIfHeroNotUnlocked": true,
+                "timestampIfHeroUnlocked": 1800835200000,
+                "timestampIfHeroNotUnlocked": 1803772800000
             },
             "releaseStatus": "released",
             "unlockQuestIds": ["hero_tauFarsight_01"],
+            "eventMetadata": {
+                "leg": {
+                    "finalEventEndDate": 1800835200000
+                }
+            },
             "upgrades": [
                 ["upgHpC002", "upgHpC008", "upgDmgC009", "upgDmgC015", "upgArmC005", "upgArmC012"],
                 ["upgHpC014", "upgHpC002", "upgDmgU012", "upgDmgU017C", "upgArmC012", "upgArmC011"],
@@ -7914,7 +7996,7 @@
             "activeAbilities": ["MindControl"],
             "passiveAbilities": ["SpiritualLeader"],
             "itemSlots": ["I_Crit", "I_Block", "I_Booster_Block"],
-            "itemSlotsRelic": [0],
+            "itemSlotsRelic": [2],
             "eligibilityRequirements": {
                 "canDropIfHeroUnlocked": true,
                 "canDropIfHeroNotUnlocked": true
@@ -9669,7 +9751,7 @@
             "traits": ["Hero", "TerminatorArmour", "TeleportStrike", "CrushingStrike", "FinalJustice"],
             "activeAbilities": ["DeathwatchTactics"],
             "passiveAbilities": ["FeastOfTheUltimateWarrior"],
-            "itemSlots": ["I_Crit", "I_Block", "I_Booster_Crit"],
+            "itemSlots": ["I_Crit", "I_Block", "I_Booster_Block"],
             "itemSlotsRelic": [2],
             "eligibilityRequirements": {
                 "canDropIfHeroUnlocked": true,
@@ -9721,6 +9803,89 @@
                 [262, 262, 64, 55, 70, 60],
                 [283, 242, 65, 55, 70, 60],
                 [233, 292, 53, 67, 58, 72]
+            ]
+        },
+        "astarLibrarian": {
+            "name": "Reszan",
+            "FactionId": "AdeptusAstartes",
+            "Subfaction": "RavenGuard",
+            "GrandAllianceId": "Imperial",
+            "BaseRarity": "Rare",
+            "powerMultiplier": 73,
+            "Movement": 4,
+            "weapons": [
+                {
+                    "hits": 3,
+                    "DamageProfile": "Psychic"
+                },
+                {
+                    "hits": 2,
+                    "DamageProfile": "Psychic",
+                    "Range": 2
+                }
+            ],
+            "stats": {
+                "Health": 80,
+                "Damage": 10,
+                "FixedArmor": 18,
+                "ProgressionIndex": 6
+            },
+            "traits": ["Hero", "Psyker", "Infiltrate", "Camouflage"],
+            "activeAbilities": ["EnvelopingDarkness"],
+            "passiveAbilities": ["Shrouding"],
+            "itemSlots": ["I_Crit", "I_Defensive", "I_Booster_Crit"],
+            "itemSlotsRelic": [2],
+            "eligibilityRequirements": {
+                "canDropIfHeroUnlocked": true,
+                "canDropIfHeroNotUnlocked": true,
+                "timestampIfHeroUnlocked": 1799625600000,
+                "timestampIfHeroNotUnlocked": 1801612800000
+            },
+            "releaseStatus": "1798070400000",
+            "unlockQuestIds": ["hero_astarLibrarian_01"],
+            "upgrades": [
+                ["upgHpC015", "upgHpC004", "upgDmgC010", "upgDmgC011", "upgArmC002", "upgArmC006"],
+                ["upgHpC017", "upgHpC015", "upgDmgU010", "upgDmgU015C", "upgArmC006", "upgArmC001"],
+                ["upgHpU017", "upgHpU018C", "upgDmgC008", "upgDmgC009", "upgArmU005", "upgArmU013"],
+                ["upgHpU018C", "upgHpU016", "upgDmgU010", "upgDmgU012", "upgArmU013", "upgArmU010C"],
+                ["upgHpU017", "upgHpR016C", "upgDmgU008C", "upgDmgU011", "upgArmR010", "upgArmU001"],
+                ["upgHpR017C", "upgHpU006", "upgDmgR007", "upgDmgR011C", "upgArmU010C", "upgArmR015"],
+                ["upgHpR043", "upgHpR005", "upgDmgR14C", "upgDmgR006", "upgArmR003C", "upgArmR013C"],
+                ["upgHpE020C", "upgHpR013C", "upgDmgR005", "upgDmgE008C", "upgArmR005", "upgArmR001C"],
+                ["upgHpR014", "upgHpE007C", "upgDmgE020C", "upgDmgR015C", "upgArmE020C", "upgArmE013"],
+                ["upgHpE020C", "upgHpE017", "upgDmgE020C", "upgDmgE010", "upgArmE020C", "upgArmE004C"],
+                ["upgHpL100", "upgHpE002C", "upgDmgL004C", "upgDmgE008C", "upgArmE020C", "upgArmE011C"],
+                ["upgHpE020C", "upgHpL011C", "upgDmgE020C", "upgDmgL015C", "upgArmL202", "upgArmL004C"],
+                ["upgHpL020C", "upgHpL009C", "upgDmgL202", "upgDmgL006C", "upgArmL020C", "upgArmL011C"],
+                ["upgHpL120C", "upgHpL002C", "upgDmgL004C", "upgDmgL015C", "upgArmL020C", "upgArmL010C"],
+                ["upgHpL020C", "upgHpL009C", "upgDmgL120C", "upgDmgL010C", "upgArmL120C", "upgArmL011C"],
+                ["upgHpL120C", "upgHpL017C", "upgDmgL120C", "upgDmgL005C", "upgArmL120C", "upgArmL004C"],
+                ["upgHpL120C", "upgHpL213C", "upgDmgL120C", "upgDmgL213C", "upgArmL120C", "upgArmL213C"],
+                ["upgHpL120C", "upgHpL213C", "upgDmgM211C", "upgDmgL213C", "upgArmM211C", "upgArmL213C"],
+                ["upgHpM143C", "upgHpL213C", "upgDmgM211C", "upgDmgL213C", "upgArmM213C", "upgArmL213C"],
+                ["upgHpECS", "upgHpCS", "upgDmgECS", "upgDmgCS", "upgArmECS", "upgArmCS"]
+            ],
+            "upgradesStatIncrease": [
+                [10, 10, 2, 2, 3, 3],
+                [13, 13, 1, 1, 2, 2],
+                [12, 19, 2, 2, 4, 4],
+                [24, 16, 3, 3, 3, 5],
+                [16, 33, 3, 2, 7, 4],
+                [41, 21, 3, 5, 7, 7],
+                [39, 39, 5, 4, 9, 9],
+                [54, 43, 5, 8, 9, 13],
+                [46, 76, 8, 7, 15, 12],
+                [84, 68, 11, 8, 17, 17],
+                [96, 96, 13, 10, 22, 22],
+                [108, 130, 14, 16, 24, 29],
+                [150, 150, 17, 21, 34, 34],
+                [187, 187, 24, 24, 42, 42],
+                [234, 234, 29, 29, 53, 53],
+                [294, 294, 36, 36, 66, 66],
+                [367, 367, 46, 46, 82, 82],
+                [200, 200, 27, 23, 48, 42],
+                [215, 185, 27, 23, 48, 42],
+                [177, 222, 22, 28, 40, 50]
             ]
         },
         "lostaFearmonger": {
@@ -10117,7 +10282,7 @@
                 "heroAscensionOrbLegendary": 15
             },
             "ascensionCosts": {
-                "hreShards": 200
+                "hreShards": 115
             }
         },
         {
@@ -10133,7 +10298,7 @@
                 "heroAscensionOrbLegendary": 20
             },
             "ascensionCosts": {
-                "hreShards": 400
+                "hreShards": 125
             }
         },
         {
@@ -10419,7 +10584,7 @@
                     "heroAscensionOrbLegendary": 15
                 },
                 "ascensionCosts": {
-                    "hreShards": 200
+                    "hreShards": 115
                 }
             },
             {
@@ -10435,7 +10600,7 @@
                     "heroAscensionOrbLegendary": 20
                 },
                 "ascensionCosts": {
-                    "hreShards": 400
+                    "hreShards": 125
                 }
             },
             {
@@ -10447,7 +10612,8 @@
                 "abilityStatMultiplierPct": 200,
                 "abilityPowerMultiplier": 9,
                 "costs": {
-                    "mythicShards": 20
+                    "mythicShards": 20,
+                    "heroAscensionOrbMythic": 10
                 }
             },
             {
@@ -10459,7 +10625,8 @@
                 "abilityStatMultiplierPct": 200,
                 "abilityPowerMultiplier": 9,
                 "costs": {
-                    "mythicShards": 30
+                    "mythicShards": 30,
+                    "heroAscensionOrbMythic": 10
                 }
             },
             {
@@ -10471,7 +10638,8 @@
                 "abilityStatMultiplierPct": 200,
                 "abilityPowerMultiplier": 9,
                 "costs": {
-                    "mythicShards": 50
+                    "mythicShards": 50,
+                    "heroAscensionOrbMythic": 15
                 }
             },
             {
@@ -10483,7 +10651,8 @@
                 "abilityStatMultiplierPct": 200,
                 "abilityPowerMultiplier": 9,
                 "costs": {
-                    "mythicShards": 100
+                    "mythicShards": 100,
+                    "heroAscensionOrbMythic": 25
                 }
             }
         ],
@@ -14414,6 +14583,21 @@
         "HeavyBoltPistol": {
             "baseMultiplier": 65
         },
+        "PsalmOfRemorselessPersecution": {
+            "baseMultiplier": 100
+        },
+        "LitaniesOfTheDevout": {
+            "baseMultiplier": 100
+        },
+        "BannerOfTheEmperorVictorious": {
+            "baseMultiplier": 100
+        },
+        "WaterFromTheStoupOfElucidation": {
+            "baseMultiplier": 100
+        },
+        "ColumnFromTheMajorAltar": {
+            "baseMultiplier": 100
+        },
         "Waaagh": {
             "baseMultiplier": 130
         },
@@ -14734,6 +14918,9 @@
         },
         "EnvCapturePointShield": {
             "baseMultiplier": 80
+        },
+        "EnvWaveBombardment": {
+            "baseMultiplier": 100
         },
         "HellfireShells": {
             "baseMultiplier": 110
@@ -15305,6 +15492,15 @@
         "EnvSquigSmash": {
             "baseMultiplier": 100
         },
+        "EnvSpawnEnemies:orksGrot": {
+            "baseMultiplier": 100
+        },
+        "EnvSpawnEnemies:orksSquig": {
+            "baseMultiplier": 100
+        },
+        "EnvExtraCharacter:orksRedGobbo": {
+            "baseMultiplier": 100
+        },
         "BlightGrenades": {
             "baseMultiplier": 100
         },
@@ -15725,6 +15921,15 @@
         "Thrydderghyre": {
             "baseMultiplier": 100
         },
+        "TempleRelics": {
+            "baseMultiplier": 100
+        },
+        "BladeOfTheLaer": {
+            "baseMultiplier": 100
+        },
+        "TheUnwillingOrb": {
+            "baseMultiplier": 100
+        },
         "BlightedLand": {
             "baseMultiplier": 100
         },
@@ -15864,6 +16069,12 @@
             "baseMultiplier": 100
         },
         "FeastOfTheUltimateWarrior": {
+            "baseMultiplier": 100
+        },
+        "EnvelopingDarkness": {
+            "baseMultiplier": 100
+        },
+        "Shrouding": {
             "baseMultiplier": 100
         },
         "PrimeTestSubject": {

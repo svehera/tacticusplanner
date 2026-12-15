@@ -199,6 +199,7 @@
     "R_Crit_HeadwoppasKillchoppa": "ヘッドワッパのキルチョッパ",
     "R_Crit_Helspear": "ヘルスピア",
     "R_Crit_Fidelity": "忠節の刃",
+    "R_Crit_BladeOfTheLaer": "ラエルの刃",
     "R_Booster_Crit_KardiocoreGalvanus": "カーディオコア・ガルヴァヌス",
     "R_Booster_Crit_AmuletOfTheVoidwyrm": "虚空の蛇のアミュレット",
     "R_Booster_Crit_BookOfFate": "宿命の書",
@@ -209,11 +210,13 @@
     "R_Booster_Crit_WyrdmakersHelm": "宿命造りの兜",
     "R_Booster_Crit_ChaliceOfBaal": "バアルの聖杯",
     "R_Booster_Crit_PhasalSubjugator": "フェイザル・サブジュゲーター",
+    "R_Booster_Crit_TempleRelics": "寺院の遺物",
     "R_Defensive_RelicOfLostCadia": "失われしケイディアの至宝",
     "R_Defensive_SupaCyborkBody": "スーパーサイボオルク・ボディ",
     "R_Defensive_Thrydderghyre": "引き裂きの魔転儀",
     "R_Block_DaemonfleshPlate": "魔肉の鎧",
     "R_Booster_Block_PhoenixGem": "フェニックスジェム",
     "R_Booster_Block_NornCrown": "ノルンの冠",
-    "R_Booster_Block_LionHelmRelic": "獅子の冠"
+    "R_Booster_Block_LionHelmRelic": "獅子の冠",
+    "R_Booster_Block_TheUnwillingOrb": "望まざるオーブ"
 }

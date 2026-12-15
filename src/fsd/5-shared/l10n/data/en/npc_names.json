@@ -503,6 +503,12 @@
         "name": "",
         "title": ""
     },
+    "adeptBossCanonessSurv": {
+        "extraShortName": "",
+        "shortName": "",
+        "name": "",
+        "title": ""
+    },
     "adeptBossCelestine": {
         "extraShortName": "",
         "shortName": "",
@@ -2159,13 +2165,13 @@
         "name": "",
         "title": ""
     },
-    "votanChampion_LHE": {
+    "astarLibrarian_LHE": {
         "extraShortName": "",
         "shortName": "",
         "name": "",
         "title": ""
     },
-    "astarEradicator_LHE": {
+    "necroOverlord_LHE": {
         "extraShortName": "",
         "shortName": "",
         "name": "",

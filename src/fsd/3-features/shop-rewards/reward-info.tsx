@@ -1,6 +1,6 @@
 import { JSX } from 'react';
 
-import { Alliance, Rarity, RarityMapper, RarityString } from '@/fsd/5-shared/model';
+import { Alliance, FactionId, Rarity, RarityMapper, RarityString } from '@/fsd/5-shared/model';
 import {
     BadgeImage,
     ForgeBadgeImage,
@@ -12,11 +12,18 @@ import {
 
 import { CharactersService } from '@/fsd/4-entities/character';
 import { EquipmentIcon, EquipmentService, EquipmentTypeRarityIcon } from '@/fsd/4-entities/equipment';
+import { getFactionImageUrl } from '@/fsd/4-entities/faction';
 import { MowsService } from '@/fsd/4-entities/mow';
 import { getShopCurrencyIconKey, getShopCurrencyLabel } from '@/fsd/4-entities/shops';
 import { UpgradeImage, UpgradesService } from '@/fsd/4-entities/upgrade';
 
 const DEFAULT_ICON_SIZE = 45;
+
+/** `Shards{Faction}` rewards, drawn as the unit shard wreath with the faction logo inside. */
+const FACTION_SHARDS: Record<string, { faction: FactionId; label: string }> = {
+    ShardsTau: { faction: 'Tau', label: "T'au Shards" },
+    ShardsEldar: { faction: 'Aeldari', label: 'Aeldari Shards' },
+};
 
 /** Readable labels for the generic equipment "type" reward pools (`items{Rarity}_{Type}`). */
 export const EQUIPMENT_TYPE_LABELS: Record<string, string> = {
@@ -64,6 +71,24 @@ export function rewardInfo(
                 : isMythic
                   ? 'Mythic Shards'
                   : 'Shards',
+            qty,
+        };
+    }
+
+    // ── faction shards ───────────────────────────────────────────────────────
+    const factionShards = FACTION_SHARDS[type];
+    if (factionShards) {
+        return {
+            icon: (
+                <UnitShardIcon
+                    icon=""
+                    iconUrl={getFactionImageUrl(factionShards.faction)}
+                    name={factionShards.label}
+                    height={iconSize}
+                    width={iconSize}
+                />
+            ),
+            label: factionShards.label,
             qty,
         };
     }

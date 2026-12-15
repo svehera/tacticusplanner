@@ -263,6 +263,12 @@
         "name": "Верховный маршал Хелбрехт",
         "title": "Верховный маршал Черных Храмовников"
     },
+    "templGrimaldus": {
+        "extraShortName": "Гримальд",
+        "shortName": "Капеллан Гримальд",
+        "name": "Капеллан Мерек Гримальд",
+        "title": "Верховный капеллан Чёрных Храмовников"
+    },
     "eldarRanger": {
         "extraShortName": "Каландис",
         "shortName": "Каландис",
@@ -712,6 +718,12 @@
         "shortName": "Обаэль",
         "name": "Обаэль",
         "title": "Терминатор Караула Смерти"
+    },
+    "astarLibrarian": {
+        "extraShortName": "Резан",
+        "shortName": "Резан",
+        "name": "Резан Морад",
+        "title": "Библиарий в доспехе типа «Фобос»"
     },
     "lostaFearmonger": {
         "extraShortName": "Дарас",
