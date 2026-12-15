@@ -746,7 +746,7 @@
                         "originalPriceMercadoId": "",
                         "visualId": "template_offer",
                         "segment": "specialOffer",
-                        "realMoneyProductId": "product_homescreen_event_kill_tyranids_tier_low_bundle_v3"
+                        "realMoneyProductId": "product_homescreen_event_kill_tyranids_tier_low_bundle_v4"
                     },
                     "realMoneyProduct": {
                         "category": "HSE Offers",
@@ -754,12 +754,7 @@
                         "nativeStoreProductId": "com.snowprintstudios.tacticus.iap.offer_01999",
                         "price": 1999,
                         "mercadoId": "offer_01999",
-                        "rewards": [
-                            "tieredRewardPoints_kill_tyranids_tier_low:4500",
-                            "summoningToken:5",
-                            "specialSummoningToken:5",
-                            "gems:200"
-                        ]
+                        "rewards": ["tieredRewardPoints_kill_tyranids_tier_low:4500", "summoningToken:10", "gems:500"]
                     }
                 },
                 "offer_homescreen_event_kill_tyranids_tier_low_playmore": {

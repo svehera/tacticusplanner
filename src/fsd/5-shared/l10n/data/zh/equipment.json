@@ -199,6 +199,7 @@
     "R_Crit_HeadwoppasKillchoppa": "打頭者的砍刀",
     "R_Crit_Helspear": "地獄之矛",
     "R_Crit_Fidelity": "忠誠",
+    "R_Crit_BladeOfTheLaer": "萊爾之刃",
     "R_Booster_Crit_KardiocoreGalvanus": "電流心核",
     "R_Booster_Crit_AmuletOfTheVoidwyrm": "虛空龍護符",
     "R_Booster_Crit_BookOfFate": "命運書冊",
@@ -209,11 +210,13 @@
     "R_Booster_Crit_WyrdmakersHelm": "靈能製作者的頭盔",
     "R_Booster_Crit_ChaliceOfBaal": "巴爾聖杯",
     "R_Booster_Crit_PhasalSubjugator": "位面征服者",
+    "R_Booster_Crit_TempleRelics": "神殿遺物",
     "R_Defensive_RelicOfLostCadia": "失落卡迪亞遺物",
     "R_Defensive_SupaCyborkBody": "超級生化獸人改造身體",
     "R_Defensive_Thrydderghyre": "瑟德格里爾",
     "R_Block_DaemonfleshPlate": "惡魔血肉板甲",
     "R_Booster_Block_PhoenixGem": "鳳凰寶石",
     "R_Booster_Block_NornCrown": "諾恩之冠",
-    "R_Booster_Block_LionHelmRelic": "雄獅頭盔"
+    "R_Booster_Block_LionHelmRelic": "雄獅頭盔",
+    "R_Booster_Block_TheUnwillingOrb": "不情願的寶珠"
 }

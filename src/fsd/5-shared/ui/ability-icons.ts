@@ -115,6 +115,7 @@ import EmperorsExecutionerIcon from '@/assets/images/snowprint_assets/abilities/
 import EmpyricAmbushIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_EmpyricAmbush.png';
 import EnmityForTheUnworthyIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_EnmityForTheUnworthy.png';
 import EntropyCannonsIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_EntropyCannons.png';
+import EnvelopingDarknessIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_EnvelopingDarkness.png';
 import EreWeGoIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_EreWeGo.png';
 import EuphoricStrikesIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_EuphoricStrikes.png';
 import ExcruciatingFrequenciesIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_ExcruciatingFrequencies.png';
@@ -228,6 +229,7 @@ import LethalMiasmaIcon from '@/assets/images/snowprint_assets/abilities/ui_icon
 import LightImUpIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_LightImUp.png';
 import LightOfSanguiniusIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_LightOfSanguinius.png';
 import LionHelmRelicIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_LionHelmRelic.png';
+import LitaniesOfTheDevoutIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_LitaniesOfTheDevout.png';
 import LivingBatteringRamIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_LivingBatteringRam.png';
 import LivingLightningIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_LivingLightning.png';
 import Loki_SwoopingHawkIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_Loki_SwoopingHawk.png';
@@ -323,6 +325,7 @@ import ProclivityForMurderIcon from '@/assets/images/snowprint_assets/abilities/
 import ProperKillyIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_ProperKilly.png';
 import PropheticSentinelIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_PropheticSentinel.png';
 import ProphetOfGorkAndMorkIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_ProphetOfGorkAndMork.png';
+import PsalmOfRemorselessPersecutionIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_PsalmOfRemorselessPersecution.png';
 import PsychicDominionIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_PsychicDominion.png';
 import PsychicFortressIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_PsychicFortress.png';
 import PsychicMaelstromIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_PsychicMaelstrom.png';
@@ -378,6 +381,7 @@ import SentinelDirectivesIcon from '@/assets/images/snowprint_assets/abilities/u
 import SereneUnifierIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_SereneUnifier.png';
 import ShockAssaultIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_ShockAssault.png';
 import ShrapnelIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_Shrapnel.png';
+import ShroudingIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_Shrouding.png';
 import ShroudPsalmIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_ShroudPsalm.png';
 import SilentDeathIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_SilentDeath.png';
 import SkullsmasherIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_Skullsmasher.png';
@@ -436,6 +440,7 @@ import TheEmperorsShieldIcon from '@/assets/images/snowprint_assets/abilities/ui
 import TheLanternIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_TheLantern.png';
 import TheLionsWrathIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_TheLionsWrath.png';
 import TheQuickeningIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_TheQuickening.png';
+import TheUnwillingOrbIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_TheUnwillingOrb.png';
 import TheWailingDoomStrikesIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_TheWailingDoomStrikes.png';
 import TheWailingDoomSweepsIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_TheWailingDoomSweeps.png';
 import TheWildHostIcon from '@/assets/images/snowprint_assets/abilities/ui_icon_ability2_TheWildHost.png';
@@ -612,6 +617,7 @@ export const abilityIcons: Record<string, IconData> = {
     EmpyricAmbush: { file: EmpyricAmbushIcon, name: 'Empyric Ambush' },
     EnmityForTheUnworthy: { file: EnmityForTheUnworthyIcon, name: 'Enmity for the Unworthy' },
     EntropyCannons: { file: EntropyCannonsIcon, name: 'Entropy Cannons' },
+    EnvelopingDarkness: { file: EnvelopingDarknessIcon, name: 'Enveloping Darkness' },
     EreWeGo: { file: EreWeGoIcon, name: "'Ere We Go!" },
     EuphoricStrikes: { file: EuphoricStrikesIcon, name: 'Euphoric Strikes' },
     ExcruciatingFrequencies: { file: ExcruciatingFrequenciesIcon, name: 'Excruciating Frequencies' },
@@ -725,6 +731,7 @@ export const abilityIcons: Record<string, IconData> = {
     LightImUp: { file: LightImUpIcon, name: 'Light ’im up!' },
     LightOfSanguinius: { file: LightOfSanguiniusIcon, name: 'Light of Sanguinius' },
     LionHelmRelic: { file: LionHelmRelicIcon, name: 'Lion Helm' },
+    LitaniesOfTheDevout: { file: LitaniesOfTheDevoutIcon, name: 'Litanies of the Devout' },
     LivingBatteringRam: { file: LivingBatteringRamIcon, name: 'Living Battering Ram' },
     LivingLightning: { file: LivingLightningIcon, name: 'Living Lightning' },
     Loki_SwoopingHawk: { file: Loki_SwoopingHawkIcon, name: 'Swooping Hawk' },
@@ -820,6 +827,10 @@ export const abilityIcons: Record<string, IconData> = {
     ProperKilly: { file: ProperKillyIcon, name: 'Proper Killy' },
     ProphetOfGorkAndMork: { file: ProphetOfGorkAndMorkIcon, name: 'Prophet of Gork and Mork' },
     PropheticSentinel: { file: PropheticSentinelIcon, name: 'Prophetic Sentinel' },
+    PsalmOfRemorselessPersecution: {
+        file: PsalmOfRemorselessPersecutionIcon,
+        name: 'Psalm of Remorseless Persecution',
+    },
     PsychicDominion: { file: PsychicDominionIcon, name: 'Psychic Dominion' },
     PsychicFortress: { file: PsychicFortressIcon, name: 'Psychic Fortress' },
     PsychicMaelstrom: { file: PsychicMaelstromIcon, name: 'Psychic Maelstrom' },
@@ -876,6 +887,7 @@ export const abilityIcons: Record<string, IconData> = {
     ShockAssault: { file: ShockAssaultIcon, name: 'Shock Assault' },
     Shrapnel: { file: ShrapnelIcon, name: 'Shrapnel' },
     ShroudPsalm: { file: ShroudPsalmIcon, name: 'Shroud Psalm' },
+    Shrouding: { file: ShroudingIcon, name: 'Shrouding' },
     SilentDeath: { file: SilentDeathIcon, name: 'Silent Death' },
     Skullsmasher: { file: SkullsmasherIcon, name: 'Skullsmasher' },
     SkyStrike: { file: SkyStrikeIcon, name: 'Sky Strike' },
@@ -933,6 +945,7 @@ export const abilityIcons: Record<string, IconData> = {
     TheLantern: { file: TheLanternIcon, name: 'The Lantern' },
     TheLionsWrath: { file: TheLionsWrathIcon, name: "The Lion's Wrath" },
     TheQuickening: { file: TheQuickeningIcon, name: 'The Quickening' },
+    TheUnwillingOrb: { file: TheUnwillingOrbIcon, name: 'The Unwilling Orb' },
     TheWailingDoomStrikes: { file: TheWailingDoomStrikesIcon, name: 'The Wailing Doom Strikes' },
     TheWailingDoomSweeps: { file: TheWailingDoomSweepsIcon, name: 'The Wailing Doom Sweeps' },
     TheWildHost: { file: TheWildHostIcon, name: 'The Wild Host' },

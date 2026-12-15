@@ -12,10 +12,10 @@
                 "slot": 1,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot1_eldarLhykhis_shards_mythic"
+                    "lockId": "lock_crusade_shop_slot1_templGrimaldus_shards_mythic"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "mythicShards_eldarLhykhis:3",
+                "reward": "mythicShards_templGrimaldus:3",
                 "bannerTextKey": "Offers/SpecialOffer_Banner_Featured_Character",
                 "cost": {
                     "type": "crusadeCurrency",
@@ -26,10 +26,10 @@
                 "slot": 1,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot1_eldarLhykhis_shards_regular"
+                    "lockId": "lock_crusade_shop_slot1_templGrimaldus_shards_regular"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_eldarLhykhis",
+                "reward": "shards_templGrimaldus",
                 "maxPurchases": "15",
                 "bannerTextKey": "Offers/SpecialOffer_Banner_Featured_Character",
                 "cost": {
@@ -72,10 +72,10 @@
                 "slot": 2,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot2_custoBladeChampion_shards_mythic"
+                    "lockId": "lock_crusade_shop_slot2_custoTrajann_shards_mythic"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "mythicShards_custoBladeChampion:3",
+                "reward": "mythicShards_custoTrajann:3",
                 "cost": {
                     "type": "crusadeCurrency",
                     "amount": 750
@@ -85,10 +85,10 @@
                 "slot": 2,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot2_custoBladeChampion_shards_regular"
+                    "lockId": "lock_crusade_shop_slot2_custoTrajann_shards_regular"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_custoBladeChampion",
+                "reward": "shards_custoTrajann",
                 "maxPurchases": "15",
                 "cost": {
                     "type": "crusadeCurrency",
@@ -130,10 +130,10 @@
                 "slot": 3,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot3_emperNoiseMarine_shards_mythic"
+                    "lockId": "lock_crusade_shop_slot3_tauMarksman_shards_mythic"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "mythicShards_emperNoiseMarine:3",
+                "reward": "mythicShards_tauMarksman:3",
                 "cost": {
                     "type": "crusadeCurrency",
                     "amount": 750
@@ -143,10 +143,10 @@
                 "slot": 3,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot3_emperNoiseMarine_shards_regular"
+                    "lockId": "lock_crusade_shop_slot3_tauMarksman_shards_regular"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "shards_emperNoiseMarine",
+                "reward": "shards_tauMarksman",
                 "maxPurchases": "15",
                 "cost": {
                     "type": "crusadeCurrency",
@@ -186,10 +186,10 @@
                 "slot": 4,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot4_relic_season1"
+                    "lockId": "lock_crusade_shop_slot4_relic_season3"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "R_Booster_Crit_PhasalSubjugator",
+                "reward": "R_Booster_Crit_TempleRelics",
                 "cost": {
                     "type": "crusadeCurrency",
                     "amount": 5355
@@ -279,10 +279,10 @@
                 "slot": 5,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot5_relic_season1"
+                    "lockId": "lock_crusade_shop_slot5_relic_season3"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "R_Crit_Helspear",
+                "reward": "R_Crit_BladeOfTheLaer",
                 "cost": {
                     "type": "crusadeCurrency",
                     "amount": 5355
@@ -437,13 +437,13 @@
                 "slot": 6,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot6_relic_season1"
+                    "lockId": "lock_crusade_shop_slot6_relic_season3"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
-                "reward": "R_Booster_Crit_BookOfFate",
+                "reward": "R_Booster_Block_TheUnwillingOrb",
                 "cost": {
                     "type": "crusadeCurrency",
-                    "amount": 3570
+                    "amount": 5355
                 }
             },
             {
@@ -595,9 +595,22 @@
                 "slot": 7,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot4_relic_season1"
+                    "lockId": "lock_crusade_shop_slot4_relic_season3"
                 },
-                "cronSchedule": "0 0 0 ? * * *",
+                "cronSchedule": "0 0 0 ? * MON,WED,FRI,SUN *",
+                "reward": "itemsLegendary_I_Crit",
+                "cost": {
+                    "type": "crusadeCurrency",
+                    "amount": 715
+                }
+            },
+            {
+                "slot": 7,
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_crusade_shop_slot4_relic_season3"
+                },
+                "cronSchedule": "0 0 0 ? * TUE,THU,SAT *",
                 "reward": "itemsMythic_I_Crit",
                 "cost": {
                     "type": "crusadeCurrency",
@@ -688,9 +701,22 @@
                 "slot": 8,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot5_relic_season1"
+                    "lockId": "lock_crusade_shop_slot5_relic_season3"
                 },
-                "cronSchedule": "0 0 0 ? * * *",
+                "cronSchedule": "0 0 0 ? * MON,WED,FRI,SUN *",
+                "reward": "itemsLegendary_I_Defensive",
+                "cost": {
+                    "type": "crusadeCurrency",
+                    "amount": 715
+                }
+            },
+            {
+                "slot": 8,
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_crusade_shop_slot5_relic_season3"
+                },
+                "cronSchedule": "0 0 0 ? * TUE,THU,SAT *",
                 "reward": "itemsMythic_I_Defensive",
                 "cost": {
                     "type": "crusadeCurrency",
@@ -779,9 +805,22 @@
                 "slot": 8,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot5_relic_season1"
+                    "lockId": "lock_crusade_shop_slot5_relic_season3"
                 },
-                "cronSchedule": "0 0 0 ? * * *",
+                "cronSchedule": "0 0 0 ? * MON,WED,FRI,SUN *",
+                "reward": "itemsLegendary_I_Block",
+                "cost": {
+                    "type": "crusadeCurrency",
+                    "amount": 715
+                }
+            },
+            {
+                "slot": 8,
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_crusade_shop_slot5_relic_season3"
+                },
+                "cronSchedule": "0 0 0 ? * TUE,THU,SAT *",
                 "reward": "itemsMythic_I_Block",
                 "cost": {
                     "type": "crusadeCurrency",
@@ -872,9 +911,22 @@
                 "slot": 9,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot6_relic_season1"
+                    "lockId": "lock_crusade_shop_slot6_relic_season3"
                 },
-                "cronSchedule": "0 0 0 ? * * *",
+                "cronSchedule": "0 0 0 ? * MON,WED,FRI,SUN *",
+                "reward": "itemsLegendary_I_Booster_Crit",
+                "cost": {
+                    "type": "crusadeCurrency",
+                    "amount": 715
+                }
+            },
+            {
+                "slot": 9,
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_crusade_shop_slot6_relic_season3"
+                },
+                "cronSchedule": "0 0 0 ? * TUE,THU,SAT *",
                 "reward": "itemsMythic_I_Booster_Crit",
                 "cost": {
                     "type": "crusadeCurrency",
@@ -963,9 +1015,22 @@
                 "slot": 9,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot6_relic_season1"
+                    "lockId": "lock_crusade_shop_slot6_relic_season3"
                 },
-                "cronSchedule": "0 0 0 ? * * *",
+                "cronSchedule": "0 0 0 ? * MON,WED,FRI,SUN *",
+                "reward": "itemsLegendary_I_Booster_Block",
+                "cost": {
+                    "type": "crusadeCurrency",
+                    "amount": 715
+                }
+            },
+            {
+                "slot": 9,
+                "weight": 1,
+                "conditions": {
+                    "lockId": "lock_crusade_shop_slot6_relic_season3"
+                },
+                "cronSchedule": "0 0 0 ? * TUE,THU,SAT *",
                 "reward": "itemsMythic_I_Booster_Block",
                 "cost": {
                     "type": "crusadeCurrency",
@@ -1604,21 +1669,7 @@
                 "slot": 14,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot14_season1"
-                },
-                "cronSchedule": "0 0 0 ? * * *",
-                "reward": "dust:500",
-                "maxPurchases": "3",
-                "cost": {
-                    "type": "crusadeCurrency",
-                    "amount": 570
-                }
-            },
-            {
-                "slot": 14,
-                "weight": 1,
-                "conditions": {
-                    "lockId": "lock_crusade_shop_slot14_season2_ammo"
+                    "lockId": "lock_crusade_shop_slot14_ammo"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
                 "reward": "machinesOfWarAmmo:3",
@@ -1631,7 +1682,7 @@
                 "slot": 14,
                 "weight": 1,
                 "conditions": {
-                    "lockId": "lock_crusade_shop_slot14_season2_fallback"
+                    "lockId": "lock_crusade_shop_slot14_fallback"
                 },
                 "cronSchedule": "0 0 0 ? * * *",
                 "reward": "dust:500",

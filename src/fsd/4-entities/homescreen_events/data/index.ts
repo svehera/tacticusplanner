@@ -1,5 +1,6 @@
 export { default as arsenalOfWar } from './arsenal-of-war.json';
 export { default as conflictOperations } from './conflict-operations.json';
+export { default as daRedGobbo } from './da-red-gobbo.json';
 export { default as defeatWaves2 } from './defeat-waves-2.json';
 export { default as defeatWaves } from './defeat-waves.json';
 export { default as factionBoostAdeptusMechanicus } from './faction-boost-adeptus-mechanicus.json';
@@ -33,13 +34,7 @@ export { default as traitBoostFlying } from './trait-boost-flying.json';
 export { default as traitBoostPsyker } from './trait-boost-psyker.json';
 export { default as warpSurge } from './warp-surge.json';
 
-export {
-    getHseDurationDays,
-    getHseRemainingDays,
-    getHseSchedule,
-    getHseScheduleStatus,
-    hseSchedules,
-} from './hse-schedule';
+export { getHseDurationDays, getHseRemainingDays, getHseScheduleStatus, hseSchedules } from './hse-schedule';
 export type { HseSchedule, HseScheduleStatus } from './hse-schedule';
 export { hseModeOverrides } from './hse-mode-overrides';
 export { hseRaidPointsOverrides } from './hse-raid-points-overrides';

@@ -14564,6 +14564,96 @@
             }
         ]
     },
+    "R_Crit_BladeOfTheLaer": {
+        "name": "Blade of the Laer",
+        "itemType": "I_Crit",
+        "rarity": "Mythic",
+        "isRelic": true,
+        "isUniqueRelic": true,
+        "abilityId": "BladeOfTheLaer",
+        "allowedUnits": ["emperLucius"],
+        "levels": [
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1050
+                },
+                "mythicDustCost": 100
+            },
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1107
+                },
+                "mythicDustCost": 50,
+                "goldCost": 50000
+            },
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1164
+                },
+                "mythicDustCost": 75,
+                "goldCost": 60000
+            },
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1221
+                },
+                "mythicDustCost": 100,
+                "goldCost": 70000
+            },
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1277
+                },
+                "mythicDustCost": 125,
+                "goldCost": 85000
+            },
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1334
+                },
+                "mythicDustCost": 150,
+                "goldCost": 100000
+            },
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1391
+                },
+                "mythicDustCost": 200,
+                "goldCost": 125000
+            },
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1447
+                },
+                "mythicDustCost": 300,
+                "goldCost": 150000
+            },
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1504
+                },
+                "mythicDustCost": 500,
+                "goldCost": 175000
+            },
+            {
+                "stats": {
+                    "critChance": 35,
+                    "critDmg": 1561
+                },
+                "mythicDustCost": 1000,
+                "goldCost": 200000
+            }
+        ]
+    },
     "R_Booster_Crit_KardiocoreGalvanus": {
         "name": "Kardiocore Galvanus",
         "itemType": "I_Booster_Crit",
@@ -15464,6 +15554,96 @@
             }
         ]
     },
+    "R_Booster_Crit_TempleRelics": {
+        "name": "Temple Relics",
+        "itemType": "I_Booster_Crit",
+        "rarity": "Mythic",
+        "isRelic": true,
+        "isUniqueRelic": true,
+        "abilityId": "TempleRelics",
+        "allowedUnits": ["templGrimaldus"],
+        "levels": [
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 350
+                },
+                "mythicDustCost": 100
+            },
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 369
+                },
+                "mythicDustCost": 50,
+                "goldCost": 50000
+            },
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 388
+                },
+                "mythicDustCost": 75,
+                "goldCost": 60000
+            },
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 407
+                },
+                "mythicDustCost": 100,
+                "goldCost": 70000
+            },
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 426
+                },
+                "mythicDustCost": 125,
+                "goldCost": 85000
+            },
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 445
+                },
+                "mythicDustCost": 150,
+                "goldCost": 100000
+            },
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 464
+                },
+                "mythicDustCost": 200,
+                "goldCost": 125000
+            },
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 483
+                },
+                "mythicDustCost": 300,
+                "goldCost": 150000
+            },
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 502
+                },
+                "mythicDustCost": 500,
+                "goldCost": 175000
+            },
+            {
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDmgBonus": 521
+                },
+                "mythicDustCost": 1000,
+                "goldCost": 200000
+            }
+        ]
+    },
     "R_Defensive_RelicOfLostCadia": {
         "name": "Relic of Lost Cadia",
         "itemType": "I_Defensive",
@@ -16012,6 +16192,96 @@
         "isUniqueRelic": true,
         "abilityId": "LionHelmRelic",
         "allowedUnits": ["darkaAzrael"],
+        "levels": [
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 350
+                },
+                "mythicDustCost": 100
+            },
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 369
+                },
+                "mythicDustCost": 50,
+                "goldCost": 50000
+            },
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 388
+                },
+                "mythicDustCost": 75,
+                "goldCost": 60000
+            },
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 407
+                },
+                "mythicDustCost": 100,
+                "goldCost": 70000
+            },
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 426
+                },
+                "mythicDustCost": 125,
+                "goldCost": 85000
+            },
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 445
+                },
+                "mythicDustCost": 150,
+                "goldCost": 100000
+            },
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 464
+                },
+                "mythicDustCost": 200,
+                "goldCost": 125000
+            },
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 483
+                },
+                "mythicDustCost": 300,
+                "goldCost": 150000
+            },
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 502
+                },
+                "mythicDustCost": 500,
+                "goldCost": 175000
+            },
+            {
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDmgBonus": 521
+                },
+                "mythicDustCost": 1000,
+                "goldCost": 200000
+            }
+        ]
+    },
+    "R_Booster_Block_TheUnwillingOrb": {
+        "name": "The Unwilling Orb",
+        "itemType": "I_Booster_Block",
+        "rarity": "Mythic",
+        "isRelic": true,
+        "isUniqueRelic": true,
+        "abilityId": "TheUnwillingOrb",
+        "allowedUnits": ["genesMagus"],
         "levels": [
             {
                 "stats": {

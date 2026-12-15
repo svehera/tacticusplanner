@@ -1,7 +1,7 @@
 /**
  * Hand-edited UTC start/end times for home-screen event runs. The server day boundary is
  * 00:00:00 UTC. Add an entry here whenever a new HSE run is announced or observed; multiple runs
- * of the same event may be listed (e.g. repeat runs) — `getHseSchedule` returns the last match.
+ * of the same event may be listed (e.g. repeat runs); see `getHseSchedule`.
  */
 export interface HseSchedule {
     /** Matches `HomescreenEventData.eventName`, e.g. "arsenal_of_war". */
@@ -19,11 +19,14 @@ export const hseSchedules: HseSchedule[] = [
         startUtc: '2026-09-01T08:00:00Z',
         endUtc: '2026-09-05T08:00:00Z',
     },
+    { eventName: 'hse_xenos_hunt', startUtc: '2026-12-13T00:00:00Z', endUtc: '2026-12-25T00:00:00Z' },
+    { eventName: 'hse_deathwatch_vigil', startUtc: '2026-12-13T00:00:00Z', endUtc: '2026-12-25T00:00:00Z' },
+    { eventName: 'da_red_gobbo', startUtc: '2026-12-28T00:00:00Z', endUtc: '2026-12-31T00:00:00Z' },
+    { eventName: 'squig_smash', startUtc: '2027-01-04T00:00:00Z', endUtc: '2027-01-07T00:00:00Z' },
+    { eventName: 'for_the_dark_gods', startUtc: '2027-01-11T08:00:00Z', endUtc: '2027-01-15T08:00:00Z' },
+    { eventName: 'for_the_emperor', startUtc: '2027-01-11T08:00:00Z', endUtc: '2027-01-15T08:00:00Z' },
+    { eventName: 'rarity_training_rush', startUtc: '2027-01-18T08:00:00Z', endUtc: '2027-01-22T00:00:00Z' },
 ];
-
-export function getHseSchedule(eventName: string): HseSchedule | undefined {
-    return hseSchedules.toReversed().find(schedule => schedule.eventName === eventName);
-}
 
 export type HseScheduleStatus = 'active' | 'upcoming' | 'past' | 'unknown';
 

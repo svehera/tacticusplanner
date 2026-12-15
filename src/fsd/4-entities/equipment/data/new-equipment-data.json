@@ -16907,6 +16907,108 @@
             }
         ]
     },
+    "R_Crit_BladeOfTheLaer": {
+        "name": "Blade of the Laer",
+        "rarity": "Mythic",
+        "type": "I_Crit",
+        "abilityId": "BladeOfTheLaer",
+        "isRelic": true,
+        "isUniqueRelic": true,
+        "allowedUnits": ["emperLucius"],
+        "allowedFactions": [],
+        "levels": [
+            {
+                "goldCost": 0,
+                "salvageCost": 0,
+                "mythicSalvageCost": 100,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1050
+                }
+            },
+            {
+                "goldCost": 50000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 50,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1107
+                }
+            },
+            {
+                "goldCost": 60000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 75,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1164
+                }
+            },
+            {
+                "goldCost": 70000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 100,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1221
+                }
+            },
+            {
+                "goldCost": 85000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 125,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1277
+                }
+            },
+            {
+                "goldCost": 100000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 150,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1334
+                }
+            },
+            {
+                "goldCost": 125000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 200,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1391
+                }
+            },
+            {
+                "goldCost": 150000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 300,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1447
+                }
+            },
+            {
+                "goldCost": 175000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 500,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1504
+                }
+            },
+            {
+                "goldCost": 200000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 1000,
+                "stats": {
+                    "critChance": 35,
+                    "critDamage": 1561
+                }
+            }
+        ]
+    },
     "R_Booster_Crit_KardiocoreGalvanus": {
         "name": "Kardiocore Galvanus",
         "rarity": "Mythic",
@@ -17927,6 +18029,108 @@
             }
         ]
     },
+    "R_Booster_Crit_TempleRelics": {
+        "name": "Temple Relics",
+        "rarity": "Mythic",
+        "type": "I_Booster_Crit",
+        "abilityId": "TempleRelics",
+        "isRelic": true,
+        "isUniqueRelic": true,
+        "allowedUnits": ["templGrimaldus"],
+        "allowedFactions": [],
+        "levels": [
+            {
+                "goldCost": 0,
+                "salvageCost": 0,
+                "mythicSalvageCost": 100,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 350
+                }
+            },
+            {
+                "goldCost": 50000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 50,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 369
+                }
+            },
+            {
+                "goldCost": 60000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 75,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 388
+                }
+            },
+            {
+                "goldCost": 70000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 100,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 407
+                }
+            },
+            {
+                "goldCost": 85000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 125,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 426
+                }
+            },
+            {
+                "goldCost": 100000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 150,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 445
+                }
+            },
+            {
+                "goldCost": 125000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 200,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 464
+                }
+            },
+            {
+                "goldCost": 150000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 300,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 483
+                }
+            },
+            {
+                "goldCost": 175000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 500,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 502
+                }
+            },
+            {
+                "goldCost": 200000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 1000,
+                "stats": {
+                    "critChanceBonus": 6,
+                    "critDamageBonus": 521
+                }
+            }
+        ]
+    },
     "R_Defensive_RelicOfLostCadia": {
         "name": "Relic of Lost Cadia",
         "rarity": "Mythic",
@@ -18547,6 +18751,108 @@
         "isRelic": true,
         "isUniqueRelic": true,
         "allowedUnits": ["darkaAzrael"],
+        "allowedFactions": [],
+        "levels": [
+            {
+                "goldCost": 0,
+                "salvageCost": 0,
+                "mythicSalvageCost": 100,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 350
+                }
+            },
+            {
+                "goldCost": 50000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 50,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 369
+                }
+            },
+            {
+                "goldCost": 60000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 75,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 388
+                }
+            },
+            {
+                "goldCost": 70000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 100,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 407
+                }
+            },
+            {
+                "goldCost": 85000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 125,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 426
+                }
+            },
+            {
+                "goldCost": 100000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 150,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 445
+                }
+            },
+            {
+                "goldCost": 125000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 200,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 464
+                }
+            },
+            {
+                "goldCost": 150000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 300,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 483
+                }
+            },
+            {
+                "goldCost": 175000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 500,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 502
+                }
+            },
+            {
+                "goldCost": 200000,
+                "salvageCost": 0,
+                "mythicSalvageCost": 1000,
+                "stats": {
+                    "blockChanceBonus": 6,
+                    "blockDamageBonus": 521
+                }
+            }
+        ]
+    },
+    "R_Booster_Block_TheUnwillingOrb": {
+        "name": "The Unwilling Orb",
+        "rarity": "Mythic",
+        "type": "I_Booster_Block",
+        "abilityId": "TheUnwillingOrb",
+        "isRelic": true,
+        "isUniqueRelic": true,
+        "allowedUnits": ["genesMagus"],
         "allowedFactions": [],
         "levels": [
             {

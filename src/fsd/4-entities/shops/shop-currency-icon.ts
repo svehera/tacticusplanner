@@ -17,6 +17,7 @@ const CURRENCY_ICON_BY_TYPE: Record<string, keyof typeof tacticusIcons> = {
     seasonalEventCurrencySeptember2026: 'seasonalEventCurrencySeptember2026',
     seasonalEventCurrencyNovember2026: 'seasonalEventCurrencyNovember2026',
     seasonalEventCurrencyDecember2026: 'seasonalEventCurrencyDecember2026',
+    seasonalEventCurrencyHolidays2026: 'seasonalEventCurrencyHolidays2026',
     seasonalEventCurrencyCrescendo: 'seasonalEventCurrencyCrescendo',
     crusadeCurrency: 'crusadeCurrency',
     guildCredits: 'guildCredits',
@@ -32,6 +33,7 @@ export function getShopCurrencyIconKey(currencyType: string): keyof typeof tacti
 /** Display label overrides for currencies with a specific in-game name, rather than the generic "Event Currency". */
 const CURRENCY_LABEL_BY_TYPE: Record<string, string> = {
     crusadeCurrency: 'Crusade Credits',
+    seasonalEventCurrencyHolidays2026: 'Stikkbombs',
 };
 
 /** Returns the display label for a shop currency type string. */

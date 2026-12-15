@@ -10559,6 +10559,34 @@
         "Passive Abilities": ["CondemnorStake"]
     },
     {
+        "id": "adeptBossCanonessSurv",
+        "Name": "Roswitha",
+        "Melee Damage": "Chain",
+        "Melee Hits": 3,
+        "Traits": ["ActOfFaith"],
+        "Stats": [
+            {
+                "AbilityLevel": 35,
+                "Damage": 935,
+                "Armor": 530,
+                "Health": 2648,
+                "ProgressionIndex": 15,
+                "Rank": 12,
+                "Stars": 11
+            }
+        ],
+        "Icon": "snowprint_assets/characters/ui_image_portrait_adept_canoness_01.png",
+        "Faction": "Sisterhood",
+        "Alliance": "Imperial",
+        "Movement": 3,
+        "Ranged Damage": "Bolter",
+        "Ranged Hits": 2,
+        "Distance": 2,
+        "Active Ability Damage": ["Flame"],
+        "Active Abilities": ["BrazierOfHolyFire"],
+        "Passive Abilities": ["CondemnorStake"]
+    },
+    {
         "id": "adeptBossCelestine",
         "Name": "Celestine",
         "Melee Damage": "Power",
@@ -13135,6 +13163,15 @@
                 "ProgressionIndex": 15,
                 "Rank": 13,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 60,
+                "Damage": 4721,
+                "Armor": 5508,
+                "Health": 14950,
+                "ProgressionIndex": 17,
+                "Rank": 19,
+                "Stars": 12
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_astra_bullgryn_01.png",
@@ -13386,6 +13423,15 @@
                 "ProgressionIndex": 14,
                 "Rank": 12,
                 "Stars": 10
+            },
+            {
+                "AbilityLevel": 60,
+                "Damage": 4721,
+                "Armor": 2675,
+                "Health": 11802,
+                "ProgressionIndex": 17,
+                "Rank": 19,
+                "Stars": 12
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_astra_yarrick_01.png",
@@ -13789,6 +13835,15 @@
                 "ProgressionIndex": 5,
                 "Rank": 6,
                 "Stars": 4
+            },
+            {
+                "AbilityLevel": 60,
+                "Damage": 4406,
+                "Armor": 2675,
+                "Health": 15736,
+                "ProgressionIndex": 17,
+                "Rank": 19,
+                "Stars": 12
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_astra_dreir_01.png",
@@ -16113,13 +16168,13 @@
         "Traits": ["Parry", "RapidAssault"],
         "Stats": [
             {
-                "AbilityLevel": 55,
-                "Damage": 7884,
-                "Armor": 3154,
-                "Health": 12483,
-                "ProgressionIndex": 18,
-                "Rank": 18,
-                "Stars": 13
+                "AbilityLevel": 38,
+                "Damage": 2340,
+                "Armor": 936,
+                "Health": 3705,
+                "ProgressionIndex": 15,
+                "Rank": 13,
+                "Stars": 11
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_templ_brother_01.png",
@@ -16428,13 +16483,13 @@
         "Traits": ["FinalJustice", "Parry"],
         "Stats": [
             {
-                "AbilityLevel": 55,
-                "Damage": 4336,
-                "Armor": 2891,
-                "Health": 13140,
-                "ProgressionIndex": 18,
-                "Rank": 18,
-                "Stars": 13
+                "AbilityLevel": 44,
+                "Damage": 1921,
+                "Armor": 1281,
+                "Health": 5822,
+                "ProgressionIndex": 14,
+                "Rank": 15,
+                "Stars": 10
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_templ_ancient_01.png",
@@ -16537,12 +16592,12 @@
         "Stats": [
             {
                 "AbilityLevel": 55,
-                "Damage": 3285,
-                "Armor": 3285,
-                "Health": 14454,
-                "ProgressionIndex": 18,
+                "Damage": 3142,
+                "Armor": 3142,
+                "Health": 13826,
+                "ProgressionIndex": 17,
                 "Rank": 18,
-                "Stars": 13
+                "Stars": 12
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_templ_champion_01.png",
@@ -16667,13 +16722,13 @@
         "Traits": ["FinalJustice", "Parry"],
         "Stats": [
             {
-                "AbilityLevel": 55,
-                "Damage": 1971,
-                "Armor": 2891,
-                "Health": 12483,
-                "ProgressionIndex": 18,
-                "Rank": 18,
-                "Stars": 13
+                "AbilityLevel": 65,
+                "Damage": 3224,
+                "Armor": 4728,
+                "Health": 20418,
+                "ProgressionIndex": 19,
+                "Rank": 20,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_templ_helbrecht_01.png",
@@ -29289,12 +29344,39 @@
             },
             {
                 "AbilityLevel": 44,
+                "Damage": 573,
+                "Armor": 663,
+                "Health": 3567,
+                "ProgressionIndex": 13,
+                "Rank": 15,
+                "Stars": 9
+            },
+            {
+                "AbilityLevel": 44,
                 "Damage": 603,
                 "Armor": 698,
                 "Health": 3755,
                 "ProgressionIndex": 14,
                 "Rank": 15,
                 "Stars": 10
+            },
+            {
+                "AbilityLevel": 44,
+                "Damage": 633,
+                "Armor": 733,
+                "Health": 3943,
+                "ProgressionIndex": 15,
+                "Rank": 15,
+                "Stars": 11
+            },
+            {
+                "AbilityLevel": 44,
+                "Damage": 663,
+                "Armor": 768,
+                "Health": 4131,
+                "ProgressionIndex": 17,
+                "Rank": 15,
+                "Stars": 12
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_orkss_grot_02.png",
@@ -29742,6 +29824,24 @@
                 "ProgressionIndex": 19,
                 "Rank": 14,
                 "Stars": 14
+            },
+            {
+                "AbilityLevel": 44,
+                "Damage": 572,
+                "Armor": 663,
+                "Health": 2762,
+                "ProgressionIndex": 13,
+                "Rank": 15,
+                "Stars": 9
+            },
+            {
+                "AbilityLevel": 44,
+                "Damage": 602,
+                "Armor": 698,
+                "Health": 2908,
+                "ProgressionIndex": 14,
+                "Rank": 15,
+                "Stars": 10
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_orkss_grot_03.png",
@@ -31994,6 +32094,30 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 3083,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 3222,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 3362,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_ammobox_01.png",
@@ -32382,6 +32506,30 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 1798,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 1880,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 1962,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_oildrum_01.png"
@@ -32768,6 +32916,30 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 1565,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 1636,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 1707,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_expoildrum_01.png",
@@ -33202,6 +33374,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 529,
+                "Health": 2824,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 553,
+                "Health": 2952,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 577,
+                "Health": 3080,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_imperialcrate_01.png"
@@ -34489,6 +34688,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1038,
+                "Health": 5662,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1085,
+                "Health": 5919,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1132,
+                "Health": 6176,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_podrare_01.png"
@@ -34912,6 +35138,42 @@
                 "ProgressionIndex": 14,
                 "Rank": 14,
                 "Stars": 10
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1114,
+                "Health": 9521,
+                "ProgressionIndex": 15,
+                "Rank": 14,
+                "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1167,
+                "Health": 9974,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1220,
+                "Health": 10427,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1273,
+                "Health": 10880,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_podepic_01.png"
@@ -35344,6 +35606,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1237,
+                "Health": 11521,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1293,
+                "Health": 12045,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1349,
+                "Health": 12569,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_podlegendary_01.png"
@@ -36153,6 +36442,30 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 10200,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 10664,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 11128,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_strongbox_01.png"
@@ -36585,6 +36898,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 529,
+                "Health": 2824,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 553,
+                "Health": 2952,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 577,
+                "Health": 3080,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_imperialcrate_01.png"
@@ -37872,6 +38212,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1038,
+                "Health": 5662,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1085,
+                "Health": 5919,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1132,
+                "Health": 6176,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_podrare_01.png"
@@ -38295,6 +38662,42 @@
                 "ProgressionIndex": 14,
                 "Rank": 14,
                 "Stars": 10
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1114,
+                "Health": 9521,
+                "ProgressionIndex": 15,
+                "Rank": 14,
+                "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1167,
+                "Health": 9974,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1220,
+                "Health": 10427,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1273,
+                "Health": 10880,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_podepic_01.png"
@@ -38727,6 +39130,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1237,
+                "Health": 11521,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1293,
+                "Health": 12045,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1349,
+                "Health": 12569,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_podlegendary_01.png"
@@ -39536,6 +39966,30 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 10200,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 10664,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 11128,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_strongbox_01.png"
@@ -39968,6 +40422,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 529,
+                "Health": 2824,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 553,
+                "Health": 2952,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 577,
+                "Health": 3080,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_imperialcrate_01.png"
@@ -41255,6 +41736,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1038,
+                "Health": 5662,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1085,
+                "Health": 5919,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1132,
+                "Health": 6176,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_podrare_01.png"
@@ -41678,6 +42186,42 @@
                 "ProgressionIndex": 14,
                 "Rank": 14,
                 "Stars": 10
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1114,
+                "Health": 9521,
+                "ProgressionIndex": 15,
+                "Rank": 14,
+                "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1167,
+                "Health": 9974,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1220,
+                "Health": 10427,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1273,
+                "Health": 10880,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_podepic_01.png"
@@ -42110,6 +42654,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1237,
+                "Health": 11521,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1293,
+                "Health": 12045,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1349,
+                "Health": 12569,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_podlegendary_01.png"
@@ -42919,6 +43490,30 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 10200,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 10664,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "Health": 11128,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_strongbox_01.png"
@@ -43351,6 +43946,33 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1565,
+                "Health": 2555,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1636,
+                "Health": 2671,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Damage": 0,
+                "Armor": 1707,
+                "Health": 2787,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_fancybox_01.png"
@@ -43690,6 +44312,27 @@
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "ProgressionIndex": 17,
+                "Rank": 14,
+                "Stars": 12
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "ProgressionIndex": 18,
+                "Rank": 14,
+                "Stars": 13
+            },
+            {
+                "AbilityLevel": 41,
+                "Armor": 0,
+                "ProgressionIndex": 19,
+                "Rank": 14,
+                "Stars": 14
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_loots_coincrate_01.png"
@@ -49697,7 +50340,7 @@
         "Name": "Watcher",
         "Melee Damage": "",
         "Melee Hits": 0,
-        "Traits": ["Immune", "PermaDeath"],
+        "Traits": ["Immune", "PermaDeath", "NonAttacking"],
         "Stats": [
             {
                 "AbilityLevel": 1,
@@ -52102,16 +52745,16 @@
         "Passive Abilities": ["TerrorchemPoison"]
     },
     {
-        "id": "votanChampion_LHE",
-        "Name": "Kimm",
-        "Melee Damage": "Eviscerate",
-        "Melee Hits": 2,
-        "Traits": ["PrioritisedEfficiency", "RapidAssault", "Unstoppable"],
+        "id": "astarLibrarian_LHE",
+        "Name": "Reszan",
+        "Melee Damage": "Psychic",
+        "Melee Hits": 3,
+        "Traits": ["Psyker", "Infiltrate", "Camouflage"],
         "Stats": [
             {
                 "AbilityLevel": 8,
-                "Damage": 91,
-                "Armor": 79,
+                "Damage": 29,
+                "Armor": 50,
                 "Health": 282,
                 "ProgressionIndex": 2,
                 "Rank": 3,
@@ -52119,72 +52762,71 @@
             },
             {
                 "AbilityLevel": 17,
-                "Damage": 207,
-                "Armor": 181,
-                "Health": 647,
+                "Damage": 66,
+                "Armor": 116,
+                "Health": 656,
                 "ProgressionIndex": 5,
                 "Rank": 6,
                 "Stars": 4
             },
             {
                 "AbilityLevel": 26,
-                "Damage": 465,
-                "Armor": 407,
-                "Health": 1452,
+                "Damage": 146,
+                "Armor": 261,
+                "Health": 1434,
                 "ProgressionIndex": 8,
                 "Rank": 9,
                 "Stars": 6
             },
             {
                 "AbilityLevel": 35,
-                "Damage": 1026,
-                "Armor": 896,
-                "Health": 3203,
+                "Damage": 320,
+                "Armor": 577,
+                "Health": 3195,
                 "ProgressionIndex": 11,
                 "Rank": 12,
                 "Stars": 8
             },
             {
                 "AbilityLevel": 50,
-                "Damage": 3679,
-                "Armor": 3221,
-                "Health": 11499,
+                "Damage": 1149,
+                "Armor": 2069,
+                "Health": 11357,
                 "ProgressionIndex": 15,
                 "Rank": 17,
                 "Stars": 11
             },
             {
                 "AbilityLevel": 65,
-                "Damage": 5587,
-                "Armor": 4890,
-                "Health": 17461,
+                "Damage": 1745,
+                "Armor": 3142,
+                "Health": 17242,
                 "ProgressionIndex": 19,
                 "Rank": 20,
                 "Stars": 14
             }
         ],
-        "Icon": "snowprint_assets/characters/ui_image_portrait_votan_champion_01.png",
-        "Faction": "LeaguesOfVotann",
-        "Alliance": "Xenos",
-        "Movement": 2,
-        "Ranged Damage": "Bolter",
+        "Icon": "snowprint_assets/characters/ui_image_portrait_astar_librarian_01.png",
+        "Faction": "AdeptusAstartes",
+        "Alliance": "Imperial",
+        "Movement": 4,
+        "Ranged Damage": "Psychic",
         "Ranged Hits": 2,
         "Distance": 2,
-        "Active Ability Damage": ["DirectDamage", "Physical"],
-        "Active Abilities": ["MassDriverAccelerator"],
-        "Passive Abilities": ["ModifiedExoarmour"]
+        "Active Abilities": ["EnvelopingDarkness"],
+        "Passive Abilities": ["Shrouding"]
     },
     {
-        "id": "astarEradicator_LHE",
-        "Name": "Nubari",
-        "Melee Damage": "Melta",
-        "Melee Hits": 2,
-        "Traits": ["MkXGravis", "HeavyWeapon"],
+        "id": "necroOverlord_LHE",
+        "Name": "Anuphet",
+        "Melee Damage": "Energy",
+        "Melee Hits": 4,
+        "Traits": ["LivingMetal", "Mechanical", "Resilient"],
         "Stats": [
             {
                 "AbilityLevel": 8,
-                "Damage": 68,
-                "Armor": 50,
+                "Damage": 71,
+                "Armor": 59,
                 "Health": 311,
                 "ProgressionIndex": 2,
                 "Rank": 3,
@@ -52192,8 +52834,8 @@
             },
             {
                 "AbilityLevel": 17,
-                "Damage": 155,
-                "Armor": 116,
+                "Damage": 161,
+                "Armor": 136,
                 "Health": 721,
                 "ProgressionIndex": 5,
                 "Rank": 6,
@@ -52201,8 +52843,8 @@
             },
             {
                 "AbilityLevel": 26,
-                "Damage": 348,
-                "Armor": 261,
+                "Damage": 363,
+                "Armor": 305,
                 "Health": 1578,
                 "ProgressionIndex": 8,
                 "Rank": 9,
@@ -52210,8 +52852,8 @@
             },
             {
                 "AbilityLevel": 35,
-                "Damage": 769,
-                "Armor": 577,
+                "Damage": 801,
+                "Armor": 674,
                 "Health": 3515,
                 "ProgressionIndex": 11,
                 "Rank": 12,
@@ -52219,8 +52861,8 @@
             },
             {
                 "AbilityLevel": 50,
-                "Damage": 2759,
-                "Armor": 2069,
+                "Damage": 2875,
+                "Armor": 2414,
                 "Health": 12506,
                 "ProgressionIndex": 15,
                 "Rank": 17,
@@ -52228,24 +52870,23 @@
             },
             {
                 "AbilityLevel": 65,
-                "Damage": 4190,
-                "Armor": 3142,
+                "Damage": 4366,
+                "Armor": 3666,
                 "Health": 18987,
                 "ProgressionIndex": 19,
                 "Rank": 20,
                 "Stars": 14
             }
         ],
-        "Icon": "snowprint_assets/characters/ui_image_portrait_astar_eradicator_01.png",
-        "Faction": "AdeptusAstartes",
-        "Alliance": "Imperial",
-        "Movement": 2,
-        "Ranged Damage": "Melta",
-        "Ranged Hits": 2,
+        "Icon": "snowprint_assets/characters/ui_image_portrait_necro_overlord_01.png",
+        "Faction": "Necrons",
+        "Alliance": "Xenos",
+        "Movement": 3,
+        "Ranged Damage": "Energy",
+        "Ranged Hits": 3,
         "Distance": 2,
-        "Active Ability Damage": ["Melta"],
-        "Active Abilities": ["TotalObliteration"],
-        "Passive Abilities": ["CrucibleOfBattle"]
+        "Active Abilities": ["ResurrectionOrb"],
+        "Passive Abilities": ["MyWillBeDoneOverlord"]
     },
     {
         "id": "blackNpc1Bloodletter",
@@ -65048,13 +65689,22 @@
         "Traits": ["Mechanical", "Camouflage", "Infiltrate", "Unstoppable"],
         "Stats": [
             {
-                "AbilityLevel": 8,
-                "Damage": 71,
-                "Armor": 40,
-                "Health": 188,
-                "ProgressionIndex": 2,
-                "Rank": 3,
-                "Stars": 2
+                "AbilityLevel": 17,
+                "Damage": 162,
+                "Armor": 92,
+                "Health": 431,
+                "ProgressionIndex": 5,
+                "Rank": 6,
+                "Stars": 4
+            },
+            {
+                "AbilityLevel": 55,
+                "Damage": 3942,
+                "Armor": 2234,
+                "Health": 10512,
+                "ProgressionIndex": 18,
+                "Rank": 18,
+                "Stars": 13
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_admec_ruststalker_01.png",
@@ -65199,13 +65849,13 @@
         "Traits": ["Mechanical"],
         "Stats": [
             {
-                "AbilityLevel": 26,
-                "Damage": 423,
-                "Armor": 193,
-                "Health": 1028,
-                "ProgressionIndex": 8,
-                "Rank": 9,
-                "Stars": 6
+                "AbilityLevel": 8,
+                "Damage": 82,
+                "Armor": 38,
+                "Health": 200,
+                "ProgressionIndex": 2,
+                "Rank": 3,
+                "Stars": 2
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_admec_marshall_01.png",
@@ -65316,13 +65966,13 @@
         "Traits": ["Mechanical", "Mechanic", "Flying"],
         "Stats": [
             {
-                "AbilityLevel": 35,
-                "Damage": 630,
-                "Armor": 479,
-                "Health": 2396,
-                "ProgressionIndex": 10,
-                "Rank": 12,
-                "Stars": 7
+                "AbilityLevel": 26,
+                "Damage": 302,
+                "Armor": 230,
+                "Health": 1149,
+                "ProgressionIndex": 8,
+                "Rank": 9,
+                "Stars": 6
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_admec_manipulus_01.png",
@@ -65417,13 +66067,31 @@
         "Traits": ["Mechanical", "Mechanic"],
         "Stats": [
             {
-                "AbilityLevel": 44,
-                "Damage": 3057,
-                "Armor": 1100,
-                "Health": 5502,
+                "AbilityLevel": 41,
+                "Damage": 2325,
+                "Armor": 837,
+                "Health": 4185,
+                "ProgressionIndex": 14,
+                "Rank": 14,
+                "Stars": 10
+            },
+            {
+                "AbilityLevel": 50,
+                "Damage": 4791,
+                "Armor": 1725,
+                "Health": 8625,
                 "ProgressionIndex": 15,
-                "Rank": 15,
+                "Rank": 17,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 55,
+                "Damage": 6570,
+                "Armor": 2365,
+                "Health": 11826,
+                "ProgressionIndex": 18,
+                "Rank": 18,
+                "Stars": 13
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_admec_dominus_01.png",
@@ -65545,13 +66213,13 @@
         "Traits": ["Mechanical", "HeavyWeapon", "Overwatch", "Vehicle"],
         "Stats": [
             {
-                "AbilityLevel": 17,
-                "Damage": 135,
-                "Armor": 92,
-                "Health": 512,
-                "ProgressionIndex": 5,
-                "Rank": 6,
-                "Stars": 4
+                "AbilityLevel": 32,
+                "Damage": 533,
+                "Armor": 363,
+                "Health": 2026,
+                "ProgressionIndex": 11,
+                "Rank": 11,
+                "Stars": 8
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_admec_destroyer_01.png",
@@ -75175,6 +75843,15 @@
                 "ProgressionIndex": 14,
                 "Rank": 15,
                 "Stars": 10
+            },
+            {
+                "AbilityLevel": 55,
+                "Damage": 1708,
+                "Armor": 2102,
+                "Health": 11169,
+                "ProgressionIndex": 18,
+                "Rank": 18,
+                "Stars": 13
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_tauta_aunshi_01.png",
@@ -75779,6 +76456,15 @@
                 "ProgressionIndex": 15,
                 "Rank": 17,
                 "Stars": 11
+            },
+            {
+                "AbilityLevel": 35,
+                "Damage": 1068,
+                "Armor": 427,
+                "Health": 1736,
+                "ProgressionIndex": 11,
+                "Rank": 12,
+                "Stars": 8
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_tauta_marksman_01.png",
@@ -76675,6 +77361,15 @@
                 "ProgressionIndex": 18,
                 "Rank": 18,
                 "Stars": 13
+            },
+            {
+                "AbilityLevel": 26,
+                "Damage": 242,
+                "Armor": 242,
+                "Health": 1209,
+                "ProgressionIndex": 8,
+                "Rank": 9,
+                "Stars": 6
             }
         ],
         "Icon": "snowprint_assets/characters/ui_image_portrait_tauta_farsight_01.png",
@@ -81715,7 +82410,7 @@
                 "AbilityLevel": 1,
                 "Damage": 20,
                 "Armor": 25,
-                "Health": 95,
+                "Health": 90,
                 "ProgressionIndex": 0,
                 "Rank": 0,
                 "Stars": 0
@@ -81724,7 +82419,7 @@
                 "AbilityLevel": 3,
                 "Damage": 25,
                 "Armor": 31,
-                "Health": 119,
+                "Health": 113,
                 "ProgressionIndex": 0,
                 "Rank": 1,
                 "Stars": 0
@@ -81733,7 +82428,7 @@
                 "AbilityLevel": 3,
                 "Damage": 28,
                 "Armor": 34,
-                "Health": 131,
+                "Health": 124,
                 "ProgressionIndex": 1,
                 "Rank": 1,
                 "Stars": 1
@@ -81742,7 +82437,7 @@
                 "AbilityLevel": 5,
                 "Damage": 35,
                 "Armor": 43,
-                "Health": 164,
+                "Health": 155,
                 "ProgressionIndex": 1,
                 "Rank": 2,
                 "Stars": 1
@@ -81751,7 +82446,7 @@
                 "AbilityLevel": 8,
                 "Damage": 44,
                 "Armor": 54,
-                "Health": 205,
+                "Health": 194,
                 "ProgressionIndex": 1,
                 "Rank": 3,
                 "Stars": 1
@@ -81760,7 +82455,7 @@
                 "AbilityLevel": 8,
                 "Damage": 48,
                 "Armor": 59,
-                "Health": 224,
+                "Health": 212,
                 "ProgressionIndex": 2,
                 "Rank": 3,
                 "Stars": 2
@@ -81769,7 +82464,7 @@
                 "AbilityLevel": 11,
                 "Damage": 60,
                 "Armor": 74,
-                "Health": 280,
+                "Health": 265,
                 "ProgressionIndex": 3,
                 "Rank": 4,
                 "Stars": 2
@@ -81778,7 +82473,7 @@
                 "AbilityLevel": 14,
                 "Damage": 75,
                 "Armor": 93,
-                "Health": 351,
+                "Health": 332,
                 "ProgressionIndex": 3,
                 "Rank": 5,
                 "Stars": 2
@@ -81787,7 +82482,7 @@
                 "AbilityLevel": 14,
                 "Damage": 81,
                 "Armor": 101,
-                "Health": 380,
+                "Health": 360,
                 "ProgressionIndex": 4,
                 "Rank": 5,
                 "Stars": 3
@@ -81796,7 +82491,7 @@
                 "AbilityLevel": 17,
                 "Damage": 101,
                 "Armor": 126,
-                "Health": 476,
+                "Health": 451,
                 "ProgressionIndex": 4,
                 "Rank": 6,
                 "Stars": 3
@@ -81805,7 +82500,7 @@
                 "AbilityLevel": 17,
                 "Damage": 124,
                 "Armor": 155,
-                "Health": 586,
+                "Health": 555,
                 "ProgressionIndex": 8,
                 "Rank": 6,
                 "Stars": 6
@@ -81814,7 +82509,7 @@
                 "AbilityLevel": 20,
                 "Damage": 155,
                 "Armor": 194,
-                "Health": 734,
+                "Health": 695,
                 "ProgressionIndex": 8,
                 "Rank": 7,
                 "Stars": 6
@@ -81823,7 +82518,7 @@
                 "AbilityLevel": 23,
                 "Damage": 182,
                 "Armor": 228,
-                "Health": 862,
+                "Health": 816,
                 "ProgressionIndex": 7,
                 "Rank": 8,
                 "Stars": 5
@@ -81832,7 +82527,7 @@
                 "AbilityLevel": 23,
                 "Damage": 206,
                 "Armor": 258,
-                "Health": 977,
+                "Health": 925,
                 "ProgressionIndex": 10,
                 "Rank": 8,
                 "Stars": 7
@@ -81841,7 +82536,7 @@
                 "AbilityLevel": 23,
                 "Damage": 230,
                 "Armor": 288,
-                "Health": 1092,
+                "Health": 1034,
                 "ProgressionIndex": 13,
                 "Rank": 8,
                 "Stars": 9
@@ -81850,7 +82545,7 @@
                 "AbilityLevel": 26,
                 "Damage": 258,
                 "Armor": 323,
-                "Health": 1223,
+                "Health": 1158,
                 "ProgressionIndex": 10,
                 "Rank": 9,
                 "Stars": 7
@@ -81859,7 +82554,7 @@
                 "AbilityLevel": 26,
                 "Damage": 288,
                 "Armor": 361,
-                "Health": 1367,
+                "Health": 1294,
                 "ProgressionIndex": 13,
                 "Rank": 9,
                 "Stars": 9
@@ -81868,7 +82563,7 @@
                 "AbilityLevel": 29,
                 "Damage": 342,
                 "Armor": 428,
-                "Health": 1621,
+                "Health": 1535,
                 "ProgressionIndex": 11,
                 "Rank": 10,
                 "Stars": 8
@@ -81877,7 +82572,7 @@
                 "AbilityLevel": 29,
                 "Damage": 361,
                 "Armor": 452,
-                "Health": 1711,
+                "Health": 1620,
                 "ProgressionIndex": 13,
                 "Rank": 10,
                 "Stars": 9
@@ -81886,7 +82581,7 @@
                 "AbilityLevel": 32,
                 "Damage": 428,
                 "Armor": 536,
-                "Health": 2029,
+                "Health": 1921,
                 "ProgressionIndex": 11,
                 "Rank": 11,
                 "Stars": 8
@@ -81895,7 +82590,7 @@
                 "AbilityLevel": 32,
                 "Damage": 476,
                 "Armor": 596,
-                "Health": 2254,
+                "Health": 2134,
                 "ProgressionIndex": 14,
                 "Rank": 11,
                 "Stars": 10
@@ -81904,7 +82599,7 @@
                 "AbilityLevel": 35,
                 "Damage": 596,
                 "Armor": 746,
-                "Health": 2822,
+                "Health": 2672,
                 "ProgressionIndex": 14,
                 "Rank": 12,
                 "Stars": 10
@@ -81913,7 +82608,7 @@
                 "AbilityLevel": 35,
                 "Damage": 626,
                 "Armor": 783,
-                "Health": 2963,
+                "Health": 2806,
                 "ProgressionIndex": 15,
                 "Rank": 12,
                 "Stars": 11
@@ -81922,7 +82617,7 @@
                 "AbilityLevel": 38,
                 "Damage": 746,
                 "Armor": 934,
-                "Health": 3533,
+                "Health": 3346,
                 "ProgressionIndex": 14,
                 "Rank": 13,
                 "Stars": 10
@@ -81931,7 +82626,7 @@
                 "AbilityLevel": 38,
                 "Damage": 783,
                 "Armor": 981,
-                "Health": 3710,
+                "Health": 3513,
                 "ProgressionIndex": 15,
                 "Rank": 13,
                 "Stars": 11
@@ -81940,7 +82635,7 @@
                 "AbilityLevel": 41,
                 "Damage": 934,
                 "Armor": 1170,
-                "Health": 4424,
+                "Health": 4189,
                 "ProgressionIndex": 14,
                 "Rank": 14,
                 "Stars": 10
@@ -81949,7 +82644,7 @@
                 "AbilityLevel": 41,
                 "Damage": 981,
                 "Armor": 1229,
-                "Health": 4645,
+                "Health": 4398,
                 "ProgressionIndex": 15,
                 "Rank": 14,
                 "Stars": 11
@@ -81958,7 +82653,7 @@
                 "AbilityLevel": 44,
                 "Damage": 1170,
                 "Armor": 1465,
-                "Health": 5539,
+                "Health": 5244,
                 "ProgressionIndex": 14,
                 "Rank": 15,
                 "Stars": 10
@@ -81967,7 +82662,7 @@
                 "AbilityLevel": 44,
                 "Damage": 1229,
                 "Armor": 1538,
-                "Health": 5816,
+                "Health": 5506,
                 "ProgressionIndex": 15,
                 "Rank": 15,
                 "Stars": 11
@@ -81976,7 +82671,7 @@
                 "AbilityLevel": 47,
                 "Damage": 1465,
                 "Armor": 1834,
-                "Health": 6935,
+                "Health": 6565,
                 "ProgressionIndex": 14,
                 "Rank": 16,
                 "Stars": 10
@@ -81985,7 +82680,7 @@
                 "AbilityLevel": 47,
                 "Damage": 1538,
                 "Armor": 1926,
-                "Health": 7282,
+                "Health": 6893,
                 "ProgressionIndex": 15,
                 "Rank": 16,
                 "Stars": 11
@@ -81994,7 +82689,7 @@
                 "AbilityLevel": 50,
                 "Damage": 1834,
                 "Armor": 2297,
-                "Health": 8683,
+                "Health": 8219,
                 "ProgressionIndex": 14,
                 "Rank": 17,
                 "Stars": 10
@@ -82003,7 +82698,7 @@
                 "AbilityLevel": 50,
                 "Damage": 1926,
                 "Armor": 2412,
-                "Health": 9117,
+                "Health": 8630,
                 "ProgressionIndex": 15,
                 "Rank": 17,
                 "Stars": 11
@@ -82012,7 +82707,7 @@
                 "AbilityLevel": 52,
                 "Damage": 2411,
                 "Armor": 3020,
-                "Health": 11414,
+                "Health": 10805,
                 "ProgressionIndex": 16,
                 "Rank": 18,
                 "Stars": 11
@@ -82021,7 +82716,7 @@
                 "AbilityLevel": 53,
                 "Damage": 2526,
                 "Armor": 3164,
-                "Health": 11958,
+                "Health": 11320,
                 "ProgressionIndex": 17,
                 "Rank": 18,
                 "Stars": 12
@@ -82030,7 +82725,7 @@
                 "AbilityLevel": 54,
                 "Damage": 2641,
                 "Armor": 3308,
-                "Health": 12502,
+                "Health": 11835,
                 "ProgressionIndex": 18,
                 "Rank": 18,
                 "Stars": 13
@@ -82039,7 +82734,7 @@
                 "AbilityLevel": 55,
                 "Damage": 2756,
                 "Armor": 3452,
-                "Health": 13046,
+                "Health": 12350,
                 "ProgressionIndex": 19,
                 "Rank": 18,
                 "Stars": 14
@@ -82048,7 +82743,7 @@
                 "AbilityLevel": 57,
                 "Damage": 3019,
                 "Armor": 3782,
-                "Health": 14292,
+                "Health": 13529,
                 "ProgressionIndex": 16,
                 "Rank": 19,
                 "Stars": 11
@@ -82057,7 +82752,7 @@
                 "AbilityLevel": 58,
                 "Damage": 3163,
                 "Armor": 3962,
-                "Health": 14973,
+                "Health": 14173,
                 "ProgressionIndex": 17,
                 "Rank": 19,
                 "Stars": 12
@@ -82066,7 +82761,7 @@
                 "AbilityLevel": 59,
                 "Damage": 3307,
                 "Armor": 4142,
-                "Health": 15654,
+                "Health": 14817,
                 "ProgressionIndex": 18,
                 "Rank": 19,
                 "Stars": 13
@@ -82075,7 +82770,7 @@
                 "AbilityLevel": 60,
                 "Damage": 3451,
                 "Armor": 4322,
-                "Health": 16335,
+                "Health": 15461,
                 "ProgressionIndex": 19,
                 "Rank": 19,
                 "Stars": 14
@@ -82084,7 +82779,7 @@
                 "AbilityLevel": 62,
                 "Damage": 3781,
                 "Armor": 4735,
-                "Health": 17895,
+                "Health": 16938,
                 "ProgressionIndex": 16,
                 "Rank": 20,
                 "Stars": 11
@@ -82093,7 +82788,7 @@
                 "AbilityLevel": 63,
                 "Damage": 3961,
                 "Armor": 4960,
-                "Health": 18747,
+                "Health": 17745,
                 "ProgressionIndex": 17,
                 "Rank": 20,
                 "Stars": 12
@@ -82102,7 +82797,7 @@
                 "AbilityLevel": 64,
                 "Damage": 4141,
                 "Armor": 5185,
-                "Health": 19599,
+                "Health": 18552,
                 "ProgressionIndex": 18,
                 "Rank": 20,
                 "Stars": 13
@@ -82111,7 +82806,7 @@
                 "AbilityLevel": 65,
                 "Damage": 4321,
                 "Armor": 5410,
-                "Health": 20451,
+                "Health": 19359,
                 "ProgressionIndex": 19,
                 "Rank": 20,
                 "Stars": 14
@@ -84069,15 +84764,15 @@
     },
     {
         "id": "astarNpcEradiccator",
-        "Name": "Nubari",
-        "Melee Damage": "Melta",
-        "Melee Hits": 2,
-        "Traits": ["MkXGravis", "HeavyWeapon"],
+        "Name": "Anuphet",
+        "Melee Damage": "Energy",
+        "Melee Hits": 4,
+        "Traits": ["LivingMetal", "Mechanical", "Resilient"],
         "Stats": [
             {
                 "AbilityLevel": 3,
-                "Damage": 33,
-                "Armor": 25,
+                "Damage": 34,
+                "Armor": 29,
                 "Health": 124,
                 "ProgressionIndex": 1,
                 "Rank": 1,
@@ -84085,8 +84780,8 @@
             },
             {
                 "AbilityLevel": 5,
-                "Damage": 41,
-                "Armor": 31,
+                "Damage": 43,
+                "Armor": 36,
                 "Health": 155,
                 "ProgressionIndex": 1,
                 "Rank": 2,
@@ -84094,8 +84789,8 @@
             },
             {
                 "AbilityLevel": 8,
-                "Damage": 57,
-                "Armor": 42,
+                "Damage": 59,
+                "Armor": 49,
                 "Health": 212,
                 "ProgressionIndex": 2,
                 "Rank": 3,
@@ -84103,8 +84798,8 @@
             },
             {
                 "AbilityLevel": 8,
-                "Damage": 61,
-                "Armor": 46,
+                "Damage": 64,
+                "Armor": 54,
                 "Health": 230,
                 "ProgressionIndex": 4,
                 "Rank": 3,
@@ -84112,8 +84807,8 @@
             },
             {
                 "AbilityLevel": 11,
-                "Damage": 77,
-                "Armor": 57,
+                "Damage": 80,
+                "Armor": 67,
                 "Health": 287,
                 "ProgressionIndex": 4,
                 "Rank": 4,
@@ -84121,8 +84816,8 @@
             },
             {
                 "AbilityLevel": 11,
-                "Damage": 83,
-                "Armor": 62,
+                "Damage": 86,
+                "Armor": 72,
                 "Health": 310,
                 "ProgressionIndex": 5,
                 "Rank": 4,
@@ -84130,8 +84825,8 @@
             },
             {
                 "AbilityLevel": 14,
-                "Damage": 103,
-                "Armor": 78,
+                "Damage": 108,
+                "Armor": 90,
                 "Health": 388,
                 "ProgressionIndex": 6,
                 "Rank": 5,
@@ -84139,8 +84834,8 @@
             },
             {
                 "AbilityLevel": 17,
-                "Damage": 139,
-                "Armor": 104,
+                "Damage": 144,
+                "Armor": 121,
                 "Health": 520,
                 "ProgressionIndex": 7,
                 "Rank": 6,
@@ -84148,8 +84843,8 @@
             },
             {
                 "AbilityLevel": 20,
-                "Damage": 185,
-                "Armor": 139,
+                "Damage": 193,
+                "Armor": 162,
                 "Health": 694,
                 "ProgressionIndex": 8,
                 "Rank": 7,
@@ -84157,8 +84852,8 @@
             },
             {
                 "AbilityLevel": 23,
-                "Damage": 232,
-                "Armor": 174,
+                "Damage": 241,
+                "Armor": 203,
                 "Health": 869,
                 "ProgressionIndex": 9,
                 "Rank": 8,
@@ -84166,8 +84861,8 @@
             },
             {
                 "AbilityLevel": 26,
-                "Damage": 308,
-                "Armor": 231,
+                "Damage": 321,
+                "Armor": 270,
                 "Health": 1156,
                 "ProgressionIndex": 10,
                 "Rank": 9,
@@ -84175,8 +84870,8 @@
             },
             {
                 "AbilityLevel": 29,
-                "Damage": 409,
-                "Armor": 307,
+                "Damage": 426,
+                "Armor": 358,
                 "Health": 1533,
                 "ProgressionIndex": 11,
                 "Rank": 10,
@@ -84184,8 +84879,8 @@
             },
             {
                 "AbilityLevel": 32,
-                "Damage": 540,
-                "Armor": 405,
+                "Damage": 563,
+                "Armor": 473,
                 "Health": 2026,
                 "ProgressionIndex": 13,
                 "Rank": 11,
@@ -84193,8 +84888,8 @@
             },
             {
                 "AbilityLevel": 35,
-                "Damage": 676,
-                "Armor": 507,
+                "Damage": 705,
+                "Armor": 592,
                 "Health": 2537,
                 "ProgressionIndex": 13,
                 "Rank": 12,
@@ -84202,8 +84897,8 @@
             },
             {
                 "AbilityLevel": 38,
-                "Damage": 847,
-                "Armor": 635,
+                "Damage": 882,
+                "Armor": 741,
                 "Health": 3176,
                 "ProgressionIndex": 13,
                 "Rank": 13,
@@ -84211,8 +84906,8 @@
             },
             {
                 "AbilityLevel": 41,
-                "Damage": 1116,
-                "Armor": 837,
+                "Damage": 1163,
+                "Armor": 977,
                 "Health": 4185,
                 "ProgressionIndex": 14,
                 "Rank": 14,
@@ -84220,8 +84915,8 @@
             },
             {
                 "AbilityLevel": 44,
-                "Damage": 1397,
-                "Armor": 1048,
+                "Damage": 1456,
+                "Armor": 1223,
                 "Health": 5240,
                 "ProgressionIndex": 14,
                 "Rank": 15,
@@ -84229,8 +84924,8 @@
             },
             {
                 "AbilityLevel": 50,
-                "Damage": 2300,
-                "Armor": 1725,
+                "Damage": 2396,
+                "Armor": 2012,
                 "Health": 8625,
                 "ProgressionIndex": 15,
                 "Rank": 17,
@@ -84238,8 +84933,8 @@
             },
             {
                 "AbilityLevel": 55,
-                "Damage": 3017,
-                "Armor": 2262,
+                "Damage": 3142,
+                "Armor": 2639,
                 "Health": 11312,
                 "ProgressionIndex": 17,
                 "Rank": 18,
@@ -84247,23 +84942,22 @@
             },
             {
                 "AbilityLevel": 60,
-                "Damage": 3777,
-                "Armor": 2833,
+                "Damage": 3934,
+                "Armor": 3305,
                 "Health": 14163,
                 "ProgressionIndex": 17,
                 "Rank": 19,
                 "Stars": 12
             }
         ],
-        "Icon": "snowprint_assets/characters/ui_image_portrait_astar_eradicator_01.png",
-        "Faction": "AdeptusAstartes",
-        "Alliance": "Imperial",
-        "Movement": 2,
-        "Ranged Damage": "Melta",
-        "Ranged Hits": 2,
+        "Icon": "snowprint_assets/characters/ui_image_portrait_necro_overlord_01.png",
+        "Faction": "Necrons",
+        "Alliance": "Xenos",
+        "Movement": 3,
+        "Ranged Damage": "Energy",
+        "Ranged Hits": 3,
         "Distance": 2,
-        "Active Ability Damage": ["Melta"],
-        "Active Abilities": ["TotalObliteration"],
-        "Passive Abilities": ["CrucibleOfBattle"]
+        "Active Abilities": ["ResurrectionOrb"],
+        "Passive Abilities": ["MyWillBeDoneOverlord"]
     }
 ]

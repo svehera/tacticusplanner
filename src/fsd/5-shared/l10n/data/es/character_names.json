@@ -263,6 +263,12 @@
         "name": "Gran mariscal Helbrecht",
         "title": "Gran mariscal de los Templarios Negros"
     },
+    "templGrimaldus": {
+        "extraShortName": "Grimaldus",
+        "shortName": "Capellán Grimaldus",
+        "name": "Capellán Merek Grimaldus",
+        "title": "Gran Capellán de los Templarios Negros"
+    },
     "eldarRanger": {
         "extraShortName": "Calandis",
         "shortName": "Calandis",
@@ -712,6 +718,12 @@
         "shortName": "Obael",
         "name": "Obael",
         "title": "Exterminador de los Vigías de la Muerte"
+    },
+    "astarLibrarian": {
+        "extraShortName": "Reszan",
+        "shortName": "Reszan",
+        "name": "Reszan Moradus",
+        "title": "Bibliotecario con armadura Phobos"
     },
     "lostaFearmonger": {
         "extraShortName": "Daras",

@@ -263,6 +263,12 @@
         "name": "Grand Sénéchal Helbrecht",
         "title": "Haut maréchal des Black Templars"
     },
+    "templGrimaldus": {
+        "extraShortName": "Grimaldus",
+        "shortName": "Chapelain Grimaldus",
+        "name": "Chapelain Merek Grimaldus",
+        "title": "Grand Chapelain des Black Templars"
+    },
     "eldarRanger": {
         "extraShortName": "Calandis",
         "shortName": "Calandis",
@@ -712,6 +718,12 @@
         "shortName": "Obael",
         "name": "Obael",
         "title": "Terminator de la Deathwatch"
+    },
+    "astarLibrarian": {
+        "extraShortName": "Reszan",
+        "shortName": "Reszan",
+        "name": "Reszan Moradus",
+        "title": "Archiviste en Armure Phobos"
     },
     "lostaFearmonger": {
         "extraShortName": "Daras",

@@ -763,7 +763,7 @@
                         "originalPriceMercadoId": "",
                         "visualId": "template_offer",
                         "segment": "specialOffer",
-                        "realMoneyProductId": "product_homescreen_event_squig_smash_tier_low_bundle_v2"
+                        "realMoneyProductId": "product_homescreen_event_squig_smash_tier_low_bundle_v3"
                     },
                     "realMoneyProduct": {
                         "category": "HSE Offers",
@@ -771,12 +771,7 @@
                         "nativeStoreProductId": "com.snowprintstudios.tacticus.iap.offer_01999",
                         "price": 1999,
                         "mercadoId": "offer_01999",
-                        "rewards": [
-                            "tieredRewardPoints_squig_smash_tier_low:30",
-                            "summoningToken:5",
-                            "specialSummoningToken:5",
-                            "gems:100"
-                        ]
+                        "rewards": ["tieredRewardPoints_squig_smash_tier_low:30", "summoningToken:10", "gems:400"]
                     }
                 },
                 "offer_homescreen_event_squig_smash_tier_low_playmore": {
@@ -828,6 +823,269 @@
                         "price": 399,
                         "mercadoId": "offer_00399",
                         "rewards": ["tieredRewardPoints_squig_smash_tier_low:20", "gems:500"]
+                    }
+                }
+            },
+            "descriptions": [
+                "<i>Squig Smash</i> is here",
+                "Defeat Squigs, gain Squig Teef and claim exclusive rewards!",
+                "During this event, Arena, Onslaught and Salvage Run battles start with {[nrOfSummons]} enemy Squigs and spawn {[nrOfSummons_2]} additional Squigs whenever a new enemy wave spawns.",
+                "Each time you defeat a Squig throughout the game, you gain <style=\"HSE_Points_SquigTeef\">1 Squig Toof</style>."
+            ]
+        },
+        "default": {
+            "liveEventConfig": {
+                "eventType": "homeScreenEvent",
+                "eventName": "squig_smash",
+                "subtitleLocaKey": "",
+                "titleLocaKey": "",
+                "previewTitleLocaKey": "HomeScreenEvents/HomeScreenEvent_squig_smash_Interstitial_Header",
+                "visualId": "homescreenevent_squig_smash",
+                "offerId": "",
+                "shortDescriptionLocaKey": "",
+                "longDescriptionLocaKey": "",
+                "removalDelayAfterPurchase": "",
+                "previewSubtitleLocaKey": "HomeScreenEvents/HomeScreenEvent_squig_smash_Interstitial_Description",
+                "eventId": "squig_smash",
+                "rewardProgressId": "hse_squig_smash",
+                "theme": "squig_smash",
+                "tradeInResourceCurrency": "gold",
+                "tradeInResourceAmountPerPoint": 150,
+                "endRewardTitle": "Inbox/SeasonalEvent_UnclaimedRewards_Title",
+                "endRewardBody": "Inbox/SeasonalEvent_UnclaimedRewards_Body",
+                "endRewardSender": "Inbox/Sender_Tacticus",
+                "endRewardValidFor": {
+                    "seconds": 0,
+                    "minutes": 0,
+                    "hours": 0,
+                    "days": 1
+                },
+                "initialOfferIds": [
+                    "offer_homescreen_event_squig_smash_bundle",
+                    "offer_homescreen_event_squig_smash_playmore",
+                    "offer_homescreen_event_squig_smash_booster"
+                ],
+                "modifiers": [
+                    {
+                        "type": "battleEnvironmentAbility",
+                        "abilityId": "EnvSquigSmash",
+                        "locaKey": "HomeScreenEvents/Modifier_battleEnvironmentAbility_squig_smash_Description_2",
+                        "gameModeRestrictions": {
+                            "allowed": ["PvP", "TreasureBeach", "Waves"]
+                        }
+                    }
+                ],
+                "trackers": [
+                    {
+                        "type": "killUnits",
+                        "scope": "personal",
+                        "points": 1,
+                        "unitId": "orksNpc7Squig",
+                        "locaKey": "HomeScreenEvents/Tracker_killunits_squig_smash_Description_2",
+                        "gameModeRestrictions": {
+                            "allowed": [
+                                "PvP",
+                                "TreasureBeach",
+                                "Waves",
+                                "SyncPVP",
+                                "MachinesOfWarEvent",
+                                "GuildWars",
+                                "LinearHeroEvent",
+                                "Survival",
+                                "LegendaryEvent"
+                            ]
+                        }
+                    }
+                ],
+                "unlockRequirements": {
+                    "PowerLevel": 7
+                }
+            },
+            "tieredProgressRewards": [
+                {
+                    "requiredProgress": 5,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:5"
+                },
+                {
+                    "requiredProgress": 15,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:5"
+                },
+                {
+                    "requiredProgress": 25,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:5"
+                },
+                {
+                    "requiredProgress": 35,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:5"
+                },
+                {
+                    "requiredProgress": 50,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:10"
+                },
+                {
+                    "requiredProgress": 65,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:10"
+                },
+                {
+                    "requiredProgress": 80,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:10"
+                },
+                {
+                    "requiredProgress": 95,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:10"
+                },
+                {
+                    "requiredProgress": 115,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:15"
+                },
+                {
+                    "requiredProgress": 135,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:15"
+                },
+                {
+                    "requiredProgress": 155,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:20"
+                },
+                {
+                    "requiredProgress": 180,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:25"
+                },
+                {
+                    "requiredProgress": 205,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:30"
+                },
+                {
+                    "requiredProgress": 170,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:35"
+                },
+                {
+                    "requiredProgress": 215,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:40"
+                },
+                {
+                    "requiredProgress": 270,
+                    "chestRewardId": "summoningToken"
+                },
+                {
+                    "requiredProgress": 335,
+                    "chestRewardId": "seasonalEventCurrencyHolidays2026:50"
+                },
+                {
+                    "requiredProgress": 50,
+                    "chestRewardId": "gold:3000",
+                    "endless": true
+                }
+            ],
+            "abilities": {
+                "EnvSquigSmash": {
+                    "ability": {
+                        "upgrades": null,
+                        "variables": {
+                            "summonHp": [
+                                65, 78, 91, 104, 117, 132, 147, 162, 177, 192, 207, 222, 237, 252, 267, 281, 296, 311,
+                                326, 341, 361, 389, 449, 508, 567, 626, 685, 744, 803, 863, 922, 981, 1040, 1099, 1158,
+                                1217, 1277, 1336, 1395, 1478, 1595, 1718, 1851, 1997, 2265, 2532, 2799, 3066, 3333,
+                                3600, 3640, 3689, 3738, 3803, 3868, 3933, 3998, 4079, 4160, 4241, 4339, 4436, 4534,
+                                4631, 4729
+                            ],
+                            "summonDmg": [
+                                24, 29, 34, 38, 43, 49, 54, 60, 65, 71, 76, 82, 87, 93, 98, 104, 109, 115, 120, 126,
+                                133, 144, 166, 187, 209, 231, 253, 275, 297, 318, 340, 362, 384, 406, 428, 450, 471,
+                                493, 515, 546, 589, 634, 683, 738, 836, 935, 1033, 1132, 1231, 1330, 1344, 1362, 1380,
+                                1404, 1428, 1452, 1476, 1506, 1536, 1566, 1602, 1638, 1674, 1710, 1746
+                            ],
+                            "summonArmor": [
+                                15, 18, 21, 24, 27, 30, 34, 37, 41, 44, 48, 51, 55, 58, 62, 65, 68, 72, 75, 79, 83, 90,
+                                104, 117, 131, 144, 158, 172, 185, 199, 213, 226, 240, 254, 267, 281, 295, 308, 322,
+                                341, 368, 396, 427, 461, 523, 584, 646, 708, 769, 831, 840, 851, 863, 878, 893, 908,
+                                923, 941, 960, 979, 1001, 1024, 1046, 1069, 1091
+                            ]
+                        },
+                        "constants": {
+                            "nrOfSummons": "3",
+                            "nrOfSummons_2": "2",
+                            "unitId": "orksNpcHSESquig"
+                        },
+                        "variablesAffectedByRarityBonus": ["summonHp", "summonDmg", "summonArmor"]
+                    },
+                    "powerModifier": {
+                        "baseMultiplier": 100
+                    }
+                }
+            },
+            "offers": {
+                "offer_homescreen_event_squig_smash_bundle": {
+                    "offer": {
+                        "offerId": "offer_homescreen_event_squig_smash_bundle",
+                        "conditions": {
+                            "needsAssetBundlesDownloaded": true
+                        },
+                        "interstitialPriority": 3100,
+                        "interstitialInterval": 86400,
+                        "maxPurchases": 2,
+                        "originalPriceMercadoId": "",
+                        "visualId": "template_offer",
+                        "segment": "specialOffer",
+                        "realMoneyProductId": "product_homescreen_event_squig_smash_bundle"
+                    },
+                    "realMoneyProduct": {
+                        "category": "HSE Offers",
+                        "nativeStoreProductType": "Consumable",
+                        "nativeStoreProductId": "com.snowprintstudios.tacticus.iap.offer_02399",
+                        "price": 2399,
+                        "mercadoId": "offer_02399",
+                        "rewards": ["tieredRewardPoints_squig_smash:70", "summoningToken:10", "gems:500"]
+                    }
+                },
+                "offer_homescreen_event_squig_smash_playmore": {
+                    "offer": {
+                        "offerId": "offer_homescreen_event_squig_smash_playmore",
+                        "conditions": {
+                            "needsAssetBundlesDownloaded": true
+                        },
+                        "interstitialPriority": 7900,
+                        "interstitialInterval": 86400,
+                        "maxPurchases": 3,
+                        "originalPriceMercadoId": "",
+                        "visualId": "template_offer",
+                        "segment": "specialOffer",
+                        "realMoneyProductId": "product_homescreen_event_squig_smash_playmore"
+                    },
+                    "realMoneyProduct": {
+                        "category": "HSE Offers",
+                        "nativeStoreProductType": "Consumable",
+                        "nativeStoreProductId": "com.snowprintstudios.tacticus.iap.offer_00999",
+                        "price": 999,
+                        "mercadoId": "offer_00999",
+                        "rewards": [
+                            "tieredRewardPoints_squig_smash:30",
+                            "stamina_waves:2",
+                            "stamina_treasureBeach:2",
+                            "gems:100"
+                        ]
+                    }
+                },
+                "offer_homescreen_event_squig_smash_booster": {
+                    "offer": {
+                        "offerId": "offer_homescreen_event_squig_smash_booster",
+                        "conditions": {
+                            "needsAssetBundlesDownloaded": true
+                        },
+                        "interstitialPriority": 2000,
+                        "interstitialInterval": 86400,
+                        "maxPurchases": 3,
+                        "originalPriceMercadoId": "",
+                        "visualId": "template_offer",
+                        "segment": "specialOffer",
+                        "realMoneyProductId": "product_homescreen_event_squig_smash_booster"
+                    },
+                    "realMoneyProduct": {
+                        "category": "HSE Offers",
+                        "nativeStoreProductType": "Consumable",
+                        "nativeStoreProductId": "com.snowprintstudios.tacticus.iap.offer_00799",
+                        "price": 799,
+                        "mercadoId": "offer_00799",
+                        "rewards": ["tieredRewardPoints_squig_smash:20", "gems:1000"]
                     }
                 }
             },

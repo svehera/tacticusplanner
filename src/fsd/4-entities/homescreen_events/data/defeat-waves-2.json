@@ -527,7 +527,7 @@
                         "originalPriceMercadoId": "",
                         "visualId": "template_offer",
                         "segment": "specialOffer",
-                        "realMoneyProductId": "product_homescreen_event_defeat_waves_2_tier_low_bundle_v3"
+                        "realMoneyProductId": "product_homescreen_event_defeat_waves_2_tier_low_bundle_v4"
                     },
                     "realMoneyProduct": {
                         "category": "HSE Offers",
@@ -535,12 +535,7 @@
                         "nativeStoreProductId": "com.snowprintstudios.tacticus.iap.offer_01999",
                         "price": 1999,
                         "mercadoId": "offer_01999",
-                        "rewards": [
-                            "tieredRewardPoints_defeat_waves_2_tier_low:40",
-                            "summoningToken:5",
-                            "specialSummoningToken:5",
-                            "gems:100"
-                        ]
+                        "rewards": ["tieredRewardPoints_defeat_waves_2_tier_low:40", "summoningToken:10", "gems:400"]
                     }
                 },
                 "offer_homescreen_event_defeat_waves_2_tier_low_playmore": {

@@ -1,0 +1,16 @@
+{
+    "id": "sp_spec_banner_onboarding",
+    "title": "Tactician's Journey Requisition",
+    "tagline": "Higher drop chances for these iconic units to support you on your journey!",
+    "featuredUnits": [
+        "tauMarksman",
+        "bloodTerminator",
+        "deathBlightbringer",
+        "ultraTitus",
+        "darkaAzrael",
+        "blackForgefiend"
+    ],
+    "unlockRequirement": {
+        "PowerLevel": 15
+    }
+}

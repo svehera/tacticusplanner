@@ -2046,6 +2046,50 @@
         }
     },
     {
+        "id": "templGrimaldus",
+        "name": "Grimaldus",
+        "faction": "BlackTemplars",
+        "alliance": "Imperial",
+        "movement": 3,
+        "activeAbilityId": "PsalmOfRemorselessPersecution",
+        "passiveAbilityIds": "LitaniesOfTheDevout",
+        "traits": ["Hero", "FinalJustice", "Parry", "Terrifying"],
+        "itemSlots": ["I_Crit", "I_Block", "I_Booster_Crit"],
+        "relicSlot": 2,
+        "initialStats": {
+            "damage": 20,
+            "armor": 21,
+            "health": 100,
+            "initialProgressionIndex": 12
+        },
+        "statIncreases": [
+            [13, 13, 3, 3, 3, 3],
+            [16, 16, 2, 3, 3, 3],
+            [15, 23, 4, 4, 4, 4],
+            [30, 20, 5, 5, 4, 7],
+            [21, 41, 8, 5, 8, 5],
+            [51, 26, 6, 9, 8, 8],
+            [49, 49, 11, 8, 10, 10],
+            [67, 54, 9, 16, 11, 15],
+            [57, 95, 17, 13, 18, 14],
+            [106, 84, 21, 17, 20, 20],
+            [120, 120, 26, 22, 25, 25],
+            [135, 162, 27, 33, 29, 34],
+            [187, 187, 34, 40, 39, 39],
+            [234, 234, 47, 47, 49, 49],
+            [293, 293, 59, 59, 62, 62],
+            [367, 367, 73, 73, 77, 77],
+            [459, 459, 92, 92, 96, 96],
+            [250, 250, 54, 46, 57, 48],
+            [269, 231, 54, 46, 57, 48],
+            [222, 278, 44, 56, 47, 58]
+        ],
+        "meleeAttack": {
+            "hitCount": 4,
+            "pierce": "Power"
+        }
+    },
+    {
         "id": "eldarRanger",
         "name": "Calandis",
         "faction": "Aeldari",
@@ -4473,7 +4517,7 @@
         "passiveAbilityIds": "SpiritualLeader",
         "traits": ["Hero", "Ambush", "Psyker"],
         "itemSlots": ["I_Crit", "I_Block", "I_Booster_Block"],
-        "relicSlot": 0,
+        "relicSlot": 2,
         "initialStats": {
             "damage": 15,
             "armor": 11,
@@ -5485,7 +5529,7 @@
         "activeAbilityId": "DeathwatchTactics",
         "passiveAbilityIds": "FeastOfTheUltimateWarrior",
         "traits": ["Hero", "TerminatorArmour", "TeleportStrike", "CrushingStrike", "FinalJustice"],
-        "itemSlots": ["I_Crit", "I_Block", "I_Booster_Crit"],
+        "itemSlots": ["I_Crit", "I_Block", "I_Booster_Block"],
         "relicSlot": 2,
         "initialStats": {
             "damage": 24,
@@ -5522,6 +5566,55 @@
         "rangedAttack": {
             "hitCount": 4,
             "pierce": "Bolter",
+            "range": 2
+        }
+    },
+    {
+        "id": "astarLibrarian",
+        "name": "Reszan",
+        "faction": "AdeptusAstartes",
+        "alliance": "Imperial",
+        "movement": 4,
+        "activeAbilityId": "EnvelopingDarkness",
+        "passiveAbilityIds": "Shrouding",
+        "traits": ["Hero", "Psyker", "Infiltrate", "Camouflage"],
+        "itemSlots": ["I_Crit", "I_Defensive", "I_Booster_Crit"],
+        "relicSlot": 2,
+        "initialStats": {
+            "damage": 10,
+            "armor": 18,
+            "health": 80,
+            "initialProgressionIndex": 6
+        },
+        "statIncreases": [
+            [10, 10, 2, 2, 3, 3],
+            [13, 13, 1, 1, 2, 2],
+            [12, 19, 2, 2, 4, 4],
+            [24, 16, 3, 3, 3, 5],
+            [16, 33, 3, 2, 7, 4],
+            [41, 21, 3, 5, 7, 7],
+            [39, 39, 5, 4, 9, 9],
+            [54, 43, 5, 8, 9, 13],
+            [46, 76, 8, 7, 15, 12],
+            [84, 68, 11, 8, 17, 17],
+            [96, 96, 13, 10, 22, 22],
+            [108, 130, 14, 16, 24, 29],
+            [150, 150, 17, 21, 34, 34],
+            [187, 187, 24, 24, 42, 42],
+            [234, 234, 29, 29, 53, 53],
+            [294, 294, 36, 36, 66, 66],
+            [367, 367, 46, 46, 82, 82],
+            [200, 200, 27, 23, 48, 42],
+            [215, 185, 27, 23, 48, 42],
+            [177, 222, 22, 28, 40, 50]
+        ],
+        "meleeAttack": {
+            "hitCount": 3,
+            "pierce": "Psychic"
+        },
+        "rangedAttack": {
+            "hitCount": 2,
+            "pierce": "Psychic",
             "range": 2
         }
     },
