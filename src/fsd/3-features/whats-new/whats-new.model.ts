@@ -19,4 +19,6 @@ export interface IReleaseNote {
     imagePath?: string;
     subPoints?: string[];
     images?: Array<{ path: string; size?: number }>;
+    /** A button under the note that runs an action the dialog's host provides. */
+    action?: 'meetV2';
 }
