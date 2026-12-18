@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { getGuildBossBoard, getUnitMapEncounters, layoutGuildBossBoard } from './guild-boss-boards';
 import { getGuildBossMapUrl } from './guild-boss-maps';
+import { getSetPrimeEncounters, getUnitSetId, guildBossData } from './guild-boss.service';
 
 describe('guild boss boards', () => {
     const board = getGuildBossBoard('GB_support_01')!;
@@ -39,5 +40,21 @@ describe('guild boss boards', () => {
             expect(getGuildBossBoard(item.boardId), item.boardId).toBeDefined();
             expect(getGuildBossMapUrl(item.boardId), item.boardId).toBeDefined();
         }
+    });
+
+    it('puts the boards the selected encounter is played on first and flags them', () => {
+        const config = guildBossData.guildBossSeasonDataConfigsGDTO.guild_boss_season_config_2;
+        const set = config.tiers
+            .flatMap(tier => tier.sets)
+            .find(item => item.encounters.some(encounter => encounter.boardId.includes('Magnus')));
+        const boss = set!.encounters.find(item => item.guildBossEncounterType === 'Boss')!;
+        const primes = getSetPrimeEncounters(set!.encounters);
+        const encounters = getUnitMapEncounters(getUnitSetId(boss.unitId), true, boss, primes);
+        const played = encounters.filter(item => item.played);
+        expect(played.map(item => item.boardId).toSorted()).toEqual(
+            [boss.boardId, ...primes.map(item => item.boardId)].toSorted()
+        );
+        expect(encounters.slice(0, played.length).every(item => item.played) || encounters[0].played).toBe(true);
+        expect(encounters.find(item => item.role === 'boss')?.boardId).toBe(boss.boardId);
     });
 });

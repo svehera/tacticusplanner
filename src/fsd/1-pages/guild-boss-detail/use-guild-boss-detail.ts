@@ -36,6 +36,8 @@ import type {
 } from '@/fsd/4-entities/guild_boss';
 
 export interface GuildBossDetailViewModel {
+    /** Season config the shown encounter belongs to. */
+    seasonId: string | undefined;
     unitSetId: string;
     isBoss: boolean;
     portraitUrl: string | undefined;
@@ -106,7 +108,13 @@ export function useGuildBossDetail(searchParams: URLSearchParams): GuildBossDeta
 
     // Exact progression-index match — every real encounter's row should show its own
     // real field enemies; only rows with no encounter at all fall back to "Unknown".
-    const exactLocation = findEncounterLocation(unitSetId, statIndex + 1);
+    const urlTier = searchParams.get('tier');
+    const urlSet = searchParams.get('set');
+    const exactLocation = findEncounterLocation(unitSetId, statIndex + 1, {
+        seasonId: searchParams.get('season') ?? undefined,
+        tier: urlTier === null ? undefined : Number(urlTier),
+        set: urlSet === null ? undefined : Number(urlSet),
+    });
     // Lenient fallbacks so Prime Modifiers still shows something reasonable even when
     // this exact row has no matching encounter: try the same rarity first, then fall
     // back to any known encounter at all (e.g. Lion has no Common/Uncommon/Rare fights,
@@ -159,6 +167,7 @@ export function useGuildBossDetail(searchParams: URLSearchParams): GuildBossDeta
 
     return {
         found: true,
+        seasonId: location?.seasonId,
         unitSetId,
         isBoss,
         portraitUrl,

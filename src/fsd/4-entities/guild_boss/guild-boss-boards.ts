@@ -78,6 +78,8 @@ export interface IUnitMapEncounter {
     role: 'boss' | 'prime';
     /** True when no season data lists enemies for this board; `encounter` is only a placeholder and its enemies and unit must not be shown. */
     enemiesAssumed?: boolean;
+    /** True for the board(s) this boss/prime is actually played on in the selected season slot. */
+    played?: boolean;
 }
 
 /**
@@ -88,7 +90,8 @@ export interface IUnitMapEncounter {
 export function getUnitMapEncounters(
     unitSetId: string,
     isBoss: boolean,
-    preferred?: GuildBossEncounter
+    preferred?: GuildBossEncounter,
+    playedPrimes: (GuildBossEncounter | undefined)[] = []
 ): IUnitMapEncounter[] {
     const own: IUnitMapEncounter[] = [];
     const primes: IUnitMapEncounter[] = [];
@@ -100,6 +103,8 @@ export function getUnitMapEncounters(
     };
 
     if (preferred) add(own, preferred, 'boss');
+    if (isBoss) for (const encounter of playedPrimes) if (encounter) add(primes, encounter, 'prime');
+    const playedKeys = new Set(seen);
     for (const config of Object.values(guildBossData.guildBossSeasonDataConfigsGDTO)) {
         for (const tier of config.tiers) {
             for (const set of tier.sets) {
@@ -135,6 +140,9 @@ export function getUnitMapEncounters(
     }
     const byBoard = (a: IUnitMapEncounter, b: IUnitMapEncounter) =>
         a.boardId.localeCompare(b.boardId, undefined, { numeric: true });
-    const first = preferred ? own.slice(0, 1) : [];
-    return [...first, ...own.slice(first.length).toSorted(byBoard), ...primes.toSorted(byBoard)];
+    const sortPlayedFirst = (list: IUnitMapEncounter[]) => {
+        const flagged = list.map(item => ({ ...item, played: playedKeys.has(`${item.role}:${item.boardId}`) }));
+        return [...flagged.filter(item => item.played), ...flagged.filter(item => !item.played).toSorted(byBoard)];
+    };
+    return [...sortPlayedFirst(own), ...sortPlayedFirst(primes)];
 }

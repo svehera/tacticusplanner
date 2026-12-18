@@ -22,6 +22,17 @@ export function getSeasonIds(): string[] {
     return guildBossData.guildBossSeasonConfigRotation;
 }
 
+/** The season config the live guild raid is running (the in-game season counter, 116, is separate from the config number). Update each time a new season starts. */
+export const CURRENT_GUILD_BOSS_SEASON = { configId: 'guild_boss_season_config_2', gameSeason: 116 } as const;
+
+/** Badge text for a season config: the in-game number for the current season ("Season 116 (Current)"), else the config number. */
+export function getSeasonBadgeLabel(seasonId: string): string {
+    if (seasonId === CURRENT_GUILD_BOSS_SEASON.configId)
+        return `Season ${CURRENT_GUILD_BOSS_SEASON.gameSeason} (Current)`;
+    const match = /(\d+)$/.exec(seasonId);
+    return match ? `Season ${match[1]}` : seasonId;
+}
+
 export function getSeasonConfig(seasonId: string): GuildBossSeasonConfig | undefined {
     return guildBossData.guildBossSeasonDataConfigsGDTO[seasonId];
 }
@@ -233,8 +244,34 @@ export function getEncountersAtPosition(
  * unique — the same boss can appear in multiple season/tier/set slots. `tier`/`set` are array indices
  * into `GuildBossSeasonConfig.tiers`/`GuildBossTier.sets`, matching how callers already index them.
  */
-export function findEncounterLocation(unitSetId: string, progressionIndex?: number): EncounterLocation | undefined {
-    for (const seasonId of getSeasonIds()) {
+export function findEncounterLocation(
+    unitSetId: string,
+    progressionIndex?: number,
+    preferred?: { seasonId?: string; tier?: number; set?: number }
+): EncounterLocation | undefined {
+    // Honour the exact slot the user clicked (season/tier/set) when it really holds this unit.
+    const hintedConfig = preferred?.seasonId ? getSeasonConfig(preferred.seasonId) : undefined;
+    const hintedEncounters =
+        preferred?.tier === undefined || preferred.set === undefined
+            ? []
+            : (hintedConfig?.tiers[preferred.tier]?.sets[preferred.set]?.encounters ?? []);
+    const hinted = hintedEncounters.find(
+        candidate =>
+            getUnitSetId(candidate.unitId) === unitSetId &&
+            (progressionIndex === undefined || getProgressionIndexFromUnitId(candidate.unitId) === progressionIndex)
+    );
+    if (hinted && preferred?.seasonId && preferred.tier !== undefined && preferred.set !== undefined) {
+        return {
+            seasonId: preferred.seasonId,
+            tier: preferred.tier,
+            set: preferred.set,
+            encounterIndex: hinted.encounterIndex,
+        };
+    }
+    // Otherwise search the preferred season (or the current one) before the rest.
+    const firstSeason = preferred?.seasonId ?? CURRENT_GUILD_BOSS_SEASON.configId;
+    const orderedSeasonIds = [firstSeason, ...getSeasonIds().filter(id => id !== firstSeason)];
+    for (const seasonId of orderedSeasonIds) {
         const config = getSeasonConfig(seasonId);
         if (!config) continue;
         const position = findPositionByUnitSetId(config, unitSetId, progressionIndex);
