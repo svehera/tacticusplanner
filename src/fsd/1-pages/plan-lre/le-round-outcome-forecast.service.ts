@@ -38,6 +38,20 @@ interface LeForecastRoundResult {
     endObjectives: number;
     dailyPayouts: number;
     dailyDeliveryCurrency: number;
+    /** Currency still needed for the next chest (shard); undefined when all chests are claimed. */
+    currencyToNextShard?: number;
+    /** Currency still needed for the next ascension milestone; undefined when unreachable. */
+    currencyToNextMilestone?: number;
+    /** Event points still needed for the next chest; undefined when point milestones can't cover it. */
+    pointsToNextShard?: number;
+    /** Event points still needed for the next ascension milestone; undefined when not coverable by points. */
+    pointsToNextMilestone?: number;
+    /** True when every ascension milestone (e.g. Blue 2★) has been reached. */
+    atFinalMilestone: boolean;
+    /** Shards held beyond the final milestone at the end of the round. */
+    shardsBeyondFinalMilestone: number;
+    /** Shards gained this round while already past the final milestone. */
+    shardsGainedBeyondFinalMilestone: number;
 }
 
 type AscensionMilestone = {
@@ -227,6 +241,38 @@ export class LeRoundOutcomeForecastService {
             );
     }
 
+    /**
+     * Event points still needed (beyond `endingPoints`) for point milestones to pay out enough currency
+     * to cover `currencyNeeded`. Undefined when the remaining point milestones can't cover it.
+     */
+    public static getPointsNeededForCurrency(
+        model: ILreProgressModel,
+        endingPoints: number,
+        currencyNeeded: number,
+        buyBonusDelivery: boolean
+    ): number | undefined {
+        if (currencyNeeded <= 0) return 0;
+        let gained = 0;
+        for (const milestone of model.pointsMilestones) {
+            if (milestone.cumulativePoints <= endingPoints) continue;
+            gained += milestone.engramPayout + (buyBonusDelivery ? this.BONUS_DELIVERY_EXTRA_CURRENCY : 0);
+            if (gained >= currencyNeeded) return milestone.cumulativePoints - endingPoints;
+        }
+        return undefined;
+    }
+
+    /** Currency needed to open `chestsNeeded` more chests from `currency` (undefined if not enough chests exist). */
+    public static getCurrencyForChests(
+        model: ILreProgressModel,
+        currency: number,
+        chestsNeeded: number
+    ): number | undefined {
+        const costs = this.getCumulativeChestCosts(model);
+        const claimedIndex = costs.findLastIndex(cost => cost <= currency);
+        const target = costs[claimedIndex + chestsNeeded];
+        return target === undefined ? undefined : Math.max(0, target - currency);
+    }
+
     /** Returns milestone label or full-clear fallback. */
     public static getMilestoneLabel(ascensionMilestones: AscensionMilestone[], index: number): string {
         return ascensionMilestones[index]?.label ?? 'Full Clear';
@@ -353,6 +399,11 @@ export class LeRoundOutcomeForecastService {
                     endObjectives: totalObjectives,
                     dailyPayouts: 0,
                     dailyDeliveryCurrency: 0,
+                    atFinalMilestone:
+                        this.getNextAscensionMilestoneIndex(ascensionMilestones, currentRarity, currentStars) >=
+                        ascensionMilestones.length,
+                    shardsBeyondFinalMilestone: 0,
+                    shardsGainedBeyondFinalMilestone: 0,
                 };
             }
 
@@ -413,6 +464,10 @@ export class LeRoundOutcomeForecastService {
             totalPoints = endingPoints;
             totalCurrency += currencyEarned;
 
+            const startedAtFinal =
+                this.getNextAscensionMilestoneIndex(ascensionMilestones, currentRarity, currentStars) >=
+                ascensionMilestones.length;
+            const shardsAtRoundStart = currentShards;
             let chestsOpened = 0;
             while (
                 currentClaimedChestIndex + 1 < chestCosts.length &&
@@ -471,6 +526,38 @@ export class LeRoundOutcomeForecastService {
                     ? Math.max(0, ascensionMilestones[nextMilestoneIndex].incrementalShards - currentShards)
                     : 0;
 
+            const atFinalMilestone = nextMilestoneIndex >= ascensionMilestones.length;
+            // Once past the final milestone every leftover shard is surplus (e.g. from offers).
+            const shardsBeyondFinalMilestone = atFinalMilestone ? currentShards : 0;
+            const shardsGainedBeyondFinalMilestone = atFinalMilestone
+                ? Math.max(0, startedAtFinal ? currentShards - shardsAtRoundStart : currentShards)
+                : 0;
+
+            const currencyToNextShard = this.getCurrencyForChests(model, totalCurrency, 1);
+            const currencyToNextMilestone =
+                remainingShardsForNextMilestone > 0 && model.shardsPerChest > 0
+                    ? this.getCurrencyForChests(
+                          model,
+                          totalCurrency,
+                          Math.ceil(remainingShardsForNextMilestone / model.shardsPerChest)
+                      )
+                    : remainingShardsForNextMilestone > 0
+                      ? undefined
+                      : 0;
+            const pointsToNextShard =
+                currencyToNextShard === undefined
+                    ? undefined
+                    : this.getPointsNeededForCurrency(model, totalPoints, currencyToNextShard, config.buyBonusDelivery);
+            const pointsToNextMilestone =
+                currencyToNextMilestone === undefined
+                    ? undefined
+                    : this.getPointsNeededForCurrency(
+                          model,
+                          totalPoints,
+                          currencyToNextMilestone,
+                          config.buyBonusDelivery
+                      );
+
             return {
                 round,
                 status,
@@ -495,6 +582,13 @@ export class LeRoundOutcomeForecastService {
                 endObjectives: objectives.endingObjectives,
                 dailyPayouts,
                 dailyDeliveryCurrency,
+                currencyToNextShard,
+                currencyToNextMilestone,
+                pointsToNextShard,
+                pointsToNextMilestone,
+                atFinalMilestone,
+                shardsBeyondFinalMilestone,
+                shardsGainedBeyondFinalMilestone,
             };
         });
     }

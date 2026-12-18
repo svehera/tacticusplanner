@@ -164,7 +164,7 @@ function distinctByField(group: HseConfigItem[], field: 'points' | 'modifier'): 
  * Resolves a tier's `descriptions[]` into renderable lines with fully-populated AbilityText contexts.
  *
  * `descriptions[0]`/`[1]` are always the flavor title/subtitle. From index 2 on, each description maps
- * positionally to one modifier/tracker, deduped by `locaKey` (several modifiers/trackers can share a
+ * positionally to one modifier/tracker (any descriptions past the last one are plain notes), deduped by `locaKey` (several modifiers/trackers can share a
  * locaKey when the same reward pays a different amount per game mode — those render as one line per
  * distinct value, labeled with the game modes it applies to). Lines that still reference a variable with
  * no known value are dropped rather than shown with a raw unresolved token.
@@ -178,7 +178,8 @@ export function resolveHseDescriptionLines(tier: HomescreenEventTier): HseDescri
         ...groupByLocaKey(tier.liveEventConfig?.modifiers ?? []),
         ...groupByLocaKey(tier.liveEventConfig?.trackers ?? []),
     ];
-    const groupsAlign = groups.length === descriptions.length - 2;
+    // Descriptions past the last group are trailing notes (e.g. a mode listing) with no tracker/modifier of their own.
+    const groupsAlign = groups.length <= descriptions.length - 2;
 
     const lines: HseDescriptionLine[] = [];
     const pushIfResolved = (
@@ -199,6 +200,10 @@ export function resolveHseDescriptionLines(tier: HomescreenEventTier): HseDescri
         }
 
         const group = groups[index - 2];
+        if (!group) {
+            pushIfResolved(text, {}, {});
+            continue;
+        }
         const splitField = findSplitField(group);
         if (!splitField) {
             const { constants, variables } = contextFor(group[0], abilities);

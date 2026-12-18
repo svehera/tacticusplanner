@@ -196,7 +196,8 @@
             "descriptions": [
                 "<i>Against the Tide</i> is here",
                 "Gain points for each enemy wave you defeat and claim exclusive rewards!",
-                "You gain <style=\"HSE_Points_AgainstTheTide\">{[POINTS]} Against the Tide points</style> for each enemy wave you defeat in this game mode."
+                "You gain <style=\"HSE_Points_AgainstTheTide\">{[POINTS]} Against the Tide points</style> for each enemy wave you defeat in this game mode.",
+                "For the duration of the event, you gain <style=\"HSE_Points_AgainstTheTide\">1 point</style> each time you defeat an enemy wave in Salvage Run, Onslaught, and Survival."
             ]
         },
         "mid": {
@@ -393,7 +394,8 @@
             "descriptions": [
                 "<i>Against the Tide</i> is here",
                 "Gain points for each enemy wave you defeat and claim exclusive rewards!",
-                "You gain <style=\"HSE_Points_AgainstTheTide\">{[POINTS]} Against the Tide points</style> for each enemy wave you defeat in this game mode."
+                "You gain <style=\"HSE_Points_AgainstTheTide\">{[POINTS]} Against the Tide points</style> for each enemy wave you defeat in this game mode.",
+                "For the duration of the event, you gain <style=\"HSE_Points_AgainstTheTide\">1 point</style> each time you defeat an enemy wave in Salvage Run, Onslaught, and Survival."
             ]
         }
     }

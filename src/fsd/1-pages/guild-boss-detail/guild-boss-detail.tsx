@@ -17,6 +17,10 @@ import {
     applyAbilityConstantAdjustments,
     applyStatAdjustment,
     computeAbilityVariableAdjustments,
+    applyUnitRemovals,
+    getFieldEnemies,
+    getUnitMapEncounters,
+    getUnitRemovals,
     getUnitDisplayName,
     getUnitSetId,
     isRangedWeapon,
@@ -30,6 +34,7 @@ import { getTraitVariables } from '@/fsd/4-entities/traits/trait-variables';
 import { AbilityText } from '@/fsd/3-features/character-details/ability-text-renderer';
 import {
     BattlefieldEnemies,
+    BossMap,
     ModifiersSection,
     PrimeModifierPanel,
     ProgressionSelector,
@@ -182,10 +187,15 @@ export function GuildBossDetail() {
         encounter,
         knownEncounterAvailability,
         ownFieldEnemies,
+        unitSetId,
         fakeChar,
         allAbilities,
         ownScaledModifiers,
     } = result;
+
+    // A boss rotates through several boards; the primes' removals only change the boss's own boards.
+    const unitRemovals = getUnitRemovals(activeModifierDefs);
+    const mapEncounters = getUnitMapEncounters(unitSetId, isBoss, encounter);
 
     return (
         <div className="flex flex-col gap-6 p-6">
@@ -422,6 +432,43 @@ export function GuildBossDetail() {
                 </div>
             ) : (
                 <ModifiersSection modifiers={ownScaledModifiers} totalHp={stats.Health} rarity={rarity} />
+            )}
+
+            {/* Maps: enemy start tiles follow the prime damage thresholds selected above */}
+            {mapEncounters.length > 0 && (
+                <div className="flex flex-col gap-4 border-t border-(--border) pt-4">
+                    <h2 className="text-base font-semibold text-(--fg)">Maps</h2>
+                    <div className="flex flex-wrap gap-6">
+                        {mapEncounters.map(({ boardId, encounter: mapEncounter, role, enemiesAssumed }) => {
+                            const mapUnitSetId = getUnitSetId(mapEncounter.unitId);
+                            const isOwn = role === 'boss';
+                            const mapUnitName = isOwn
+                                ? displayName
+                                : (resolvePrimeDisplayName(mapUnitSetId) ?? getUnitDisplayName(mapUnitSetId));
+                            const mapPortraitPath = isOwn ? undefined : resolvePrimePortraitPath(mapUnitSetId);
+                            const title = isOwn
+                                ? `${isBoss ? 'Boss' : displayName}`
+                                : enemiesAssumed
+                                  ? 'Prime'
+                                  : `Prime: ${mapUnitName}`;
+                            const baseEnemies = getFieldEnemies(mapEncounter);
+                            return (
+                                <BossMap
+                                    key={`${role}-${boardId}`}
+                                    title={title}
+                                    boardId={boardId}
+                                    enemyIds={isOwn ? applyUnitRemovals(baseEnemies, unitRemovals) : baseEnemies}
+                                    bossPortraitUrl={
+                                        isOwn ? portraitUrl : mapPortraitPath ? getImageUrl(mapPortraitPath) : undefined
+                                    }
+                                    bossName={mapUnitName}
+                                    isPrime={!isOwn || !isBoss}
+                                    noEnemyData={enemiesAssumed}
+                                />
+                            );
+                        })}
+                    </div>
+                </div>
             )}
 
             {/* Abilities */}
