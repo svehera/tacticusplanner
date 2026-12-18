@@ -1,4 +1,4 @@
-const mapUrls = import.meta.glob<string>('../../../assets/images/snowprint_assets/guild_boss_maps/*.png', {
+const mapUrls = import.meta.glob<string>('../../../assets/images/snowprint_assets/guild_boss_maps/*.jpg', {
     eager: true,
     query: '?url',
     import: 'default',
@@ -9,7 +9,7 @@ const urlByBoardId = new Map(
         filePath
             .split('/')
             .pop()!
-            .replace(/\.png$/, ''),
+            .replace(/\.jpg$/, ''),
         url,
     ])
 );
