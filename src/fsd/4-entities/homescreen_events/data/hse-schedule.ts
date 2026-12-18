@@ -21,6 +21,7 @@ export const hseSchedules: HseSchedule[] = [
     },
     { eventName: 'hse_xenos_hunt', startUtc: '2026-12-13T00:00:00Z', endUtc: '2026-12-25T00:00:00Z' },
     { eventName: 'hse_deathwatch_vigil', startUtc: '2026-12-13T00:00:00Z', endUtc: '2026-12-25T00:00:00Z' },
+    { eventName: 'defeat_waves', startUtc: '2026-12-19T00:00:00Z', endUtc: '2026-12-26T00:00:00Z' },
     { eventName: 'da_red_gobbo', startUtc: '2026-12-28T00:00:00Z', endUtc: '2026-12-31T00:00:00Z' },
     { eventName: 'squig_smash', startUtc: '2027-01-04T00:00:00Z', endUtc: '2027-01-07T00:00:00Z' },
     { eventName: 'for_the_dark_gods', startUtc: '2027-01-11T08:00:00Z', endUtc: '2027-01-15T08:00:00Z' },
