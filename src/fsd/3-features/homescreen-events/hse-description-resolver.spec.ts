@@ -22,7 +22,7 @@ function dedupedGroupCount(tier: {
 }
 
 describe('hse-description-resolver', () => {
-    it('every locaKey-deduped modifier/tracker group aligns 1:1 with a description line', () => {
+    it('every locaKey-deduped modifier/tracker group has a description line for each group (extra trailing notes allowed)', () => {
         const misaligned: string[] = [];
         for (const event of homescreenEvents) {
             for (const [tierKey, tier] of Object.entries(event.tiers)) {
@@ -32,7 +32,7 @@ describe('hse-description-resolver', () => {
 
                 const groupCount = dedupedGroupCount(tier);
 
-                if (groupCount !== descriptions.length - 2) {
+                if (groupCount > descriptions.length - 2) {
                     misaligned.push(
                         `${event.eventName}/${tierKey}: ${groupCount} groups vs ${descriptions.length} descriptions`
                     );
@@ -83,5 +83,13 @@ describe('hse-description-resolver', () => {
             }
         }
         expect(dropped, `Aligned HSE tiers that still dropped a line:\n${dropped.join('\n')}`).toHaveLength(0);
+    });
+
+    it('renders descriptions past the last modifier/tracker group as plain trailing notes', () => {
+        const event = homescreenEvents.find(item => item.eventName === 'defeat_waves');
+        const tier = event?.tiers.high;
+        expect(tier).toBeDefined();
+        const lines = resolveHseDescriptionLines(tier!);
+        expect(lines.some(line => line.text.includes('Salvage Run, Onslaught'))).toBe(true);
     });
 });
