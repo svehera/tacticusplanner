@@ -37,6 +37,26 @@ describe('LeDailyDeliveryService', () => {
         expect(LeDailyDeliveryService.countClearedObjectives(tracks)).toBe(2);
     });
 
+    it('does not count kill score or high score as objectives', () => {
+        const done = { status: RequirementStatus.Cleared, completed: true };
+        const tracks = [
+            {
+                battles: [
+                    {
+                        requirementsProgress: [
+                            { ...done, id: '_killPoints' },
+                            { ...done, id: '_highScore' },
+                            { ...done, id: '_defeatAll' },
+                            { ...done, id: 'restriction' },
+                        ],
+                    },
+                ],
+            },
+        ] as never;
+        expect(LeDailyDeliveryService.countClearedObjectives(tracks)).toBe(2);
+        expect(LeDailyDeliveryService.countObjectives([{ id: '_killPoints' }, { id: 'a' }])).toBe(1);
+    });
+
     it('gives a full round 61 free + 7 ad tokens, plus 6 immediately with bonus delivery', () => {
         expect(sum(LeDailyDeliveryService.getTokensPerDay(event, model(), false, false, START - DAY))).toBe(68);
         expect(LeDailyDeliveryService.getTokensPerDay(event, model(), true, false, START - DAY)[0]).toBe(14 + 1 + 6);
