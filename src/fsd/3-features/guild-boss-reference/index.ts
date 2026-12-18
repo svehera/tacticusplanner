@@ -11,3 +11,4 @@ export { FieldEnemiesSection } from './components/field-enemies-section';
 export { ModifiersSection } from './components/modifiers-section';
 export { PrimeModifierPanel } from './components/prime-modifier-panel';
 export { BattlefieldEnemies } from './components/battlefield-enemies';
+export { BossMap } from './components/boss-map';

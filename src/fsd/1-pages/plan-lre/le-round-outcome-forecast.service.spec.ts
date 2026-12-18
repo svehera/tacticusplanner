@@ -377,4 +377,39 @@ describe('LeRoundOutcomeForecastService.getOhSoCloseBlackstoneCost', () => {
         expect(LeRoundOutcomeForecastService.getOhSoCloseBlackstoneCost(10, false)).toBe(500 + 50 * 10);
         expect(LeRoundOutcomeForecastService.getOhSoCloseBlackstoneCost(0, false)).toBe(500);
     });
+
+    describe('points needed', () => {
+        const pointsModel = {
+            pointsMilestones: [
+                { milestone: 1, cumulativePoints: 100, engramPayout: 10 },
+                { milestone: 2, cumulativePoints: 200, engramPayout: 10 },
+                { milestone: 3, cumulativePoints: 300, engramPayout: 10 },
+            ],
+            chestsMilestones: [
+                { chestLevel: 1, engramCost: 10 },
+                { chestLevel: 2, engramCost: 20 },
+            ],
+        } as unknown as ILreProgressModel;
+
+        it('walks point milestones until the currency gap is covered', () => {
+            expect(LeRoundOutcomeForecastService.getPointsNeededForCurrency(pointsModel, 50, 15, false)).toBe(150);
+            expect(LeRoundOutcomeForecastService.getPointsNeededForCurrency(pointsModel, 50, 0, false)).toBe(0);
+        });
+
+        it('counts bonus delivery extra currency', () => {
+            expect(LeRoundOutcomeForecastService.getPointsNeededForCurrency(pointsModel, 50, 15, true)).toBe(50);
+        });
+
+        it('returns undefined when point milestones are exhausted', () => {
+            expect(
+                LeRoundOutcomeForecastService.getPointsNeededForCurrency(pointsModel, 50, 100, false)
+            ).toBeUndefined();
+        });
+
+        it('computes currency needed for chests', () => {
+            expect(LeRoundOutcomeForecastService.getCurrencyForChests(pointsModel, 5, 1)).toBe(5);
+            expect(LeRoundOutcomeForecastService.getCurrencyForChests(pointsModel, 5, 2)).toBe(25);
+            expect(LeRoundOutcomeForecastService.getCurrencyForChests(pointsModel, 5, 3)).toBeUndefined();
+        });
+    });
 });

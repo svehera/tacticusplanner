@@ -35,8 +35,11 @@ interface Props {
     onConfigChange: (config: ILreForecastRoundConfig) => void;
 }
 
-const DAILY_MULTIPLIERS: readonly DailyMultiplier[] = [0, 1, 2, 4];
+const DAILY_MULTIPLIERS: readonly DailyMultiplier[] = [0, 1, 2, 3, 4];
 const MAX_OBJECTIVES = 324;
+
+const formatPoints = (points: number | undefined) =>
+    points === undefined ? 'needs missions/bundles' : `${points} needed`;
 
 const getRoundLabel = (round: 1 | 2 | 3) => {
     switch (round) {
@@ -400,10 +403,12 @@ export const LeRoundOutcomeForecast = ({
                                                     }}
                                                 />
                                                 <span className="absolute inset-0 flex h-full w-full items-center justify-center text-xs font-medium text-(--fg)">
-                                                    {forecast.endingShards} /{' '}
-                                                    {forecast.shardsNeededForNextMilestone > 0
-                                                        ? forecast.endingShards + forecast.shardsNeededForNextMilestone
-                                                        : '∞'}
+                                                    {forecast.atFinalMilestone
+                                                        ? `${forecast.endingShards} shards beyond final milestone`
+                                                        : `${forecast.endingShards} / ${
+                                                              forecast.endingShards +
+                                                              forecast.shardsNeededForNextMilestone
+                                                          }`}
                                                 </span>
                                             </div>
                                             <div className="text-xs text-(--soft-fg)">
@@ -426,43 +431,32 @@ export const LeRoundOutcomeForecast = ({
                                                 })()}
                                             </div>
                                             <div className="text-xs text-(--soft-fg)">
-                                                {(() => {
-                                                    if (forecast.shardsNeededForNextMilestone <= 0) {
-                                                        return <span>Currency for Next Shard Milestone: 0 needed</span>;
-                                                    }
-
-                                                    if (model.shardsPerChest <= 0) {
-                                                        return <span>Currency for Next Shard Milestone: N/A</span>;
-                                                    }
-
-                                                    const additionalChestsNeeded = Math.ceil(
-                                                        forecast.shardsNeededForNextMilestone / model.shardsPerChest
-                                                    );
-
-                                                    const currentClaimedChestIndex = cumulativeChestCosts.findLastIndex(
-                                                        cost => cost <= forecast.endingCurrency
-                                                    );
-
-                                                    const targetChestCost =
-                                                        cumulativeChestCosts[
-                                                            currentClaimedChestIndex + additionalChestsNeeded
-                                                        ];
-
-                                                    if (targetChestCost === undefined) {
-                                                        return (
-                                                            <span>Currency for Next Shard Milestone: Full Clear</span>
-                                                        );
-                                                    }
-
-                                                    return (
-                                                        <span>
-                                                            Currency for Next Shard Milestone: {forecast.endingCurrency}{' '}
-                                                            / {targetChestCost} (
-                                                            {targetChestCost - forecast.endingCurrency} needed)
-                                                        </span>
-                                                    );
-                                                })()}
+                                                {forecast.atFinalMilestone ? (
+                                                    <span>Next Shard Milestone: all milestones reached</span>
+                                                ) : forecast.currencyToNextMilestone === undefined ? (
+                                                    <span>Currency for Next Shard Milestone: Full Clear</span>
+                                                ) : (
+                                                    <span>
+                                                        Currency for Next Shard Milestone:{' '}
+                                                        {forecast.currencyToNextMilestone} needed
+                                                    </span>
+                                                )}
                                             </div>
+                                            <div className="text-xs text-(--soft-fg)">
+                                                Points to next shard: {formatPoints(forecast.pointsToNextShard)}
+                                            </div>
+                                            <div className="text-xs text-(--soft-fg)">
+                                                Points to next milestone:{' '}
+                                                {forecast.atFinalMilestone
+                                                    ? 'n/a'
+                                                    : formatPoints(forecast.pointsToNextMilestone)}
+                                            </div>
+                                            {forecast.atFinalMilestone && (
+                                                <div className="text-xs font-medium">
+                                                    Shards beyond final milestone: {forecast.shardsBeyondFinalMilestone}{' '}
+                                                    (+{forecast.shardsGainedBeyondFinalMilestone} this round)
+                                                </div>
+                                            )}
                                             <div className="text-xs text-(--soft-fg)">
                                                 {(() => {
                                                     const nextMilestone = ascensionMilestones.find(

@@ -60,6 +60,17 @@ export const bossPortraitMap: Record<string, string> = {
 
 /** Round portraits for NPC units used in unitAmountDecrease modifiers. */
 export const npcUnitRoundIconMap: Record<string, string> = {
+    GuildBoss3Npc1NecroWarrior: 'snowprint_assets/characters/ui_image_RoundPortrait_necro_npc_01.png',
+    GuildBoss3Npc2NecroFlayedOne: 'snowprint_assets/characters/ui_image_RoundPortrait_necro_npc_02.png',
+    GuildBoss3Npc3NecroDeathmark: 'snowprint_assets/characters/ui_image_RoundPortrait_necro_npc_03.png',
+    GuildBoss3Npc6NecroSmnDeathmark: 'snowprint_assets/characters/ui_image_RoundPortrait_necro_npc_03.png',
+    GuildBoss4LootObjExplOilDrumReworked: 'snowprint_assets/characters/ui_image_RoundPortrait_loots_expoildrum_01.png',
+    GuildBoss4Npc1OrksGrot: 'snowprint_assets/characters/ui_image_RoundPortrait_orkss_grot_01.png',
+    GuildBoss4Npc2OrksOrkBoy: 'snowprint_assets/characters/ui_image_RoundPortrait_orkss_boy_01.png',
+    GuildBoss4Npc3OrksGrotTank: 'snowprint_assets/characters/ui_image_RoundPortrait_orkss_tank_01.png',
+    GuildBoss4Npc4OrksStormboy: 'snowprint_assets/characters/ui_image_RoundPortrait_orkss_stormboy_01.png',
+    GuildBoss5Npc1Poxwalker: 'snowprint_assets/characters/ui_image_RoundPortrait_death_poxwalker_03.png',
+    GuildBoss5Npc2PoxwalkerSummon: 'snowprint_assets/characters/ui_image_RoundPortrait_death_poxwalker_03.png',
     GuildBoss6Npc1TyranHormagaunt: 'snowprint_assets/characters/ui_image_RoundPortrait_tyran_hormagaunt_01.png',
     GuildBoss6Npc5TyranBarbgaunt: 'snowprint_assets/characters/ui_image_RoundPortrait_tyran_barbgaunt_01.png',
     GuildBoss7Npc1AstraGuardsman: 'snowprint_assets/characters/ui_image_RoundPortrait_astra_npc_01.png',

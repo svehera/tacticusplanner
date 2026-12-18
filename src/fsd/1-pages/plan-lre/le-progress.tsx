@@ -69,7 +69,10 @@ export const LeProgress = ({
         [model.tracksProgress, teams]
     );
     const tokenIncrements = useMemo(() => tokenUses.map(token => token.incrementalPoints), [tokenUses]);
-    const tokenObjectives = useMemo(() => tokenUses.map(token => token.restrictionsCleared.length), [tokenUses]);
+    const tokenObjectives = useMemo(
+        () => tokenUses.map(token => LeDailyDeliveryService.countObjectives(token.restrictionsCleared)),
+        [tokenUses]
+    );
     const initialObjectivesCleared = useMemo(
         () => LeDailyDeliveryService.countClearedObjectives(model.tracksProgress),
         [model.tracksProgress]

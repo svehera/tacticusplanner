@@ -1,4 +1,5 @@
 import { ILegendaryEvent, RequirementStatus } from '@/fsd/3-features/lre';
+import { LrePointsCategoryId } from '@/fsd/3-features/lre-progress';
 
 import { LeTokenService } from './le-token-service';
 import { ILreProgressModel, ILreTrackProgress } from './lre.models';
@@ -27,12 +28,23 @@ export interface DailyObjectiveEstimate {
  * estimate the per-day cleared count from when tokens become available.
  */
 export class LeDailyDeliveryService {
-    /** Counts every fully cleared objective (restriction or ace) across all tracks. */
+    /** Kill score and high score are points categories, not objectives (6 objectives per battle). */
+    public static isObjective(requirementId: string): boolean {
+        return requirementId !== LrePointsCategoryId.killScore && requirementId !== LrePointsCategoryId.highScore;
+    }
+
+    /** Counts the objectives (excluding kill/high score) among the given requirements. */
+    public static countObjectives(requirements: readonly { id: string }[]): number {
+        return requirements.filter(requirement => this.isObjective(requirement.id)).length;
+    }
+
+    /** Counts every fully cleared objective (restriction or defeat-all) across all tracks. */
     public static countClearedObjectives(tracksProgress: readonly ILreTrackProgress[]): number {
         let count = 0;
         for (const track of tracksProgress) {
             for (const battle of track.battles) {
                 for (const requirement of battle.requirementsProgress) {
+                    if (!this.isObjective(requirement.id)) continue;
                     const cleared =
                         requirement.status === undefined
                             ? requirement.completed

@@ -83,4 +83,5 @@ export interface GuildBossData {
     guildBossSeasonDataConfigsGDTO: Record<string, GuildBossSeasonConfig>;
     modifiers: Record<string, GuildBossModifierDefinition>;
     primarchs: string[];
+    boards?: { BoardId: string; SanboxGuildBosses: string[] }[];
 }
