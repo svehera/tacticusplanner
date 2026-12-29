@@ -1,4 +1,4 @@
-import { getSeasonIds } from '@/fsd/4-entities/guild_boss';
+import { CURRENT_GUILD_BOSS_SEASON, getSeasonIds } from '@/fsd/4-entities/guild_boss';
 
 interface SeasonSelectorProps {
     value: string;
@@ -7,7 +7,8 @@ interface SeasonSelectorProps {
 
 function formatSeasonLabel(id: string): string {
     const match = /(\d+)$/.exec(id);
-    return match ? `Season ${match[1]}` : id;
+    const label = match ? `Season ${match[1]}` : id;
+    return id === CURRENT_GUILD_BOSS_SEASON.configId ? `${label} (current)` : label;
 }
 
 export function SeasonSelector({ value, onChange }: SeasonSelectorProps) {

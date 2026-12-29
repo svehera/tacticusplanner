@@ -87,3 +87,19 @@ describe('teams2Reducer Set', () => {
         expect(next.at(-1)?.priority).toBe(6);
     });
 });
+
+describe('teams2Reducer limits', () => {
+    it('refuses notes on more than 20 teams through Set', () => {
+        const value = Array.from({ length: 25 }, (_, index) => createTeam(`team-${index}`, index + 1, { notes: 'x' }));
+        const result = teams2Reducer([], { type: 'Set', value });
+        expect(result).toHaveLength(25);
+        expect(result.filter(team => team.notes).length).toBe(20);
+    });
+
+    it('keeps notes when teams are reordered', () => {
+        const value = Array.from({ length: 20 }, (_, index) => createTeam(`team-${index}`, index + 1, { notes: 'x' }));
+        const state = teams2Reducer([], { type: 'Set', value });
+        const reordered = teams2Reducer(state, { type: 'Reorder', orderedNames: state.map(t => t.name).toReversed() });
+        expect(reordered.filter(team => team.notes).length).toBe(20);
+    });
+});

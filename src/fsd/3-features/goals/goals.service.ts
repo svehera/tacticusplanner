@@ -228,6 +228,11 @@ export class GoalsService {
                     alliance: ascendGoal.unitAlliance,
                 };
             }
+            if (goal.type === PersonalGoalType.Ascend && goal.unitLocked) {
+                // Estimate-only: the unit can't be farmed yet, so there are no raids, energy or days.
+                estimate.oTokensTotal = goal.lockedUnitTokens ?? 0;
+                estimate.unitLocked = true;
+            }
             estimate.included = goal.include;
             const blockedEntries = estimatedUpgradesTotal.blockedMaterials.filter(m =>
                 m.relatedGoals.includes(goal.goalId)
@@ -498,6 +503,14 @@ export class GoalsService {
                     farmType: g.shardFarmType ?? 'both',
                     ...base,
                 };
+                if (!(unit as IMow2).unlocked) {
+                    result.unitLocked = true;
+                    result.lockedUnitTokens = UpgradesService.getLockedUnitAscensionTokens(
+                        result,
+                        Rarity.Common,
+                        onslaughtPreferences
+                    );
+                }
                 return result;
             }
         }
@@ -554,6 +567,14 @@ export class GoalsService {
                     farmType: g.shardFarmType ?? 'both',
                     ...base,
                 };
+                if (unit.rank === Rank.Locked) {
+                    result.unitLocked = true;
+                    result.lockedUnitTokens = UpgradesService.getLockedUnitAscensionTokens(
+                        result,
+                        unit.initialRarity,
+                        onslaughtPreferences
+                    );
+                }
                 return result;
             }
 

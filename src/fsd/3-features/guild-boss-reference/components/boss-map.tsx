@@ -26,6 +26,8 @@ interface BossMapProps {
     isPrime?: boolean;
     /** The game data lists no enemies for this map: draw none (and no prime) rather than guess. */
     noEnemyData?: boolean;
+    /** Label (e.g. "Season 116 (Current)") when this is a map played in the selected season: highlights it. */
+    playedLabel?: string;
 }
 
 const MINION_SCALE = 0.425;
@@ -158,9 +160,17 @@ export function BossMap(props: BossMapProps) {
     const unplaced = (props.noEnemyData ? [] : enemyIds).filter((_, index) => !layout.enemies[index]);
 
     return (
-        <div className="flex flex-col gap-2">
-            <h3 className="text-sm font-semibold text-(--fg)">
-                {title} <span className="font-normal text-(--fg-muted)">({boardId})</span>
+        <div
+            className={`flex flex-col gap-2 rounded-lg p-2 ${props.playedLabel ? 'bg-(--primary)/10 ring-2 ring-(--primary)' : ''}`}>
+            <h3 className="flex flex-wrap items-center gap-2 text-sm font-semibold text-(--fg)">
+                <span>
+                    {title} <span className="font-normal text-(--fg-muted)">({boardId})</span>
+                </span>
+                {props.playedLabel && (
+                    <span className="rounded-full bg-(--primary) px-2 py-0.5 text-xs font-semibold text-(--primary-fg)">
+                        {props.playedLabel}
+                    </span>
+                )}
             </h3>
             <button
                 type="button"

@@ -5,6 +5,7 @@ import { ProgressBar } from '@/fsd/5-shared/ui';
 import { getDoneByDays, getMaterialBar, IGoalEstimate } from '@/fsd/3-features/goals';
 
 import { GoalEstimateChips } from './estimate-chips';
+import { IngredientsToFarm } from './ingredients-to-farm';
 
 interface Props {
     goalEstimate: IGoalEstimate;
@@ -36,6 +37,7 @@ export const GoalCardUpgradeMaterial: React.FC<Props> = ({ goalEstimate }) => {
                     />
                 </div>
             )}
+            {info?.ingredientsToFarm && <IngredientsToFarm ingredients={info.ingredientsToFarm} />}
         </div>
     );
 };
