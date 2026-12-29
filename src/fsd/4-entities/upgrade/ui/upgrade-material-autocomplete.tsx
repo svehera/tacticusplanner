@@ -43,6 +43,7 @@ export const UpgradeMaterialAutocomplete = ({
                     showTooltip={false}
                 />
                 <span>{option.material}</span>
+                {option.craftable && <span className="text-xs text-(--soft-fg)">(crafted)</span>}
             </div>
         )}
         by={(a, z) => a?.snowprintId === z?.snowprintId}

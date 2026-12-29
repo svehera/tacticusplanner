@@ -19,6 +19,7 @@ import {
     computeAbilityVariableAdjustments,
     applyUnitRemovals,
     getFieldEnemies,
+    getSeasonBadgeLabel,
     getUnitMapEncounters,
     getUnitRemovals,
     getUnitDisplayName,
@@ -188,6 +189,7 @@ export function GuildBossDetail() {
         knownEncounterAvailability,
         ownFieldEnemies,
         unitSetId,
+        seasonId,
         fakeChar,
         allAbilities,
         ownScaledModifiers,
@@ -195,7 +197,7 @@ export function GuildBossDetail() {
 
     // A boss rotates through several boards; the primes' removals only change the boss's own boards.
     const unitRemovals = getUnitRemovals(activeModifierDefs);
-    const mapEncounters = getUnitMapEncounters(unitSetId, isBoss, encounter);
+    const mapEncounters = getUnitMapEncounters(unitSetId, isBoss, encounter, [leftPrimeEnc, rightPrimeEnc]);
 
     return (
         <div className="flex flex-col gap-6 p-6">
@@ -439,7 +441,7 @@ export function GuildBossDetail() {
                 <div className="flex flex-col gap-4 border-t border-(--border) pt-4">
                     <h2 className="text-base font-semibold text-(--fg)">Maps</h2>
                     <div className="flex flex-wrap gap-6">
-                        {mapEncounters.map(({ boardId, encounter: mapEncounter, role, enemiesAssumed }) => {
+                        {mapEncounters.map(({ boardId, encounter: mapEncounter, role, enemiesAssumed, played }) => {
                             const mapUnitSetId = getUnitSetId(mapEncounter.unitId);
                             const isOwn = role === 'boss';
                             const mapUnitName = isOwn
@@ -464,6 +466,7 @@ export function GuildBossDetail() {
                                     bossName={mapUnitName}
                                     isPrime={!isOwn || !isBoss}
                                     noEnemyData={enemiesAssumed}
+                                    playedLabel={played && seasonId ? getSeasonBadgeLabel(seasonId) : undefined}
                                 />
                             );
                         })}

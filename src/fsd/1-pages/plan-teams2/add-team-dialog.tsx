@@ -54,6 +54,8 @@ interface Props {
     maxRange: number | '';
     damageTypes: DamageType[];
     notes: string;
+    /** When set, notes can't be added to this team (the notes cap is reached) and this explains why. */
+    notesDisabledReason?: string;
     zoom: number;
     setZoom: (value: number) => void;
     onAddChar: (snowprintId: string) => void;
@@ -131,6 +133,7 @@ export const AddTeamDialog: React.FC<Props> = ({
     maxRange,
     damageTypes,
     notes,
+    notesDisabledReason,
     zoom,
     rarityCap,
     setZoom,
@@ -625,10 +628,12 @@ export const AddTeamDialog: React.FC<Props> = ({
                         <div>
                             <label className="mb-2 block text-sm font-medium text-(--soft-fg)">Notes</label>
                             <textarea
-                                placeholder="Add notes..."
+                                placeholder={notesDisabledReason ?? 'Add notes...'}
+                                title={notesDisabledReason}
+                                disabled={!!notesDisabledReason}
                                 value={notes}
                                 onChange={event => onNotesChanged(event.target.value)}
-                                className="min-h-[80px] w-full rounded-lg border border-(--input-border) bg-(--bg) px-4 py-2 text-(--fg) transition-all outline-none focus:ring-2 focus:ring-(--ring)"
+                                className="min-h-[80px] w-full rounded-lg border border-(--input-border) bg-(--bg) px-4 py-2 text-(--fg) transition-all outline-none focus:ring-2 focus:ring-(--ring) disabled:cursor-not-allowed disabled:opacity-60"
                             />
                         </div>
                     </details>

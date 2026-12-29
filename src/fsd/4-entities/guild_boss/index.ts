@@ -71,3 +71,4 @@ export { resolveFieldEnemyNpcData } from './guild-boss-npc-adapter';
 export { getGuildBossBoard, getUnitMapEncounters, layoutGuildBossBoard } from './guild-boss-boards';
 export type { IGuildBossBoard, IBoardLayout, IMapPoint, IUnitMapEncounter } from './guild-boss-boards';
 export { getGuildBossMapUrl } from './guild-boss-maps';
+export { CURRENT_GUILD_BOSS_SEASON, getSeasonBadgeLabel } from './guild-boss.service';

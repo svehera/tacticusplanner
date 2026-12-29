@@ -3,6 +3,7 @@ export type {
     CharacterRaidGoalSelect,
     ICharacterUpgradeAbilities,
     IMowMaterialsTotal,
+    IMaterialQuantityInfo,
 } from './goals.models';
 export { isGoalReached } from './goal-status';
 export { getDoneByDays, hasXpBooks } from './estimate-days';

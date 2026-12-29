@@ -3,6 +3,7 @@ import React from 'react';
 import { IGoalEstimate } from '@/fsd/3-features/goals';
 
 import { GoalEstimateChips } from './estimate-chips';
+import { IngredientsToFarm } from './ingredients-to-farm';
 
 interface Props {
     goalEstimate: IGoalEstimate;
@@ -19,6 +20,7 @@ export const GoalCardPreFarmMaterial: React.FC<Props> = ({ goalEstimate }) => {
             {quantityLabel !== undefined && (
                 <div className="text-sm font-medium text-(--fg) tabular-nums">{quantityLabel}</div>
             )}
+            {info?.ingredientsToFarm && <IngredientsToFarm ingredients={info.ingredientsToFarm} />}
             {goalEstimate.included && (
                 <div className="flex-box wrap gap-2">
                     <GoalEstimateChips days={days} energy={goalEstimate.energyTotal} />

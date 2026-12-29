@@ -1,3 +1,4 @@
+import { TriangleAlert } from 'lucide-react';
 import React from 'react';
 
 import { RarityMapper } from '@/fsd/5-shared/model';
@@ -31,11 +32,24 @@ export const GoalCardAscend: React.FC<Props> = ({ goal, goalEstimate, characters
 
     const orbItems = buildOrbItems(goalEstimate, goal.unitAlliance);
 
-    const hasShards = shardsData.totalIncrementalShardsNeeded > 0 || shardsData.totalIncrementalMythicShardsNeeded > 0;
+    // A locked unit's shard progress would be misleading (the unlock cost isn't part of this estimate).
+    const hasShards =
+        !goal.unitLocked &&
+        (shardsData.totalIncrementalShardsNeeded > 0 || shardsData.totalIncrementalMythicShardsNeeded > 0);
     const hasResources = orbItems.length > 0 || hasShards;
 
     return (
         <div className="flex flex-1 flex-col gap-2.5">
+            {goal.unitLocked && (
+                <LazyTooltip title="This unit is locked, so the onslaught token count is the estimate for after you unlock it, assuming you have no spare shards. Days and energy are not estimated.">
+                    <span
+                        tabIndex={0}
+                        className="inline-flex w-fit items-center gap-1.5 rounded-full bg-(--danger)/10 px-2.5 py-1 text-xs font-semibold text-(--danger)">
+                        <TriangleAlert className="size-3.5" aria-hidden="true" />
+                        Unit locked
+                    </span>
+                </LazyTooltip>
+            )}
             {isSameRarity ? (
                 <ProgressionRow
                     from={<StarsIcon stars={goal.starsStart} />}

@@ -1,11 +1,13 @@
 import { Pause, Play } from 'lucide-react';
 import React, { useMemo } from 'react';
 
-import { Rank } from '@/fsd/5-shared/model';
+import { Rank, RarityString } from '@/fsd/5-shared/model';
 import { Button } from '@/fsd/5-shared/ui';
 import { RarityIcon, UnitShardIcon } from '@/fsd/5-shared/ui/icons';
 
 import { PersonalGoalType } from '@/fsd/4-entities/goal';
+import { IUpgradeMaterialGoal } from '@/fsd/4-entities/goal/model';
+import { UpgradeImage, UpgradesService as MaterialsService } from '@/fsd/4-entities/upgrade';
 
 import { ICharacterUpgradeMow, ICharacterUpgradeRankGoal, TypedGoalSelect } from '@/fsd/3-features/goals/goals.models';
 import { UpgradesService } from '@/fsd/3-features/goals/upgrades.service';
@@ -39,6 +41,36 @@ function rankLabel(rank: number, point5: boolean, appliedUpgrades: number): stri
     if (rank >= Rank.Diamond3 && appliedUpgrades > 0) return `${base}.${appliedUpgrades}`;
     if (rank < Rank.Diamond3 && point5) return `${base}.5`;
     return base;
+}
+
+type EligibleGoal = ICharacterUpgradeRankGoal | ICharacterUpgradeMow | IUpgradeMaterialGoal;
+
+function GoalIdentity({ goal }: { goal: EligibleGoal }) {
+    if (goal.type === PersonalGoalType.UpgradeMaterial) {
+        const material = MaterialsService.getUpgradeMaterial(goal.upgradeMaterialId);
+        return (
+            <>
+                <UpgradeImage
+                    material={material?.snowprintId ?? goal.upgradeMaterialId}
+                    iconPath={material?.icon ?? ''}
+                    rarity={(material?.rarity ?? 'Common') as RarityString}
+                    size={28}
+                    showTooltip={false}
+                />
+                <span className="min-w-0 shrink-0 text-sm font-medium text-(--fg)">
+                    {material?.material ?? goal.upgradeMaterialId}
+                </span>
+                <span className="text-sm text-(--fg)">Specific material ×{goal.quantity}</span>
+            </>
+        );
+    }
+    return (
+        <>
+            <UnitShardIcon icon={goal.unitRoundIcon} width={28} height={28} name={goal.unitName} />
+            <span className="min-w-0 shrink-0 text-sm font-medium text-(--fg)">{goal.unitName}</span>
+            <GoalSummary goal={goal} />
+        </>
+    );
 }
 
 function GoalSummary({ goal }: { goal: ICharacterUpgradeRankGoal | ICharacterUpgradeMow }) {
@@ -78,8 +110,13 @@ interface Props {
 
 export const PreFarmGoalSelector: React.FC<Props> = ({ materialId, allGoals, selectedGoalIds, onChange }) => {
     const eligibleGoals = useMemo(() => {
-        return allGoals.filter((g): g is ICharacterUpgradeRankGoal | ICharacterUpgradeMow => {
-            if (g.type !== PersonalGoalType.UpgradeRank && g.type !== PersonalGoalType.MowAbilities) return false;
+        return allGoals.filter((g): g is EligibleGoal => {
+            if (
+                g.type !== PersonalGoalType.UpgradeRank &&
+                g.type !== PersonalGoalType.MowAbilities &&
+                g.type !== PersonalGoalType.UpgradeMaterial
+            )
+                return false;
             return UpgradesService.computeRawMaterialCountForGoal(materialId, g) > 0;
         });
     }, [materialId, allGoals]);
@@ -104,7 +141,11 @@ export const PreFarmGoalSelector: React.FC<Props> = ({ materialId, allGoals, sel
     };
 
     if (eligibleGoals.length === 0) {
-        return <div className="text-sm text-(--soft-fg)">No rank-up or MoW goals require this material.</div>;
+        return (
+            <div className="text-sm text-(--soft-fg)">
+                No rank-up, MoW or specific material goals require this material.
+            </div>
+        );
     }
 
     return (
@@ -138,9 +179,7 @@ export const PreFarmGoalSelector: React.FC<Props> = ({ materialId, allGoals, sel
                             ) : (
                                 <Pause className="size-3.5 shrink-0 text-(--soft-fg)" />
                             )}
-                            <UnitShardIcon icon={goal.unitRoundIcon} width={28} height={28} name={goal.unitName} />
-                            <span className="min-w-0 shrink-0 text-sm font-medium text-(--fg)">{goal.unitName}</span>
-                            <GoalSummary goal={goal} />
+                            <GoalIdentity goal={goal} />
                             <span className="ml-auto shrink-0 text-xs text-(--soft-fg) tabular-nums">×{count}</span>
                         </label>
                     );

@@ -21,6 +21,7 @@ import { XpUseState } from '@/fsd/1-pages/input-resources/models';
 import { IRosterSnapshotsState } from '@/fsd/1-pages/input-roster-snapshots/models';
 import { XpIncomeState } from '@/fsd/1-pages/input-xp-income/models';
 import { ITeam2 } from '@/fsd/1-pages/plan-teams2/models';
+import { enforceTeamLimits } from '@/fsd/1-pages/plan-teams2/teams2.limits';
 import { WarDefense2State } from '@/fsd/1-pages/plan-war-defense-2/models';
 import { WarOffense2State } from '@/fsd/1-pages/plan-war-offense2/models';
 
@@ -83,7 +84,7 @@ export class PersonalDataLocalStorage {
                 characters: this.getItem<IPersonalCharacterData2[]>('characters') ?? defaultData.characters,
                 mows: this.getItem<IMowDatabase[]>('mows') ?? defaultData.mows,
                 teams: this.getItem<IPersonalTeam[]>('teams') ?? defaultData.teams,
-                teams2: this.getItem<ITeam2[]>('teams2') ?? defaultData.teams2,
+                teams2: enforceTeamLimits(this.getItem<ITeam2[]>('teams2') ?? defaultData.teams2),
                 warDefense2: this.getItem<WarDefense2State>('warDefense2') ?? defaultData.warDefense2,
                 warOffense2: this.getItem<WarOffense2State>('warOffense2') ?? defaultData.warOffense2,
                 goals: this.getItem<IPersonalGoal[]>('goals') ?? defaultData.goals,
