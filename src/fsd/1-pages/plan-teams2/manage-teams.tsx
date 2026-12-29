@@ -22,13 +22,11 @@ import { IMow2, MowsService } from '@/fsd/4-entities/mow';
 import { AddTeamDialog } from './add-team-dialog';
 import { campaignStorylineCoreCharacters } from './campaign.constants';
 import { ITeam2 } from './models';
+import { countTeamsWithNotes, hasNotes, MAX_TEAMS, MAX_TEAMS_WITH_NOTES } from './teams2.limits';
 import { TeamCard } from './team-card';
 import { RosterSnapshotsMagnificationSlider } from '../input-roster-snapshots/roster-snapshots-magnification-slider';
 import { isMobile } from 'react-device-detect';
 import { IPersonalTeam } from '@/fsd/3-features/teams/teams.models';
-
-// Somewhat arbitrary, but please consult with the planner maintainer before increasing.
-const MAX_TEAMS = 20;
 
 enum SaveTeamMode {
     MODE_ADD,
@@ -102,6 +100,13 @@ export const ManageTeams = () => {
 
     const [addTeamDialogOpen, setAddTeamDialogOpen] = useState<boolean>(false);
     const [teams, setTeams] = useState<ITeam2[]>([]);
+
+    // Only MAX_TEAMS_WITH_NOTES teams can carry notes, wherever they sit in the list. A team that already
+    // has notes keeps its ability to edit or clear them.
+    const notesDisabledReason =
+        !hasNotes({ notes: editingTeam?.notes }) && countTeamsWithNotes(teams) >= MAX_TEAMS_WITH_NOTES
+            ? `Only ${MAX_TEAMS_WITH_NOTES} teams can have notes. Clear the notes on another team to add them here.`
+            : undefined;
     const [zoom, setZoom] = useState(isMobile ? 0.5 : 1);
     const [selectedTeamType, setSelectedTeamType] = useState<TeamTypeKey | undefined>();
 
@@ -164,6 +169,12 @@ export const ManageTeams = () => {
             setTournamentArenaDisallowedMessage(undefined);
         }
 
+        if (notesDisabledReason && notes.trim().length > 0) {
+            setSaveDisallowedMessage(notesDisabledReason);
+            setSaveAllowed(false);
+            return;
+        }
+
         if (notes.trim().length > 300) {
             setSaveDisallowedMessage('Notes cannot exceed 300 characters.');
             setSaveAllowed(false);
@@ -214,6 +225,7 @@ export const ManageTeams = () => {
         campaignSelected,
         incursionSelected,
         notes,
+        notesDisabledReason,
         selectedChars,
         selectedMows,
         flexIndex,
@@ -452,6 +464,7 @@ export const ManageTeams = () => {
                 maxRange={maxRange}
                 damageTypes={damageTypes}
                 notes={notes}
+                notesDisabledReason={notesDisabledReason}
                 zoom={zoom}
                 setZoom={setZoom}
                 onAddChar={onAddChar}

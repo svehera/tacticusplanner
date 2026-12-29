@@ -1,6 +1,7 @@
 import { normalizeOrder } from '@/fsd/5-shared/lib';
 
 import { ITeam2 } from '@/fsd/1-pages/plan-teams2/models';
+import { enforceTeamLimits } from '@/fsd/1-pages/plan-teams2/teams2.limits';
 
 import { SetStateAction } from '../models/interfaces';
 
@@ -15,7 +16,8 @@ export type Teams2Action =
 export const teams2Reducer = (state: ITeam2[], action: Teams2Action) => {
     switch (action.type) {
         case 'Set': {
-            return normalizeOrder(action.value);
+            // Every write path (add, edit, import) goes through here, so this is where the caps are enforced.
+            return normalizeOrder(enforceTeamLimits(action.value));
         }
         case 'Reorder': {
             // Rewrites the listed teams into the slots they already occupy, so everything else keeps
