@@ -86,9 +86,8 @@ export const SetGoalDialog = ({ onClose }: { onClose?: (goal?: IPersonalGoal) =>
 
     const allAvailableMaterials = useMemo(
         () =>
-            Object.entries(UpgradesService.recipeDataByName)
-                .filter(object => !object[1].craftable)
-                .map(object => UpgradesService.getUpgradeMaterial(object[0]))
+            Object.keys(UpgradesService.recipeDataByName)
+                .map(name => UpgradesService.getUpgradeMaterial(name))
                 .filter(x => x !== undefined) as IMaterial[],
         []
     );

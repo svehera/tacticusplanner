@@ -58,7 +58,7 @@ import {
     TypedGoalSelect,
 } from '@/fsd/3-features/goals/goals.models';
 
-import { getOnslaughtRewardMidpoint } from '@/fsd/1-pages/input-onslaught/onslaught-rewards';
+import { getOnslaughtRewardMidpoint, IOnslaughtPreferences } from '@/fsd/1-pages/input-onslaught/onslaught-rewards';
 
 const campaignEventsLocationsSet = new Set<Campaign>(campaignEventsLocations);
 
@@ -332,7 +332,9 @@ export class UpgradesService {
         const inventoryUpgrades = this.canonicalizeInventoryUpgrades(settings.upgrades, chars, mows);
 
         const isGoalPriorityMode = settings.preferences.farmPreferences?.order === IDailyRaidsFarmOrder.goalPriority;
-        const goalsForUpgrades = goals;
+        // Ascensions for locked units are estimate-only (see getLockedUnitAscensionTokens): they must not
+        // produce raids, energy or days, nor reserve shared inventory from other goals.
+        const goalsForUpgrades = goals.filter(goal => !(goal.type === PersonalGoalType.Ascend && goal.unitLocked));
 
         const unitsUpgrades = this.getUpgrades(inventoryUpgrades, chars, mows, goalsForUpgrades);
 
@@ -1791,14 +1793,82 @@ export class UpgradesService {
     }
 
     /**
+     * Onslaught tokens needed for an ascension goal on a unit that is still locked, as it would be right
+     * after unlocking with no spare shards: regular shards from the unlock threshold up to the goal (stage
+     * by stage, since the reward per token changes with rarity and stars), plus mythic shards if the goal
+     * reaches blue stars. Intentionally ignores days, energy, inventory and farmable nodes.
+     */
+    public static getLockedUnitAscensionTokens(
+        goal: ICharacterAscendGoal,
+        initialRarity: Rarity,
+        preferences: IOnslaughtPreferences
+    ): number {
+        const startRarity = initialRarity;
+        const startStars = INITIAL_STARS_FOR_RARITY[startRarity] ?? RarityStars.None;
+        const startShards = SHARDS_AT_RARITY_AND_STARS[startRarity]?.[startStars] ?? 0;
+        const targetShards = SHARDS_AT_RARITY_AND_STARS[goal.rarityEnd]?.[goal.starsEnd] ?? 0;
+        const { sector, tier } = preferences[goal.unitAlliance] ?? { sector: 'stone', tier: 1 };
+
+        let tokens = 0;
+        let shards = startShards;
+        const maxTokens = 100_000;
+        while (shards < targetShards && tokens < maxTokens && goal.onslaughtShards > 0) {
+            const [rarity, stars] = this.getVirtualRarityAndStars(
+                startRarity,
+                startStars,
+                goal.rarityEnd,
+                goal.starsEnd,
+                shards - startShards
+            );
+            const reward = getOnslaughtRewardMidpoint(rarity, stars, sector, tier);
+            if (reward <= 0) break;
+            shards += reward;
+            tokens++;
+        }
+
+        const mythicShardsNeeded =
+            goal.rarityEnd >= Rarity.Mythic ? (MYTHIC_SHARDS_AT_RARITY_AND_STARS[goal.starsEnd] ?? 0) : 0;
+        if (mythicShardsNeeded > 0 && goal.onslaughtMythicShards > 0) {
+            tokens += Math.ceil(mythicShardsNeeded / goal.onslaughtMythicShards);
+        }
+        return tokens;
+    }
+
+    /**
+     * Sums the incremental shards and mythic shards that higher-priority ascension goals for the same
+     * unit still need. Those goals share one shard counter in the inventory, so a lower-priority goal's
+     * target is its own need on top of this offset.
+     */
+    private static getHigherPriorityShardNeeds(
+        characters: ICharacter2[],
+        mows: IMow2[],
+        goal: ICharacterAscendGoal,
+        allGoals: readonly ICharacterAscendGoal[]
+    ): { shards: number; mythicShards: number } {
+        let shards = 0;
+        let mythicShards = 0;
+        for (const other of allGoals) {
+            if (other.goalId === goal.goalId || other.unitId !== goal.unitId || other.priority >= goal.priority) {
+                continue;
+            }
+            const data = this.getShardsForGoal(characters, mows, other);
+            shards += data.totalIncrementalShardsNeeded;
+            mythicShards += data.totalIncrementalMythicShardsNeeded;
+        }
+        return { shards, mythicShards };
+    }
+
+    /**
      * Computes the number of onslaught tokens needed to collect the required shards and mythic
-     * shards for a goal.
+     * shards for a goal. `allGoals` lets stacked goals for one unit (e.g. two mythic ascensions) share
+     * the unit's shard counter: each goal's target includes what higher-priority goals still need.
      */
     public static getOnslaughtTokensForGoal(
         inventory: Record<string, number>,
         characters: ICharacter2[],
         mows: IMow2[],
-        goal: ICharacterAscendGoal
+        goal: ICharacterAscendGoal,
+        allGoals: readonly ICharacterAscendGoal[] = []
     ): number {
         const char = characters.find(x => x.snowprintId === goal.unitId);
         const mow = mows.find(x => x.snowprintId === goal.unitId);
@@ -1809,10 +1879,15 @@ export class UpgradesService {
         const shardData = this.getShardsForGoal(characters, mows, goal);
         const canRegular = this.canOnslaughtCharacterForRegularShards(goal.unitId, characters, mows, goal, inventory);
         const canMythic = this.canOnslaughtCharacterForMythicShards(goal.unitId, characters, mows, goal, inventory);
+        const higherPriorityNeeds = this.getHigherPriorityShardNeeds(characters, mows, goal, allGoals);
         const tokensForRegularShards = canRegular
             ? Math.ceil(
-                  Math.max(0, shardData.totalIncrementalShardsNeeded - (inventory['shards_' + goal.unitId] ?? 0)) /
-                      goal.onslaughtShards
+                  Math.max(
+                      0,
+                      higherPriorityNeeds.shards +
+                          shardData.totalIncrementalShardsNeeded -
+                          (inventory['shards_' + goal.unitId] ?? 0)
+                  ) / goal.onslaughtShards
               )
             : 0;
         // For cross-boundary goals (character below blue star, goal reaches blue star or mythic),
@@ -1824,7 +1899,9 @@ export class UpgradesService {
                 ? Math.ceil(
                       Math.max(
                           0,
-                          shardData.totalIncrementalMythicShardsNeeded - (inventory['mythicShards_' + goal.unitId] ?? 0)
+                          higherPriorityNeeds.mythicShards +
+                              shardData.totalIncrementalMythicShardsNeeded -
+                              (inventory['mythicShards_' + goal.unitId] ?? 0)
                       ) / goal.onslaughtMythicShards
                   )
                 : 0;
@@ -1847,7 +1924,7 @@ export class UpgradesService {
                 .filter(goal =>
                     this.canOnslaughtCharacterForRegularShards(goal.unitId, characters, mows, goal, inventory)
                 )
-                .filter(goal => this.getOnslaughtTokensForGoal(inventory, characters, mows, goal) > 0),
+                .filter(goal => this.getOnslaughtTokensForGoal(inventory, characters, mows, goal, goals) > 0),
             'priority'
         );
         const mythicShardGoal = minBy(
@@ -1856,7 +1933,7 @@ export class UpgradesService {
                 .filter(goal =>
                     this.canOnslaughtCharacterForMythicShards(goal.unitId, characters, mows, goal, inventory)
                 )
-                .filter(goal => this.getOnslaughtTokensForGoal(inventory, characters, mows, goal) > 0),
+                .filter(goal => this.getOnslaughtTokensForGoal(inventory, characters, mows, goal, goals) > 0),
             'priority'
         );
         const order = [shardGoal, mythicShardGoal]
@@ -1883,7 +1960,7 @@ export class UpgradesService {
             .filter(goal => goal.farmType !== 'energy')
             .map(goal => ({
                 goal,
-                tokens: this.getOnslaughtTokensForGoal(inventory, characters, mows, goal),
+                tokens: this.getOnslaughtTokensForGoal(inventory, characters, mows, goal, goals),
             }))
             .filter(x => x.tokens > 0)
             .toSorted((a, b) => b.tokens - a.tokens)[0]?.goal;
@@ -2318,22 +2395,42 @@ export class UpgradesService {
         };
     }
 
+    /** Adds `count` of `upgradeId`, and (recursively) everything its recipe needs, to `totals`. */
+    private static accumulateRecipeTree(totals: Record<string, number>, upgradeId: string, count: number): void {
+        totals[upgradeId] = (totals[upgradeId] ?? 0) + count;
+        const crafted = FsdUpgradesService.craftedUpgradesData[upgradeId];
+        if (!crafted) return;
+        for (const ingredient of crafted.recipe) {
+            this.accumulateRecipeTree(totals, ingredient.id, ingredient.count * count);
+        }
+    }
+
     /**
-    /** Returns how many of `materialId` a single rank-up or MoW goal requires, ignoring inventory. */
+     * Returns how many of `materialId` a single goal requires anywhere in its craft tree, ignoring
+     * inventory. Works for base and craftable materials: a craftable one counts whether the goal asks
+     * for it directly or needs it as an ingredient of something bigger.
+     */
     public static computeRawMaterialCountForGoal(
         materialId: string,
-        goal: ICharacterUpgradeRankGoal | ICharacterUpgradeMow
+        goal: ICharacterUpgradeRankGoal | ICharacterUpgradeMow | IUpgradeMaterialGoal
     ): number {
-        const upgradeRanks =
-            goal.type === PersonalGoalType.UpgradeRank
-                ? CharacterUpgradesService.getCharacterUpgradeRank(goal)
-                : this.getMowUpgradeRank(goal);
-        const rawMaterials = this.getBaseUpgradesTotal({}, upgradeRanks, undefined, {});
-        const count = rawMaterials[materialId] ?? 0;
+        const totals: Record<string, number> = {};
+        if (goal.type === PersonalGoalType.UpgradeMaterial) {
+            if (goal.quantity > 0) this.accumulateRecipeTree(totals, goal.upgradeMaterialId, goal.quantity);
+        } else {
+            const upgradeRanks =
+                goal.type === PersonalGoalType.UpgradeRank
+                    ? CharacterUpgradesService.getCharacterUpgradeRank(goal)
+                    : this.getMowUpgradeRank(goal);
+            for (const rank of upgradeRanks.filter(x => x != undefined)) {
+                for (const upgrade of rank.upgrades) this.accumulateRecipeTree(totals, upgrade, 1);
+            }
+        }
+        const count = totals[materialId] ?? 0;
         if (count === 0) return 0;
 
-        if (goal.upgradesRarity && goal.upgradesRarity.length > 0) {
-            const upgradeData = FsdUpgradesService.baseUpgradesData[materialId];
+        if ('upgradesRarity' in goal && goal.upgradesRarity && goal.upgradesRarity.length > 0) {
+            const upgradeData = FsdUpgradesService.getUpgrade(materialId);
             if (
                 upgradeData &&
                 upgradeData.rarity !== 'Shard' &&
@@ -2346,9 +2443,15 @@ export class UpgradesService {
         return count;
     }
 
+    /** True if `materialId` is craftable, i.e. never farmed directly. */
+    public static isCraftedMaterial(materialId: string): boolean {
+        return FsdUpgradesService.craftedUpgradesData[materialId] !== undefined;
+    }
+
     /**
-     * Sums the raw (inventory-independent) count of a specific material across all active rank-up/MoW
-     * goals referenced by a pre-farm goal. Used to compute how much to farm for that pre-farm goal.
+     * Sums the raw (inventory-independent) count of a specific material across all active rank-up, MoW
+     * and specific-material goals referenced by a pre-farm goal. Used to compute how much to farm for
+     * that pre-farm goal.
      */
     public static computeRawDemandForPreFarmGoal(
         preFarmGoal: IPreFarmMaterialForGoalsGoal,
@@ -2358,7 +2461,12 @@ export class UpgradesService {
         for (const goalId of preFarmGoal.goalIds) {
             const goal = allGoals.find(g => g.goalId === goalId);
             if (!goal || !goal.include) continue;
-            if (goal.type !== PersonalGoalType.UpgradeRank && goal.type !== PersonalGoalType.MowAbilities) continue;
+            if (
+                goal.type !== PersonalGoalType.UpgradeRank &&
+                goal.type !== PersonalGoalType.MowAbilities &&
+                goal.type !== PersonalGoalType.UpgradeMaterial
+            )
+                continue;
             total += this.computeRawMaterialCountForGoal(preFarmGoal.upgradeMaterialId, goal);
         }
         return total;
@@ -2393,14 +2501,32 @@ export class UpgradesService {
         const result: IUnitUpgrade[] = [];
         const clonedUpgrades = { ...inventoryUpgrades };
 
-        // Pre-pass: for each active pre-farm goal, record which material it covers for each active referenced goal.
-        // This prevents the referenced rank-up/MoW goals from double-counting those materials.
+        // Pre-pass: for each active pre-farm goal, record what it provides to each active referenced goal.
+        // This prevents the referenced goals from double-counting those materials.
+        //  - Base (farmable) materials are simply removed from the referenced goal's totals.
+        //  - Craftable materials are never farmed directly, so the referenced goal is instead granted the
+        //    finished item (see `craftedGrants`) and its own recipe expansion consumes it at every level.
         const materialCoveredByPreFarm = new Map<string, Set<string>>(); // referencedGoalId → Set<materialId>
+        const craftedGrants = new Map<string, Record<string, number>>(); // referencedGoalId → materialId → count
         for (const goal of goals) {
             if (goal.type !== PersonalGoalType.PreFarmMaterialForGoals || !goal.include) continue;
             for (const referencedGoalId of goal.goalIds) {
                 const referencedGoal = goals.find(g => g.goalId === referencedGoalId);
                 if (!referencedGoal?.include) continue;
+                if (this.isCraftedMaterial(goal.upgradeMaterialId)) {
+                    if (
+                        referencedGoal.type !== PersonalGoalType.UpgradeRank &&
+                        referencedGoal.type !== PersonalGoalType.MowAbilities &&
+                        referencedGoal.type !== PersonalGoalType.UpgradeMaterial
+                    )
+                        continue;
+                    const grants = craftedGrants.get(referencedGoalId) ?? {};
+                    grants[goal.upgradeMaterialId] =
+                        (grants[goal.upgradeMaterialId] ?? 0) +
+                        this.computeRawMaterialCountForGoal(goal.upgradeMaterialId, referencedGoal);
+                    craftedGrants.set(referencedGoalId, grants);
+                    continue;
+                }
                 const covered = materialCoveredByPreFarm.get(referencedGoalId) ?? new Set<string>();
                 covered.add(goal.upgradeMaterialId);
                 materialCoveredByPreFarm.set(referencedGoalId, covered);
@@ -2414,6 +2540,10 @@ export class UpgradesService {
                 if (!goal.include) continue;
                 const rawDemand = this.computeRawDemandForPreFarmGoal(goal, goals);
                 const materialLabel = FsdUpgradesService.getUpgradeMaterial(goal.upgradeMaterialId)?.label ?? '';
+                // A craftable material can't be farmed: tell the user to farm its ingredients, net of any
+                // finished or partially crafted stock they hold. Referenced goals are granted the finished
+                // item instead, so there is nothing to inject into the inventory here.
+                const isCrafted = this.isCraftedMaterial(goal.upgradeMaterialId);
                 result.push({
                     goalId: goal.goalId,
                     unitId: '',
@@ -2421,11 +2551,21 @@ export class UpgradesService {
                     upgradeMaterials: {},
                     upgradeRanks: [],
                     upgradeShards: undefined,
-                    baseUpgradesTotal: { [goal.upgradeMaterialId]: rawDemand },
+                    baseUpgradesTotal: isCrafted
+                        ? this.getBaseUpgradesTotal(
+                              { [goal.upgradeMaterialId]: rawDemand },
+                              [],
+                              undefined,
+                              clonedUpgrades
+                          )
+                        : { [goal.upgradeMaterialId]: rawDemand },
                     relatedUpgrades: [],
                 });
-                // Inject the total demand into clonedUpgrades: subsequent goals see the pre-farmed amount.
-                clonedUpgrades[goal.upgradeMaterialId] = (clonedUpgrades[goal.upgradeMaterialId] ?? 0) + rawDemand;
+                // Base materials: inject the total demand into clonedUpgrades so subsequent goals see the
+                // pre-farmed amount as available inventory.
+                if (!isCrafted) {
+                    clonedUpgrades[goal.upgradeMaterialId] = (clonedUpgrades[goal.upgradeMaterialId] ?? 0) + rawDemand;
+                }
                 continue;
             }
 
@@ -2466,12 +2606,27 @@ export class UpgradesService {
                 rarityFilter && rarityFilter.length > 0
                     ? this.hideInventoryOutsideRarities(clonedUpgrades, rarityFilter)
                     : clonedUpgrades;
+            // Finished craftable items provided by a pre-farm goal are lent to this goal's inventory for its
+            // recipe expansion; whatever it doesn't use is not kept, so only real stock carries over.
+            const grants = craftedGrants.get(goal.goalId);
+            const stockBeforeGrants: Record<string, number> = {};
+            if (grants) {
+                for (const [materialId, count] of Object.entries(grants)) {
+                    stockBeforeGrants[materialId] = goalInventory[materialId] ?? 0;
+                    goalInventory[materialId] = stockBeforeGrants[materialId] + count;
+                }
+            }
             const baseUpgradesTotal: Record<string, number> = this.getBaseUpgradesTotal(
                 upgradeMaterials,
                 upgradeRanks,
                 upgradeShards,
                 goalInventory
             );
+            if (grants) {
+                for (const materialId of Object.keys(grants)) {
+                    goalInventory[materialId] = Math.min(stockBeforeGrants[materialId], goalInventory[materialId] ?? 0);
+                }
+            }
             if (goalInventory !== clonedUpgrades) {
                 for (const upgradeId in goalInventory) {
                     // Hidden items were zeroed in the copy, so only propagate consumption of visible ones.
@@ -3248,7 +3403,13 @@ export class UpgradesService {
         const topLevelCraftedUpgrades: Record<string, number> = {};
 
         for (const materialId in upgradeMaterials) {
-            this.addBaseUpgrade(baseUpgradesTotal, materialId, upgradeMaterials[materialId]);
+            // A craftable material is never farmed directly: its ingredients are, so expand the recipe.
+            if (FsdUpgradesService.craftedUpgradesData[materialId] === undefined) {
+                this.addBaseUpgrade(baseUpgradesTotal, materialId, upgradeMaterials[materialId]);
+            } else if (upgradeMaterials[materialId] > 0) {
+                topLevelCraftedUpgrades[materialId] =
+                    (topLevelCraftedUpgrades[materialId] ?? 0) + upgradeMaterials[materialId];
+            }
         }
 
         for (const upgradeRank of upgradeRanks) {

@@ -25,7 +25,7 @@ import { SyncButton } from '@/fsd/5-shared/ui/sync-button';
 import { CharactersService } from '@/fsd/4-entities/character';
 import { MowsService, IMow2 } from '@/fsd/4-entities/mow';
 import { IUnit } from '@/fsd/4-entities/unit';
-import { UpgradeImage } from '@/fsd/4-entities/upgrade';
+import { UpgradeImage, UpgradesService as FsdUpgradesService } from '@/fsd/4-entities/upgrade';
 
 import { BadgesTotal } from '@/fsd/3-features/characters/components/badges-total';
 import { OrbsTotal } from '@/fsd/3-features/characters/components/orbs-total';
@@ -332,6 +332,16 @@ export const Goals = () => {
         estimatesByGoalId.set(estimate.goalId, group);
     }
 
+    /** For a craftable material: the farmable ingredients this goal still needs, largest first. */
+    const getIngredientsToFarm = (materialId: string, goalId: string) => {
+        if (!UpgradesService.isCraftedMaterial(materialId)) return;
+        const totals = estimatedUpgradesTotal.characters.find(c => c.goalId === goalId)?.baseUpgradesTotal ?? {};
+        return Object.entries(totals)
+            .filter(([, count]) => count > 0)
+            .map(([id, count]) => ({ id, label: FsdUpgradesService.getUpgrade(id)?.label ?? id, count }))
+            .toSorted((a, b) => b.count - a.count);
+    };
+
     const mergedGoalEstimates: IGoalEstimate[] = [...estimatesByGoalId.values()].map(group => {
         const first = group[0];
         const goal = allGoals.find(g => g.goalId === first.goalId);
@@ -372,6 +382,7 @@ export const Goals = () => {
                 thisGoalQuantity: rawDemand,
                 isGoalPriority,
                 coveredByInventory: isGoalPriority ? Math.min(held, rawDemand) : undefined,
+                ingredientsToFarm: getIngredientsToFarm(matId, goal.goalId),
             };
         }
 
@@ -387,7 +398,10 @@ export const Goals = () => {
 
             for (const rankGoal of upgradeRankOrMowGoals) {
                 const charData = estimatedUpgradesTotal.characters.find(c => c.goalId === rankGoal.goalId);
-                const qty = charData?.baseUpgradesTotal[matId] ?? 0;
+                // A craftable material never shows up in the (base-only) totals, so count it from the recipe tree.
+                const qty = UpgradesService.isCraftedMaterial(matId)
+                    ? UpgradesService.computeRawMaterialCountForGoal(matId, rankGoal)
+                    : (charData?.baseUpgradesTotal[matId] ?? 0);
                 if (qty > 0) allDemands.push({ goalId: rankGoal.goalId, priority: rankGoal.priority, quantity: qty });
             }
 
@@ -397,12 +411,10 @@ export const Goals = () => {
                 }
             }
 
-            first.materialQuantityInfo = GoalsService.computeMaterialQuantityInfo(
-                goal,
-                allDemands,
-                held,
-                isGoalPriority
-            );
+            first.materialQuantityInfo = {
+                ...GoalsService.computeMaterialQuantityInfo(goal, allDemands, held, isGoalPriority),
+                ingredientsToFarm: getIngredientsToFarm(matId, goal.goalId),
+            };
         }
         return first;
     });

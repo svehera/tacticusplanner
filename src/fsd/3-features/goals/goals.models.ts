@@ -115,6 +115,11 @@ export interface IMaterialQuantityInfo {
      */
     coveredByInventory?: number;
     isGoalPriority: boolean;
+    /**
+     * Only for craftable materials, which are never farmed directly: the farmable ingredients still
+     * needed (net of crafted stock held), largest first.
+     */
+    ingredientsToFarm?: Array<{ id: string; label: string; count: number }>;
 }
 
 export interface IGoalEstimate {
@@ -124,6 +129,8 @@ export interface IGoalEstimate {
     xpDaysLeft?: number;
     energyTotal: number;
     oTokensTotal: number;
+    /** The goal's unit is locked, so the token count is an estimate for after it is unlocked. */
+    unitLocked?: boolean;
     xpBooksTotal: number;
     xpEstimate?: IXpEstimate;
     xpEstimateAbilities?: IXpEstimate;

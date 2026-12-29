@@ -83,6 +83,10 @@ export interface ICharacterAscendGoal extends ICharacterRaidGoalSelectBase {
     campaignsUsage: CampaignsLocationsUsage;
     mythicCampaignsUsage: CampaignsLocationsUsage;
     farmType: ShardFarmType;
+    /** True when the unit is not unlocked yet. Such a goal is estimate-only: no raids, energy or days. */
+    unitLocked?: boolean;
+    /** Onslaught tokens needed once the unit is unlocked, assuming no spare shards. Only set with `unitLocked`. */
+    lockedUnitTokens?: number;
 }
 
 /** Broad kind of change a goal represents, used to group/label goals in summary tables. */
