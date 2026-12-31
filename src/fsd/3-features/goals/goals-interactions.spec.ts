@@ -9,6 +9,7 @@ import { Alliance, Rank, Rarity, RarityStars, UnitType } from '@/fsd/5-shared/mo
 import { CharactersService, ICharacter2 } from '@/fsd/4-entities/character';
 import { ICharacterAscendGoal, IPreFarmMaterialForGoalsGoal, IUpgradeMaterialGoal } from '@/fsd/4-entities/goal/model';
 
+import { GoalsService } from '@/fsd/3-features/goals/goals.service';
 import { UpgradesService } from '@/fsd/3-features/goals/upgrades.service';
 
 import { defaultOnslaughtPreferences } from '@/fsd/1-pages/input-onslaught/onslaught-rewards';
@@ -230,5 +231,71 @@ describe('getLockedUnitAscensionTokens', () => {
             defaultOnslaughtPreferences
         );
         expect(withMythic).toBe(base + 50); // 200 mythic shards at 4 per token
+    });
+});
+
+const estimates = (preFarmDone: boolean) => {
+    const pre = preFarmGoal({ upgradeMaterialId: BASE_INGREDIENT });
+    const specific = specificGoal({ upgradeMaterialId: BASE_INGREDIENT, quantity: 5 });
+    const upgrades = {
+        characters: [],
+        blockedMaterials: [],
+        upgradesRaids: preFarmDone
+            ? []
+            : [
+                  {
+                      raids: [
+                          {
+                              relatedGoals: [pre.goalId],
+                              raidLocations: [],
+                              energyTotal: 50,
+                              countByGoalId: { [pre.goalId]: 5 },
+                              relatedCharacters: [],
+                          },
+                      ],
+                  },
+              ],
+    } as unknown as Parameters<typeof GoalsService.buildGoalEstimates>[0];
+    return GoalsService.buildGoalEstimates(upgrades, [], [specific], [], [], [], true, [pre]);
+};
+
+describe('goals covered by a pre-farm goal', () => {
+    it('is not completed while the pre-farm goal still has work', () => {
+        const result = estimates(false);
+        expect(result.find(estimate => estimate.goalId === 'prefarm')?.completed).toBe(false);
+        expect(result.find(estimate => estimate.goalId === 'specific')?.completed).toBe(false);
+        expect(result.find(estimate => estimate.goalId === 'specific')?.waitingOnPreFarm).toBe(true);
+    });
+
+    it('is completed once the pre-farm goal is done too', () => {
+        const result = estimates(true);
+        expect(result.find(estimate => estimate.goalId === 'prefarm')?.completed).toBe(true);
+        expect(result.find(estimate => estimate.goalId === 'specific')?.completed).toBe(true);
+        expect(result.find(estimate => estimate.goalId === 'specific')?.waitingOnPreFarm).toBeUndefined();
+    });
+});
+
+const raid = (goalId: string) => ({
+    relatedGoals: [goalId],
+    raidLocations: [],
+    energyTotal: 50,
+    countByGoalId: { [goalId]: 5 },
+    relatedCharacters: [],
+});
+
+describe('goals partly covered by a pre-farm goal', () => {
+    it('is flagged when it still has work of its own', () => {
+        const pre = preFarmGoal({ upgradeMaterialId: BASE_INGREDIENT });
+        const specific = specificGoal({ upgradeMaterialId: BASE_INGREDIENT, quantity: 5 });
+        const upgrades = {
+            characters: [],
+            blockedMaterials: [],
+            upgradesRaids: [{ raids: [raid(pre.goalId), raid(specific.goalId)] }],
+        } as unknown as Parameters<typeof GoalsService.buildGoalEstimates>[0];
+        const result = GoalsService.buildGoalEstimates(upgrades, [], [specific], [], [], [], true, [pre]);
+        const estimate = result.find(item => item.goalId === 'specific');
+        expect(estimate?.completed).toBe(false);
+        expect(estimate?.partlyCoveredByPreFarm).toBe(true);
+        expect(estimate?.waitingOnPreFarm).toBeUndefined();
     });
 });

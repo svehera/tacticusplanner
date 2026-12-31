@@ -248,17 +248,35 @@ export const GoalCard: React.FC<Props> = ({
             );
         }
         if (!onToggleInclude) return;
-        const statusLabel = goal.include ? 'In Progress' : 'Paused';
+        const isWaitingOnPreFarm = !!goal.include && !!goalEstimate.waitingOnPreFarm;
+        const isPartlyCovered = !!goal.include && !isWaitingOnPreFarm && !!goalEstimate.partlyCoveredByPreFarm;
+        const preFarmTooltip = isWaitingOnPreFarm
+            ? "A pre-farm goal supplies this goal's materials. It will be done once that pre-farm goal is."
+            : isPartlyCovered
+              ? "A pre-farm goal supplies some of this goal's materials. The rest are farmed for this goal itself."
+              : undefined;
+        let statusLabel = 'In Progress';
+        if (!goal.include) statusLabel = 'Paused';
+        else if (isWaitingOnPreFarm) statusLabel = 'Covered by pre-farm';
+        else if (isPartlyCovered) statusLabel = 'Partially covered';
         const actionLabel = goal.include ? 'Pause' : 'Resume';
+        const statusText = (
+            <span
+                tabIndex={preFarmTooltip ? 0 : undefined}
+                className={`flex items-center gap-2 text-[13px] font-semibold ${goal.include ? 'text-(--primary)' : 'text-(--soft-fg)'}`}>
+                <span aria-hidden="true" className="flex size-3.5 shrink-0 items-center justify-center">
+                    <span className={`size-2 rounded-full ${goal.include ? 'bg-(--primary)' : 'bg-(--soft-fg)'}`} />
+                </span>
+                {statusLabel}
+            </span>
+        );
         return (
             <div className={statusPillClassName}>
-                <span
-                    className={`flex items-center gap-2 text-[13px] font-semibold ${goal.include ? 'text-(--primary)' : 'text-(--soft-fg)'}`}>
-                    <span aria-hidden="true" className="flex size-3.5 shrink-0 items-center justify-center">
-                        <span className={`size-2 rounded-full ${goal.include ? 'bg-(--primary)' : 'bg-(--soft-fg)'}`} />
-                    </span>
-                    {statusLabel}
-                </span>
+                {preFarmTooltip ? (
+                    <AccessibleTooltip title={preFarmTooltip}>{statusText}</AccessibleTooltip>
+                ) : (
+                    statusText
+                )}
                 <AccessibleTooltip title={actionLabel}>
                     <button
                         type="button"

@@ -307,7 +307,33 @@ export class GoalsService {
             }
         }
 
+        this.reopenGoalsWaitingOnPreFarm(result, preFarmGoals);
+
         return result;
+    }
+
+    /**
+     * A goal whose materials are covered by an active pre-farm goal has nothing left to raid itself, so it
+     * looks complete. It isn't until the pre-farm goal that supplies it is done, so reopen it.
+     */
+    private static reopenGoalsWaitingOnPreFarm(
+        estimates: IGoalEstimate[],
+        preFarmGoals: IPreFarmMaterialForGoalsGoal[]
+    ) {
+        const estimateById = new Map(estimates.map(estimate => [estimate.goalId, estimate]));
+        for (const preFarm of preFarmGoals) {
+            if (!preFarm.include || estimateById.get(preFarm.goalId)?.completed !== false) continue;
+            for (const goalId of preFarm.goalIds) {
+                const covered = estimateById.get(goalId);
+                if (!covered) continue;
+                if (covered.completed) {
+                    covered.completed = false;
+                    covered.waitingOnPreFarm = true;
+                } else if (!covered.waitingOnPreFarm) {
+                    covered.partlyCoveredByPreFarm = true;
+                }
+            }
+        }
     }
 
     // TODO - fix all callers
