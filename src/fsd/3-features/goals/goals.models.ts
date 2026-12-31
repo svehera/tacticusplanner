@@ -131,6 +131,10 @@ export interface IGoalEstimate {
     oTokensTotal: number;
     /** The goal's unit is locked, so the token count is an estimate for after it is unlocked. */
     unitLocked?: boolean;
+    /** Its materials are covered by a pre-farm goal that still has work left, so it isn't done yet. */
+    waitingOnPreFarm?: boolean;
+    /** Some of its materials are covered by a pre-farm goal that still has work left; the rest it farms itself. */
+    partlyCoveredByPreFarm?: boolean;
     xpBooksTotal: number;
     xpEstimate?: IXpEstimate;
     xpEstimateAbilities?: IXpEstimate;
